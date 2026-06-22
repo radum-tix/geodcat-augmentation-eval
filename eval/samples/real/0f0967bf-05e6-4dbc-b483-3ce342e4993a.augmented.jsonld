@@ -1,0 +1,179 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "deuropa": "https://data.europa.eu/api/ext#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "org": "http://www.w3.org/ns/org#"
+  },
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/real_0f0967bf-05e6-4dbc-b483-3ce342e4993a",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "real_0f0967bf-05e6-4dbc-b483-3ce342e4993a",
+      "dct:title": "{'@language': 'en', '@value': 'Mineral exploration- and extraction permits'} — Instance Segmentation",
+      "dct:description": {
+        "@language": "en",
+        "@value": "The data display areas covered with mineral permits for the Norwegian state’s minerals, according to the \"Lov om erverv og utvinning av mineralressurser (mineralloven)\" §7; the Minerals Act. The data set contains areas defining active exploration permits (UND) and extraction permits (UTV). The data set has overlapping surfaces; several mineral rights can be issued for the same geographical area, but then have different priorities. \n\nThe mineral Exploration or extraction permit with highest priority, i.e. the first applicant for the right, in a given area is determined by the date The Directorate of Mining with the Commissioner of Mines at Svalbard (DMF) received the application. This is recorded in the attribute InnsendtDato.\n\nAn exploration permit to the State’s minerals is awarded as a right to a defined area and not as a right to a specific deposit. The owner of an exploration permit with the best priority has the exclusive right to apply for an extraction permit following the Minerals Act § 29.\n\nThe validity of the exploration permits is 7 years from the best priority whereas extraction permits have 10 years validity. This date is defined from the attribute \"UtstedtDato\".\n\nDMF is the owner of the data set. The data set is included in the WMS-service Bergrettigheter."
+      },
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dcat:keyword": [
+        {
+          "@language": "language",
+          "@value": "nor"
+        },
+        {
+          "@language": "language",
+          "@value": "nor"
+        },
+        {
+          "@language": "language",
+          "@value": "en"
+        },
+        {
+          "@language": "language",
+          "@value": "nor"
+        },
+        {
+          "@language": "language",
+          "@value": "en"
+        },
+        {
+          "@language": "language",
+          "@value": "nor"
+        },
+        {
+          "@language": "language",
+          "@value": "en"
+        },
+        {
+          "@language": "language",
+          "@value": "en"
+        },
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "dct:spatial": {
+        "@type": [
+          "dct:Location",
+          "skos:Concept"
+        ],
+        "skos:prefLabel": {
+          "@language": "en",
+          "@value": "no"
+        }
+      },
+      "deuropa:catalog": {
+        "id": "geonorge",
+        "homepage": "https://www.geonorge.no",
+        "description": {
+          "en": "Geo Data Portal Norway"
+        },
+        "title": {
+          "no": "Geonorge"
+        },
+        "source_type": "geospatial",
+        "issued": "2022-11-21T05:38:23Z",
+        "country": {
+          "label": "Norway",
+          "id": "no",
+          "resource": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "spatial_resource": [
+          {
+            "label": "Norway",
+            "id": "no",
+            "resource": "http://publications.europa.eu/resource/authority/country/NOR"
+          }
+        ],
+        "spatial": [],
+        "language": [
+          {
+            "id": "no",
+            "label": "Norwegian",
+            "resource": "http://publications.europa.eu/resource/authority/language/NOR"
+          }
+        ],
+        "modified": "2022-11-21T05:38:23Z",
+        "publisher": {
+          "type": "Agent",
+          "homepage": "https://www.kartverket.no",
+          "email": "mailto:post@kartverket.no",
+          "name": "Kartverket"
+        },
+        "count": 352
+      },
+      "deuropa:accrual_periodicity": {
+        "resource": "http://publications.europa.eu/resource/authority/frequency/CONT",
+        "label": "continuous"
+      },
+      "deuropa:is_hvd": false,
+      "deuropa:quality_meas": {
+        "scoring": 190
+      },
+      "deuropa:provenance": [
+        {
+          "label": "Ingen prosesshistorie tilgjengelig."
+        }
+      ],
+      "deuropa:spatial_resource": [
+        {}
+      ],
+      "deuropa:catalog_record": {
+        "modified": "2026-03-07T17:48:14Z",
+        "issued": "2021-10-15T08:49:20Z"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://data.europa.eu/data/datasets/0f0967bf-05e6-4dbc-b483-3ce342e4993a",
+        "dct:title": {
+          "@language": "en",
+          "@value": "Mineral exploration- and extraction permits"
+        },
+        "dct:type": {
+          "@language": "en",
+          "@value": "The data display areas covered with mineral permits for the Norwegian state’s minerals, according to the \"Lov om erverv og utvinning av mineralressurser (mineralloven)\" §7; the Minerals Act. The data set contains areas defining active exploration permits (UND) and extraction permits (UTV). The data set has overlapping surfaces; several mineral rights can be issued for the same geographical area, but then have different priorities. \n\nThe mineral Exploration or extraction permit with highest priority, i.e. the first applicant for the right, in a given area is determined by the date The Directorate of Mining with the Commissioner of Mines at Svalbard (DMF) received the application. This is recorded in the attribute InnsendtDato.\n\nAn exploration permit to the State’s minerals is awarded as a right to a defined area and not as a right to a specific deposit. The owner of an exploration permit with the best priority has the exclusive right to apply for an extraction permit following the Minerals Act § 29.\n\nThe validity of the exploration permits is 7 years from the best priority whereas extraction permits have 10 years validity. This date is defined from the attribute \"UtstedtDato\".\n\nDMF is the owner of the data set. The data set is included in the WMS-service Bergrettigheter."
+        }
+      },
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/real_0f0967bf-05e6-4dbc-b483-3ce342e4993a#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/real_0f0967bf-05e6-4dbc-b483-3ce342e4993a.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ]
+    }
+  ]
+}

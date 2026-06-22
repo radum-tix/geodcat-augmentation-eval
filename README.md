@@ -3,7 +3,7 @@
 Reproducible evaluation framework and corpus for measuring SHACL
 conformance, zero-loss metadata augmentation, COCO toolchain
 compatibility, and sidecar overhead in a GeoDCAT-AP 3.0 Data Space
-augmentation pipeline. Backs Section 7 (Tables 1–3 + Figure 1) of the
+augmentation pipeline. Backs Section 7 (Tables 1 & 2 + Figure 1) of the
 accompanying paper (Bridging Semantic Web Standards and Computer Vision for AI-Ready Data in European Data Spaces)
 
 ## What's in here
@@ -14,7 +14,10 @@ src/metadata/      Augmentation library — augment_ai_ready,
                    GeoDCAT-AP vocab + JSON-LD helpers
 eval/              Experiment runners + corpus builder + locustfile
 eval/corpus/       60 records (10 synthetic + 50 real from data.europa.eu)
-eval/results/      Pre-computed Table 1–3 + Figure 1 outputs
+eval/results/      Pre-computed Table 1 & 2 + Figure 1 outputs
+eval/samples/      Worked maize example + full-corpus before/after
+                   JSON-LD samples captured from the augmentation
+                   library (see "JSON-LD samples" below)
 tests/             Four CI gates (one per experiment) + unit tests for
                    the augmentation library, plus the SHACL helpers and
                    the vendored GeoDCAT-AP 3.0 shapes under
@@ -55,6 +58,45 @@ The pre-computed `eval/results/` already contain the numbers that back
 the paper's tables. Re-running the pipeline above regenerates them
 deterministically; the synthetic corpus is regenerable and the real
 corpus is a committed snapshot.
+
+## JSON-LD samples (worked maize example + full corpus)
+
+The paper points readers here for the **complete input and augmented
+JSON-LD graphs**. They live under `eval/samples/`:
+
+```
+eval/samples/
+├── maize/                          # the paper's worked example
+│   ├── input.jsonld                # AgrifoodTEF maize input
+│   │                               # (DID did:op:2222da17…6a11fbe)
+│   ├── augmented.jsonld            # augmenter output, with the
+│   │                               # prov:wasDerivedFrom lineage block
+│   └── coco.semantic.json          # COCO with AGROVOC c_12332 injected
+│                                   # on the "maize plant" category
+├── synthetic/
+│   ├── <id>.augmented.jsonld       # AI-Ready synthetic rows
+│   └── <id>.skeleton.jsonld        # Legacy synthetic rows
+├── real/
+│   └── <slug>.augmented.jsonld     # one per real-corpus record
+├── conformance.csv                 # SHACL pass/fail per sample
+└── PROVENANCE.md                   # how they were generated + caveats
+```
+
+Regenerate with:
+
+```bash
+python -m eval.build_samples
+```
+
+The script walks `eval/corpus/manifest.csv` and writes the deterministic
+output of `augment_ai_ready` / `build_legacy_skeleton` /
+`inject_semantic_uris` for every row, then validates each augmented
+graph with `tests.shacl_helpers.validate` and records the result in
+`eval/samples/conformance.csv` (59/60 conformant, matching the paper's
+Table 1). See `eval/samples/PROVENANCE.md` for the full provenance
+note — these samples are captured from the sidecar's augmentation
+library, not from a live HTTP response, since the sidecar binary is not
+part of this artifact (see next section).
 
 ## What this repository does *not* contain
 

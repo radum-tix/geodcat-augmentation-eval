@@ -1,0 +1,147 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "deuropa": "https://data.europa.eu/api/ext#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "org": "http://www.w3.org/ns/org#"
+  },
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/real_ac362432-3909-485c-8e73-37f41bd80bc7",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "real_ac362432-3909-485c-8e73-37f41bd80bc7",
+      "dct:title": "{'@language': 'en', '@value': 'Quadrants'} — Instance Segmentation",
+      "dct:description": {
+        "@language": "en",
+        "@value": "The Norwegian Offshore Directorate’s interactive FactMaps contain information on wells, surveys, fields and discoveries, production licences, agreement-based areas, permanent facilities and more."
+      },
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dct:spatial": {
+        "@type": [
+          "dct:Location",
+          "skos:Concept"
+        ],
+        "skos:prefLabel": {
+          "@language": "en",
+          "@value": "no"
+        }
+      },
+      "deuropa:catalog": {
+        "id": "geonorge",
+        "homepage": "https://www.geonorge.no",
+        "description": {
+          "en": "Geo Data Portal Norway"
+        },
+        "title": {
+          "no": "Geonorge"
+        },
+        "source_type": "geospatial",
+        "issued": "2022-11-21T05:38:23Z",
+        "country": {
+          "label": "Norway",
+          "id": "no",
+          "resource": "http://publications.europa.eu/resource/authority/country/NOR"
+        },
+        "spatial_resource": [
+          {
+            "label": "Norway",
+            "id": "no",
+            "resource": "http://publications.europa.eu/resource/authority/country/NOR"
+          }
+        ],
+        "spatial": [],
+        "language": [
+          {
+            "id": "no",
+            "label": "Norwegian",
+            "resource": "http://publications.europa.eu/resource/authority/language/NOR"
+          }
+        ],
+        "modified": "2022-11-21T05:38:23Z",
+        "publisher": {
+          "type": "Agent",
+          "homepage": "https://www.kartverket.no",
+          "email": "mailto:post@kartverket.no",
+          "name": "Kartverket"
+        },
+        "count": 352
+      },
+      "deuropa:accrual_periodicity": {
+        "resource": "http://publications.europa.eu/resource/authority/frequency/DAILY",
+        "label": "daily"
+      },
+      "deuropa:is_hvd": false,
+      "deuropa:quality_meas": {
+        "scoring": 160
+      },
+      "deuropa:provenance": [
+        {
+          "label": "Ingen prosesshistorie tilgjengelig"
+        }
+      ],
+      "deuropa:spatial_resource": [
+        {}
+      ],
+      "deuropa:catalog_record": {
+        "modified": "2026-03-06T17:54:16Z",
+        "issued": "2021-10-15T08:49:31Z"
+      },
+      "dcat:keyword": [
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "prov:wasDerivedFrom": {
+        "@id": "https://data.europa.eu/data/datasets/ac362432-3909-485c-8e73-37f41bd80bc7",
+        "dct:title": {
+          "@language": "en",
+          "@value": "Quadrants"
+        },
+        "dct:type": {
+          "@language": "en",
+          "@value": "The Norwegian Offshore Directorate’s interactive FactMaps contain information on wells, surveys, fields and discoveries, production licences, agreement-based areas, permanent facilities and more."
+        }
+      },
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/real_ac362432-3909-485c-8e73-37f41bd80bc7#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/real_ac362432-3909-485c-8e73-37f41bd80bc7.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ]
+    }
+  ]
+}

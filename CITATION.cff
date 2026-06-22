@@ -23,6 +23,7 @@ authors:
   - family-names: García
     given-names: Roberto
     affiliation: Universitat de Lleida
+    orcid: https://orcid.org/0000-0003-2207-9605
   - family-names: Ciobanu
     given-names: Radu-Ioan
     affiliation: University POLITEHNICA of Bucharest (UPB)
@@ -34,7 +35,7 @@ abstract: >-
   augmentation pipeline. Contains 60 records (50 real from
   data.europa.eu, 10 synthetic stress-test variants), vendored
   GeoDCAT-AP 3.0 SHACL shapes, four experiment runners (E1-E4),
-  four CI gates, and pre-computed result tables backing Tables 1-3
+  four CI gates, and pre-computed result tables backing Tables 1 & 2
   and Figure 1 of the paper.
 keywords:
   - GeoDCAT-AP
@@ -67,5 +68,39 @@ preferred-citation:
     - family-names: Ciobanu
       given-names: Radu-Ioan
   year: 2026
-  # journal: TODO
-  # doi: TODO
+  abstract: >-
+    The increasing expectations for AI processing services to operate
+    as cooperative components within Data Spaces are gradually exposing
+    a structural tension between the semantically rich metadata
+    standards required for federated data catalog interoperability and
+    the flat, schema-minimal annotation formats consumed by modern
+    computer vision (CV) pipelines. We show how an AI processing
+    service can act as a cooperative information-system component in
+    this setting while preserving semantic interoperability, data
+    sovereignty, and compatibility with existing CV tooling, through
+    the integration of Timeworx, a general-purpose data-processing
+    platform, into the Common European Agricultural Data Space (CEADS)
+    on image-segmentation workloads for agricultural imagery. The
+    contribution is threefold: a dual-path metadata strategy serving
+    clients of differing GeoDCAT-AP maturity through augmentation or
+    skeleton generation; an additive semantic extension to MS COCO
+    that links annotation categories to controlled-vocabulary terms
+    via their URIs without breaking existing toolchains; and a
+    dataset-level PROV-O-based lineage model spanning automated and
+    human-in-the-loop annotation. We implement the processing plane
+    and assess it through GeoDCAT-AP 3.0 / SHACL conformance,
+    zero-loss augmentation, COCO toolchain-compatibility, and
+    Sidecar-overhead experiments, showing that AI-derived artifacts
+    can be republished as semantically discoverable, auditable data
+    space assets.
+  keywords:
+    - agri-food vocabularies
+    - AI-Ready Data
+    - Computer Vision
+    - Data Spaces
+    - GeoDCAT-AP
+    - Metadata Augmentation
+    - MS COCO
+    - PROV-O
+    - Semantic Interoperability
+    - SHACL

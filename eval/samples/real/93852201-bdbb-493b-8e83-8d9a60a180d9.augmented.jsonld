@@ -1,0 +1,165 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "deuropa": "https://data.europa.eu/api/ext#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "org": "http://www.w3.org/ns/org#"
+  },
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/real_93852201-bdbb-493b-8e83-8d9a60a180d9",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "real_93852201-bdbb-493b-8e83-8d9a60a180d9",
+      "dct:title": "{'@language': 'en', '@value': 'Data on issued building passports'} — Instance Segmentation",
+      "dct:description": {
+        "@language": "en",
+        "@value": "The set contains a list of construction passports for the development of a land plot issued by the Department of Urban Planning and Architecture of the Berehomet Village Council. In particular, information about customers, authorized body, issued documents, ’ construction projects, etc."
+      },
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dcat:keyword": [
+        {
+          "@language": "id",
+          "@value": "паспорти"
+        },
+        {
+          "@language": "id",
+          "@value": "ділянка"
+        },
+        {
+          "@language": "id",
+          "@value": "будівництво"
+        },
+        {
+          "@language": "id",
+          "@value": "містобудування"
+        },
+        {
+          "@language": "id",
+          "@value": "забудова"
+        },
+        {
+          "@language": "id",
+          "@value": "проектування"
+        },
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "dct:spatial": {
+        "@type": [
+          "dct:Location",
+          "skos:Concept"
+        ],
+        "skos:prefLabel": {
+          "@language": "en",
+          "@value": "ua"
+        }
+      },
+      "deuropa:catalog": {
+        "id": "data-gov-ua",
+        "modified": "2023-02-10T20:19:48.373074",
+        "issued": "2022-11-21T05:36:39Z",
+        "publisher": {
+          "type": "Agent",
+          "name": "States site of Ukraine",
+          "email": "mailto:admin@data.gov.ua",
+          "homepage": "https://www.kmu.gov.ua/en"
+        },
+        "language": [
+          {
+            "id": "uk",
+            "label": "Ukrainian",
+            "resource": "http://publications.europa.eu/resource/authority/language/UKR"
+          }
+        ],
+        "homepage": "https://data.gov.ua",
+        "source_type": "dcat-ap",
+        "description": {
+          "en": "Open Data Portal Ukraine"
+        },
+        "title": {
+          "en": "data.gov.ua"
+        },
+        "country": {
+          "label": "Ukraine",
+          "id": "ua",
+          "resource": "http://publications.europa.eu/resource/authority/country/UKR"
+        },
+        "spatial_resource": [
+          {
+            "label": "Ukraine",
+            "id": "ua",
+            "resource": "http://publications.europa.eu/resource/authority/country/UKR"
+          }
+        ],
+        "spatial": []
+      },
+      "deuropa:language": [
+        {
+          "id": "ua",
+          "label": "ua"
+        }
+      ],
+      "deuropa:version_info": "1.0",
+      "deuropa:is_hvd": false,
+      "deuropa:quality_meas": {
+        "scoring": 155
+      },
+      "deuropa:catalog_record": {
+        "issued": "2026-05-08T20:19:31Z",
+        "modified": "2026-05-10T18:43:09Z"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://data.europa.eu/data/datasets/93852201-bdbb-493b-8e83-8d9a60a180d9",
+        "dct:title": {
+          "@language": "en",
+          "@value": "Data on issued building passports"
+        },
+        "dct:type": {
+          "@language": "en",
+          "@value": "The set contains a list of construction passports for the development of a land plot issued by the Department of Urban Planning and Architecture of the Berehomet Village Council. In particular, information about customers, authorized body, issued documents, ’ construction projects, etc."
+        }
+      },
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/real_93852201-bdbb-493b-8e83-8d9a60a180d9#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/real_93852201-bdbb-493b-8e83-8d9a60a180d9.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ]
+    }
+  ]
+}
