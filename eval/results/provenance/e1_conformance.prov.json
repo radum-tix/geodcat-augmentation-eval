@@ -1,11 +1,11 @@
 {
   "runner": "e1_conformance",
   "command": "python -m eval.run_e1_conformance",
-  "generated_at": "2026-12-17T09:25:54+00:00",
+  "generated_at": "2026-12-17T17:10:16+00:00",
   "reproducibility": "deterministic",
   "code": {
-    "commit": "7edd89e5ef4075149909f4f408583c7e6bbe7b86",
-    "commit_short": "7edd89e5ef40",
+    "commit": "cab23a249b89701666933c9380b09ff4eb974d33",
+    "commit_short": "cab23a249b89",
     "dirty": false,
     "dirty_paths": null,
     "branch": "main",

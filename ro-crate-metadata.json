@@ -369,7 +369,7 @@
       "@id": "#run-e1_conformance",
       "@type": "CreateAction",
       "name": "Run e1_conformance",
-      "startTime": "2026-12-17T09:25:54+00:00",
+      "startTime": "2026-12-17T17:10:16+00:00",
       "instrument": {
         "@id": "eval/run_e1_conformance.py"
       },
@@ -409,7 +409,7 @@
           "@id": "src/metadata/"
         }
       ],
-      "description": "Command: python -m eval.run_e1_conformance. Commit 7edd89e5ef4075149909f4f408583c7e6bbe7b86. Reproducibility: deterministic. Input set: 335 files, SHA-256 a95654ee641b62b6d1ad8afa0b03cd3fbdfcd6f2b3005c243dd67e3ac85021e1.",
+      "description": "Command: python -m eval.run_e1_conformance. Commit cab23a249b89701666933c9380b09ff4eb974d33. Reproducibility: deterministic. Input set: 335 files, SHA-256 a95654ee641b62b6d1ad8afa0b03cd3fbdfcd6f2b3005c243dd67e3ac85021e1.",
       "agent": {
         "@id": "#author-team"
       }
@@ -438,7 +438,7 @@
       "@id": "#run-e2_zeroloss",
       "@type": "CreateAction",
       "name": "Run e2_zeroloss",
-      "startTime": "2026-12-17T09:25:55+00:00",
+      "startTime": "2026-12-17T17:10:17+00:00",
       "instrument": {
         "@id": "eval/run_e2_zeroloss.py"
       },
@@ -466,7 +466,7 @@
           "@id": "src/metadata/"
         }
       ],
-      "description": "Command: python -m eval.run_e2_zeroloss. Commit 7edd89e5ef4075149909f4f408583c7e6bbe7b86. Reproducibility: deterministic. Input set: 335 files, SHA-256 a95654ee641b62b6d1ad8afa0b03cd3fbdfcd6f2b3005c243dd67e3ac85021e1.",
+      "description": "Command: python -m eval.run_e2_zeroloss. Commit cab23a249b89701666933c9380b09ff4eb974d33. Reproducibility: deterministic. Input set: 335 files, SHA-256 a95654ee641b62b6d1ad8afa0b03cd3fbdfcd6f2b3005c243dd67e3ac85021e1.",
       "agent": {
         "@id": "#author-team"
       }
@@ -495,7 +495,7 @@
       "@id": "#run-e3_coco",
       "@type": "CreateAction",
       "name": "Run e3_coco",
-      "startTime": "2026-12-17T09:25:57+00:00",
+      "startTime": "2026-12-17T17:10:19+00:00",
       "instrument": {
         "@id": "eval/run_e3_coco.py"
       },
@@ -523,7 +523,7 @@
           "@id": "src/metadata/"
         }
       ],
-      "description": "Command: python -m eval.run_e3_coco. Commit 7edd89e5ef4075149909f4f408583c7e6bbe7b86. Reproducibility: deterministic. Input set: 335 files, SHA-256 a95654ee641b62b6d1ad8afa0b03cd3fbdfcd6f2b3005c243dd67e3ac85021e1.",
+      "description": "Command: python -m eval.run_e3_coco. Commit cab23a249b89701666933c9380b09ff4eb974d33. Reproducibility: deterministic. Input set: 335 files, SHA-256 a95654ee641b62b6d1ad8afa0b03cd3fbdfcd6f2b3005c243dd67e3ac85021e1.",
       "agent": {
         "@id": "#author-team"
       }
