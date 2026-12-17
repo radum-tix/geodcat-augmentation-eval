@@ -86,10 +86,11 @@ identifiers:
     description: >-
       Concept DOI. Always resolves to the latest version of this
       record. Cite for the work in general.
-  # The v2.0.0 version DOI is minted by Zenodo when the release is
-  # published, and is backfilled here at that point. Until then the
-  # only version DOIs that exist are v1.0.0-v1.0.4, none of which
-  # produce the numbers in this version of eval/results/.
+  - type: doi
+    value: 10.5281/zenodo.25337651
+    description: >-
+      Version DOI of v2.0.0. Cite for any number reported from
+      eval/results/ in this version.
   - type: url
     value: "https://github.com/radum-tix/geodcat-augmentation-eval"
     description: Source repository.
