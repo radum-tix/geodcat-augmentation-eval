@@ -4,7 +4,7 @@ We do not assert a wall-time budget here — those numbers are
 environment-dependent (CI runner CPU, contention, GC pressure). What we
 *can* gate is that the augmenter's cost grows roughly linearly with
 input size and not catastrophically (e.g., quadratically) — that is the
-sidecar-overhead claim that backs Figure 1 panel (b).
+sidecar-overhead claim that E4's augmentation-cost measurement backs.
 
 Approach: time augmentation at two padded input sizes (small + medium)
 and assert the medium/small ratio stays under a generous ceiling. A

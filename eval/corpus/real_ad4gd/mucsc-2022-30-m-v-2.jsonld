@@ -1,0 +1,108 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/resource/MUCSC_2022_30_m_v_2",
+      "@type": "dcat:Dataset",
+      "dcat:dataQuality": "Vidal-Macua JJ, Zabala A, Ninyerola M, Pons X (2017) Developing spatially and thematically detailed backdated maps for land cover studies. International Journal of Digital Earth 10 (2): 175-206. https://dx.doi.org/10.1080/17538947.2016.1213320 <<*>> González-Guerrero O, Pons X (2020) The 2017 Land Use/Land Cover Map of Catalonia based on Sentinel-2 images and auxiliary data. Revista de Teledetección 55: 81-92. DOI: 10.4995/raet.2020.13112. https://doi.org/10.4995/raet.2020.13112. <<*>> Padial-Iglesias M, Serra P, Ninyerola M, Pons X. A Framework of Filtering Rules over Ground Truth Samples to Achieve Higher Accuracy in Land Cover Maps. Remote Sensing. 2021; 13(14):2662. https://doi.org/10.3390/rs13142662",
+      "dcat:granularity": "25000",
+      "dcat:theme": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/coberta terrestre"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/teledetecció"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/cartografia (mapes)"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/ús del sòl"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/Tesaurus%20del%20MiraMon%20-%20Lloc/Catalunya"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/farming"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/biota"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/imageryBaseMapsEarthCover"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/inlandWaters"
+        }
+      ],
+      "dct:abstract": "Cartografia d'usos i cobertes del sòl de Catalunya de l'any 2022 obtinguda mitjançant classificació automàtica d'imatges Sentinel-2A i Sentinel-2B de resolució espacial 10 m i informació auxiliar proporcionada per la Generalitat de Catalunya provinent del Mapa urbanístic de Catalunya (https://territori.gencat.cat/ca/06_territori_i_urbanisme/observatori_territori/mapa_urbanistic_de_catalunya/) i  el Graf de carreteres (https://territori.gencat.cat/ca/01_departament/12_cartografia_i_toponimia/bases_cartografiques/infraestructures_mobilitat/infraestructures_terrestres/graf_infraestructures_terrestres) del Departament de Territori, així com de la  Base cartogràfica d'incendis forestals (https://agricultura.gencat.cat/ca/serveis/cartografia-sig/bases-cartografiques/boscos/incendis-forestals) del Departament d'Acció Climàtica, Alimentació i Agenda Rural i les dades del lidar del Institut Cartogràfic i Geològic de Catalunya (ICGC) (https://www.icgc.cat/Administracio-i-empresa/Descarregues/Elevacions/Dades-lidar).",
+      "dct:identifier": "MUCSC_2022_30_m_v_2",
+      "dct:issued": "2022-12-21",
+      "dct:language": "cat",
+      "dct:publisher": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/organization/Grup%20de%20Recerca%20en%20Teledetecci%C3%B3%20i%20Sistemes%20d%27Informaci%C3%B3%20Geogr%C3%A0fica%20%5BGrumets%2C%20CREAF-UAB%5D"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/organization/Generalitat%20de%20Catalunya"
+        }
+      ],
+      "dct:relation": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/metadata/a110782b-b213-4922-988a-8778a66f8d9d"
+      },
+      "dct:title": "Land Use Land Cover Map of Catalonia - 2022",
+      "dct:updated": "2023-12-21"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork?uuid=a7c02323-3961-4376-b691-26d8edce606e_MUCSC_2022_30_m_v_2",
+      "dct:format": {
+        "@id": "_:Na018639264324feabd52cff895f8024a"
+      }
+    },
+    {
+      "@id": "_:Na018639264324feabd52cff895f8024a",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "text/html",
+      "rdfs:label": "HTML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=a7c02323-3961-4376-b691-26d8edce606e_MUCSC_2022_30_m_v_2",
+      "dct:format": {
+        "@id": "_:N5db5c10376bc4b519e3c66eceaf50922"
+      }
+    },
+    {
+      "@id": "_:N5db5c10376bc4b519e3c66eceaf50922",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "application/xml",
+      "rdfs:label": "XML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/metadata/a7c02323-3961-4376-b691-26d8edce606e_MUCSC_2022_30_m_v_2",
+      "@type": "dcat:CatalogRecord",
+      "dct:issued": "2025-04-10",
+      "dct:modified": "2025-04-10",
+      "dct:references": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=a7c02323-3961-4376-b691-26d8edce606e_MUCSC_2022_30_m_v_2"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork?uuid=a7c02323-3961-4376-b691-26d8edce606e_MUCSC_2022_30_m_v_2"
+        }
+      ],
+      "foaf:primaryTopic": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/MUCSC_2022_30_m_v_2"
+      }
+    }
+  ]
+}

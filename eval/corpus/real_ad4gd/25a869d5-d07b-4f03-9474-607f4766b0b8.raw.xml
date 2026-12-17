@@ -1,0 +1,66 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xslUtils="java:org.fao.geonet.util.XslUtil" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:void="http://www.w3.org/TR/void/" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dct="http://purl.org/dc/terms/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+      <dcat:CatalogRecord rdf:about="https://catalogue.grumets.cat/geonetwork/metadata/25a869d5-d07b-4f03-9474-607f4766b0b8">
+        <foaf:primaryTopic rdf:resource="https://catalogue.grumets.cat/geonetwork/resource/25a869d5-d07b-4f03-9474-607f4766b0b8" />
+        <dct:issued>2025-08-29</dct:issued>
+        <dct:modified>2025-08-29</dct:modified>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=25a869d5-d07b-4f03-9474-607f4766b0b8">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>application/xml</rdf:value>
+                <rdfs:label>XML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork?uuid=25a869d5-d07b-4f03-9474-607f4766b0b8">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>text/html</rdf:value>
+                <rdfs:label>HTML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+      </dcat:CatalogRecord>
+      <dcat:Dataset rdf:about="https://catalogue.grumets.cat/geonetwork/resource/25a869d5-d07b-4f03-9474-607f4766b0b8">
+        <dct:identifier>25a869d5-d07b-4f03-9474-607f4766b0b8</dct:identifier>
+        <dct:title>Earthsense Zephyr Air Quality Data from Aston University experiments</dct:title>
+        <dct:abstract>The Zephyr® is an award-winning, certified, indicative ambient air quality monitor that accurately measures harmful gases and particle matter. Zephyr® monitors provide detailed air quality measurements in real-time. This online dataset consists of data from Earthsense sensors (Zephyr model) which has been ingested to a data harmonisation platform and semantically enriched in order to disambiguate the meaning of column names. The metadata describing data columns can be retrieved by making a request to: https://rn3rb93aq5.execute-api.eu-west-2.amazonaws.com/prod/sensor-platform-type/sensor_metadata/2
+
+Useful links
+Main landing page: https://www.earthsense.co.uk/zephyr
+Documentation on data licensing: https://www.earthsense.co.uk/_files/ugd/847642_6897d231ddf34f8285fe418f08468553.pdf
+Data access API: portal for registered users only at https://portal-v2.earthsense.co.uk/
+
+
+Measurement Types.
+Meteorological data:
+Air temperature (in °C), 
+Relative humidity (in %), 
+Air quality data: 
+Particulate matter:  PM1, PM2.5, PM10 (in µg/m3), 
+Carbon dioxide: CO2 (in ppm),
+Nitrogen oxides: NO, NO2 (in µg/m3),
+Ozone: O3 (in µg/m3).
+
+Data Sources:
+CSV files</dct:abstract>
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/climatologyMeteorologyAtmosphere" />
+        <foaf:thumbnail rdf:resource="https://github.com/AD4GD/Component-AirQualityDataIngestion/raw/main/.github/resources/AAQAPI.webp" />
+        <dct:spatial>
+          <ogc:Polygon xmlns:ogc="http://www.opengis.net/rdf#">
+            <ogc:asWKT rdf:datatype="http://www.opengis.net/rdf#WKTLiteral">&lt;http://www.opengis.net/def/crs/OGC/1.3/CRS84&gt;
+            Polygon((-2.3349 52.2358, -2.3349 52.7548, -1.1109 52.7548, -1.1109 52.2358, -2.3349 52.2358))</ogc:asWKT>
+          </ogc:Polygon>
+        </dct:spatial>
+        <dct:issued>2025-08-25</dct:issued>
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/AirGradient" />
+        <dct:accrualPeriodicity>daily</dct:accrualPeriodicity>
+        <dct:language>eng</dct:language>
+        <dcat:distribution rdf:resource="https://www.airgradient.com/" />
+        <dcat:dataQuality />
+      </dcat:Dataset>
+    </rdf:RDF>

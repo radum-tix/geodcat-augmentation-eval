@@ -2,7 +2,13 @@ cff-version: 1.2.0
 title: "GeoDCAT-AP augmentation evaluation framework and corpus"
 message: >-
   If you use this evaluation framework or corpus in your research,
-  please cite both the accompanying paper and this repository.
+  please cite both the accompanying paper and this repository. The DOI
+  below is the concept DOI, which always resolves to the latest
+  version; cite it when you mean the work in general. If you report a
+  specific number from eval/results/, cite the version DOI of the
+  release that produced it instead, because a later version may not
+  reproduce that number. Licensing is not uniform across this
+  repository: see LICENSE-DATA before reusing any of the data.
 type: software
 authors:
   - family-names: Marin
@@ -24,6 +30,18 @@ authors:
     given-names: Roberto
     affiliation: Universitat de Lleida
     orcid: https://orcid.org/0000-0003-2207-9605
+  - family-names: Palma
+    given-names: Raul
+    affiliation: Poznań Supercomputing and Networking Center (PSNC)
+    orcid: https://orcid.org/0000-0003-4289-4922
+  - family-names: Parkhanovich
+    given-names: Daniel
+    affiliation: Poznań Supercomputing and Networking Center (PSNC)
+    orcid: https://orcid.org/0009-0006-3434-273X
+  - family-names: Świercz
+    given-names: Mateusz
+    affiliation: Poznań Supercomputing and Networking Center (PSNC)
+    orcid: https://orcid.org/0009-0000-9302-4447
   - family-names: Ciobanu
     given-names: Radu-Ioan
     affiliation: University POLITEHNICA of Bucharest (UPB)
@@ -32,11 +50,16 @@ abstract: >-
   Reproducible evaluation framework and corpus for measuring SHACL
   conformance, zero-loss metadata augmentation, COCO toolchain
   compatibility, and sidecar overhead in a GeoDCAT-AP 3.0 Data Space
-  augmentation pipeline. Contains 60 records (50 real from
-  data.europa.eu, 10 synthetic stress-test variants), vendored
-  GeoDCAT-AP 3.0 SHACL shapes, four experiment runners (E1-E4),
-  four CI gates, and pre-computed result tables backing Tables 1 & 2
-  and Figure 1 of the paper.
+  augmentation pipeline. Contains 171 records across six sources: 50
+  from data.europa.eu, 40 from the AD4GD catalogue, 50 from the SAGE
+  federated catalogue, 12 from the CEADS federated catalogue, 9 from
+  the AgrospAI DCAT proxy, and 10 synthetic stress-test variants. Also
+  vendored GeoDCAT-AP 3.0 SHACL shapes, four experiment runners
+  (E1-E4), a corpus-hygiene gate, and the pre-computed result tables
+  the accompanying paper reports for E1, E2 and E3. Each source is an
+  observation rather than a sample of its catalogue, and conformance is
+  reported per source and never pooled; eval/README.md states the
+  limits of what the CEADS and SAGE figures can support.
 keywords:
   - GeoDCAT-AP
   - SHACL
@@ -45,15 +68,34 @@ keywords:
   - COCO
   - reproducibility
   - evaluation framework
-license: Apache-2.0
-license-url: https://www.apache.org/licenses/LICENSE-2.0
-repository-code: "https://github.com/Timeworx/geodcat-augmentation-eval"
-version: 1.0.0
-date-released: 2026-06-02
-doi: 10.5281/zenodo.20598937
+# Code is Apache-2.0. Our data contributions are CC-BY-4.0 and the
+# metadata we authored is CC0-1.0. No licence is asserted over the
+# harvested third-party records, which this field cannot express; see
+# LICENSE-DATA and NOTICE for the per-artefact position.
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+  - CC0-1.0
+repository-code: "https://github.com/radum-tix/geodcat-augmentation-eval"
+version: 2.0.0
+date-released: 2026-12-17
+doi: 10.5281/zenodo.20598936
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.20598936
+    description: >-
+      Concept DOI. Always resolves to the latest version of this
+      record. Cite for the work in general.
+  # The v2.0.0 version DOI is minted by Zenodo when the release is
+  # published, and is backfilled here at that point. Until then the
+  # only version DOIs that exist are v1.0.0-v1.0.4, none of which
+  # produce the numbers in this version of eval/results/.
+  - type: url
+    value: "https://github.com/radum-tix/geodcat-augmentation-eval"
+    description: Source repository.
 preferred-citation:
   type: article
-  title: "Bridging Semantic Web Standards and Computer Vision for AI-Ready Data in European Data Spaces"
+  title: "Preserving Catalog Semantics and Provenance across Computer Vision Pipelines in Agricultural Data Spaces"
   authors:
     - family-names: Marin
       given-names: Radu-Corneliu
@@ -65,42 +107,15 @@ preferred-citation:
       given-names: Clément
     - family-names: García
       given-names: Roberto
+    - family-names: Palma
+      given-names: Raul
+    - family-names: Parkhanovich
+      given-names: Daniel
+    - family-names: Świercz
+      given-names: Mateusz
     - family-names: Ciobanu
       given-names: Radu-Ioan
-  year: 2026
-  abstract: >-
-    The increasing expectations for AI processing services to operate
-    as cooperative components within Data Spaces are gradually exposing
-    a structural tension between the semantically rich metadata
-    standards required for federated data catalog interoperability and
-    the flat, schema-minimal annotation formats consumed by modern
-    computer vision (CV) pipelines. We show how an AI processing
-    service can act as a cooperative information-system component in
-    this setting while preserving semantic interoperability, data
-    sovereignty, and compatibility with existing CV tooling, through
-    the integration of Timeworx, a general-purpose data-processing
-    platform, into the Common European Agricultural Data Space (CEADS)
-    on image-segmentation workloads for agricultural imagery. The
-    contribution is threefold: a dual-path metadata strategy serving
-    clients of differing GeoDCAT-AP maturity through augmentation or
-    skeleton generation; an additive semantic extension to MS COCO
-    that links annotation categories to controlled-vocabulary terms
-    via their URIs without breaking existing toolchains; and a
-    dataset-level PROV-O-based lineage model spanning automated and
-    human-in-the-loop annotation. We implement the processing plane
-    and assess it through GeoDCAT-AP 3.0 / SHACL conformance,
-    zero-loss augmentation, COCO toolchain-compatibility, and
-    Sidecar-overhead experiments, showing that AI-derived artifacts
-    can be republished as semantically discoverable, auditable data
-    space assets.
-  keywords:
-    - agri-food vocabularies
-    - AI-Ready Data
-    - Computer Vision
-    - Data Spaces
-    - GeoDCAT-AP
-    - Metadata Augmentation
-    - MS COCO
-    - PROV-O
-    - Semantic Interoperability
-    - SHACL
+  year: 2027
+  notes: >-
+    Submitted to the ESWC 2027 In-Use track. Not yet accepted, so there
+    is no DOI and the year is the expected one.

@@ -1,0 +1,98 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "watercontent.33kPa_usda",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "d2F0ZXJjb250ZW50X2NvbnRyYWN0:d2F0ZXJjb250ZW50LjMza1BhX3VzZGE=:MmYzYThmMGMtMGU0OS00ZjE5LWI2YjEtYWM5YThjM2ZiNDRk",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          },
+          "odrl:constraint": [
+            {
+              "odrl:leftOperand": {
+                "@id": "edc:timeInterval"
+              },
+              "odrl:operator": {
+                "@id": "odrl:gteq"
+              },
+              "odrl:rightOperand": "2026-10-06T09:29:30.000Z"
+            },
+            {
+              "odrl:leftOperand": {
+                "@id": "edc:timeInterval"
+              },
+              "odrl:operator": {
+                "@id": "odrl:lteq"
+              },
+              "odrl:rightOperand": "2026-10-06T16:30:00.000Z"
+            }
+          ]
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": [],
+        "odrl:assignee": "BG",
+        "odrl:assigner": "IS"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PULL"
+          },
+          "dcat:accessService": {
+            "@id": "b5875550-1c21-47b2-a095-01c9d5c7c2f8",
+            "@type": "dcat:DataService"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PUSH"
+          },
+          "dcat:accessService": {
+            "@id": "a7e8e266-b96b-4b51-a640-26021ad930b6",
+            "@type": "dcat:DataService"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "",
+      "edc:name": "long-term soil water content",
+      "edc:metadata": {},
+      "edc:proxyQueryParams": "true",
+      "edc:id": "watercontent.33kPa_usda",
+      "edc:contenttype": "application/json",
+      "edc:baseUrl": "https://s3.openlandmap.org/arco/watercontent.33kPa_usda.4b1c_m_250m_b0cm_19500101_20171231_go_epsg.4326_v0.1.tif",
+      "edc:baseUrlDownloadable": "true"
+    }
+  ]
+}

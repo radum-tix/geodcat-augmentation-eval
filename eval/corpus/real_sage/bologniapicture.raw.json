@@ -1,0 +1,69 @@
+{
+  "@id": "BologniaPicture",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "Y2RfQm9sb2duaWFQaWN0dXJl:Qm9sb2duaWFQaWN0dXJl:ZGQzY2VhZmItYmIyOC00YmRjLTkxYjktODhiYjYxOGI5Y2Zl",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "476e0eb6-0203-4c92-a651-753c2db293e9",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "a507436a-0a40-4e95-b972-0dfe2e5eb8a1",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "false",
+  "edc:version": "1.0",
+  "edc:name": "Bolognia Picture",
+  "edc:metadata": {
+    "dct:identifier": "BologniaPicture",
+    "dct:title": "Bolognia Picture",
+    "dct:description": "Bolognia Picture",
+    "dct:provenance": {
+      "@type": "dct:ProvenanceStatement",
+      "http://www.w3.org/2000/01/rdf-schema#label": "Done with my mobile phone."
+    },
+    "prov:wasAttributedTo": {
+      "@type": "prov:Agent",
+      "http://www.w3.org/2000/01/rdf-schema#label": "Joan Maso"
+    },
+    "dct:license": "https://creativecommons.org/licenses/by/4.0/",
+    "dct:temporal": {
+      "@type": "dct:PeriodOfTime",
+      "dcat:startDate": "2026-10-29",
+      "dcat:endDate": "2026-10-30"
+    },
+    "dcat:keyword": "picture"
+  },
+  "edc:proxyQueryParams": "false",
+  "edc:id": "BologniaPicture",
+  "edc:contenttype": "image/jpeg",
+  "edc:baseUrl": "https://www.ogc3.grumets.cat/bolognia.jpg",
+  "edc:baseUrlDownloadable": "true"
+}

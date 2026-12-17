@@ -1,0 +1,75 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "EARTHQUAKE-TESTZ",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "RUFSVEhRVUFLRVMtVEVTVC1DRA==:RUFSVEhRVUFLRS1URVNUWg==:MTBiYjkyMGItNGE3My00ZDcyLTkxMmMtYjFlZDYwNDM1NzAz",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PULL"
+          },
+          "dcat:accessService": {
+            "@id": "aeafc305-3cd2-42d3-933e-d5d6bbc19354",
+            "@type": "dcat:DataService"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PUSH"
+          },
+          "dcat:accessService": {
+            "@id": "63e8157b-3f4d-4f32-a1d7-c4f4aa1de206",
+            "@type": "dcat:DataService"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "1.0",
+      "edc:name": "EARTHQUAKE-TESTZ",
+      "dct:title": "EARTHQUAKE-TESTZ",
+      "edc:proxyQueryParams": "true",
+      "edc:id": "EARTHQUAKE-TESTZ",
+      "edc:contenttype": "application/json",
+      "edc:baseUrlDownloadable": "true"
+    }
+  ]
+}

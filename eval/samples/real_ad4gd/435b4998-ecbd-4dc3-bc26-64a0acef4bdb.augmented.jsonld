@@ -1,0 +1,105 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "org": "http://www.w3.org/ns/org#"
+  },
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/ad4gd_435b4998-ecbd-4dc3-bc26-64a0acef4bdb",
+      "@type": "dcat:Dataset",
+      "dcat:dataQuality": "All data is gathered from Berlin Wasserportal.",
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/ad4gd_435b4998-ecbd-4dc3-bc26-64a0acef4bdb#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/ad4gd_435b4998-ecbd-4dc3-bc26-64a0acef4bdb.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ],
+      "dcat:granularity": "1000",
+      "dcat:keyword": [
+        "Geometries",
+        "Inland water",
+        "Lake locations",
+        "Surface water",
+        "Water",
+        "Water bodies",
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "dcat:theme": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/inlandWaters"
+        }
+      ],
+      "dct:abstract": "The data contains the lakes IDs and geometries according to the official Berlin Senate map of water bodies (\"Gewaesserkarte\", https://wasserportal.berlin.de/start.php) plus the bounding boxes derived from these geometries. The data is stored in a MinIO server managed by the AD4GD project.",
+      "dct:accrualPeriodicity": "unknown",
+      "dct:identifier": "ad4gd_435b4998-ecbd-4dc3-bc26-64a0acef4bdb",
+      "dct:issued": "2025-03-11",
+      "dct:language": "eng",
+      "dct:license": [
+        "otherRestictions",
+        ""
+      ],
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dct:spatial": {
+        "@id": "_:N3f7d78ef5d2d4ed796e899cd7152a903"
+      },
+      "dct:title": "Geometries of Berlin lakes — Instance Segmentation",
+      "foaf:thumbnail": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/435b4998-ecbd-4dc3-bc26-64a0acef4bdb/attachments/Berlin_lakes_overview.png"
+      },
+      "dct:description": "Instance segmentation annotations produced by Timeworx.io from client-provided source data.",
+      "prov:wasDerivedFrom": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/435b4998-ecbd-4dc3-bc26-64a0acef4bdb",
+        "dct:title": "Geometries of Berlin lakes"
+      }
+    },
+    {
+      "@id": "_:N3f7d78ef5d2d4ed796e899cd7152a903",
+      "@type": "http://www.opengis.net/rdf#Polygon",
+      "http://www.opengis.net/rdf#asWKT": {
+        "@type": "http://www.opengis.net/rdf#WKTLiteral",
+        "@value": "<http://www.opengis.net/def/crs/OGC/1.3/CRS84>\n            Polygon((13.1487 52.364, 13.1487 52.6424, 13.6733 52.6424, 13.6733 52.364, 13.1487 52.364))"
+      }
+    }
+  ]
+}

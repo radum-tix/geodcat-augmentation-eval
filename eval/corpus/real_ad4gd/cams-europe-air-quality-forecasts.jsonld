@@ -1,0 +1,76 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/metadata/cams-europe-air-quality-forecasts",
+      "@type": "dcat:CatalogRecord",
+      "dct:issued": "2025-05-22",
+      "dct:modified": "2025-05-22",
+      "dct:references": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=cams-europe-air-quality-forecasts"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork?uuid=cams-europe-air-quality-forecasts"
+        }
+      ],
+      "foaf:primaryTopic": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/cams-europe-air-quality-forecasts"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork?uuid=cams-europe-air-quality-forecasts",
+      "dct:format": {
+        "@id": "_:Nd06e29d212424294a010bac00a2e9e94"
+      }
+    },
+    {
+      "@id": "_:Nd06e29d212424294a010bac00a2e9e94",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "text/html",
+      "rdfs:label": "HTML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=cams-europe-air-quality-forecasts",
+      "dct:format": {
+        "@id": "_:Nb58bfbe5d16f454b851dc3b9d5743a28"
+      }
+    },
+    {
+      "@id": "_:Nb58bfbe5d16f454b851dc3b9d5743a28",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "application/xml",
+      "rdfs:label": "XML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/resource/cams-europe-air-quality-forecasts",
+      "@type": "dcat:Dataset",
+      "dcat:keyword": "alder pollen: units: grains m<sup>-3</sup> ammonia: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" birch pollen: units: grains m<sup>-3</sup> carbon monoxide: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" formaldehyde: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" glyoxal: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" grass pollen: units: grains m<sup>-3</sup> mugwort pollen: units: grains m<sup>-3</sup> nitrogen dioxide: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" nitrogen monoxide: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" non-methane volatile organic compounds vocs : units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" olive pollen: units: grains m<sup>-3</sup> ozone: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" pm10 dust: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" pm10 sea salt dry : units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" pm10 wildfires: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" pm2 5 ammonium: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" pm2 5 nitrate: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" pm2 5 residential elementary carbon: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" pm2 5 secondary inorganic aerosol: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" pm2 5 sulphate: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" pm2 5 total elementary carbon: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" pm2 5 total organic matter: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" \"particulate matter < 10 \\xb5m pm10 \": units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" \"particulate matter < 2 5 \\xb5m pm2 5 \": units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" peroxyacyl nitrates: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\" ragweed pollen: units: grains m<sup>-3</sup> sulphur dioxide: units: \"grib: kg m<sup>-3</sup> netcdf: \\xb5g m<sup>-3</sup>\"",
+      "dcat:theme": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/climatologyMeteorologyAtmosphere"
+      },
+      "dct:abstract": "This dataset provides daily air quality analyses and forecasts for Europe. \nCAMS produces specific daily air quality analyses and forecasts for the European\ndomain at significantly higher spatial resolution (0.1 degrees, approx. 10km)\nthan is available from the global analyses and forecasts. The production is\nbased on an ensemble of eleven air quality forecasting systems across Europe. A\nmedian ensemble is calculated from individual outputs, since ensemble products\nyield on average better performance than the individual model products. The\nspread between the eleven models are used to provide an estimate of the forecast\nuncertainty. The analysis combines model data with observations provided by the\nEuropean Environment Agency (EEA) into a complete and consistent dataset using\nvarious data assimilation techniques depending upon the air-quality forecasting\nsystem used. In parallel, air quality forecasts are produced once a day for the\nnext four days. Both the analysis and the forecast are available at hourly time\nsteps and multiple height levels.\nNote that only nitrogen monoxide, nitrogen dioxide, sulphur dioxide, ozone,\nPM2.5, PM10 and dust are regularly validated against in situ observations, and\ntherefore forecasts of all other variables are unvalidated and should be\nconsidered experimental.",
+      "dct:accrualPeriodicity": "asNeeded",
+      "dct:identifier": "cams-europe-air-quality-forecasts",
+      "dct:issued": "2020-02-06",
+      "dct:publisher": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/organization/ECMWF"
+      },
+      "dct:title": "CAMS European air quality forecasts",
+      "dct:updated": "2020-02-06",
+      "foaf:thumbnail": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/cams-europe-air-quality-forecasts/attachments/overview_4e21f3b83980b68134ee3b2b792f5f0fdb3132d8c545becbba8cd3d801f66411.webp"
+      }
+    }
+  ]
+}

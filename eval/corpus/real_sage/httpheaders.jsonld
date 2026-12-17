@@ -1,0 +1,80 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "HTTPHeaders",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "Y2RfSFRUUEhlYWRlcnM=:SFRUUEhlYWRlcnM=:MWY0ODU5MTctMDRlNi00ODdmLTg1MGUtNTdhMDE5Y2Y3MTdm",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PULL"
+          },
+          "dcat:accessService": {
+            "@id": "13b0655d-cc9f-41b9-88e9-75774537ba05",
+            "@type": "dcat:DataService"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PUSH"
+          },
+          "dcat:accessService": {
+            "@id": "2085fe6c-7e5e-42dd-95ea-b3894659ab82",
+            "@type": "dcat:DataService"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "1.0",
+      "edc:name": "HTTP Headers test",
+      "edc:metadata": {
+        "dct:identifier": "HTTPHeaders",
+        "dct:title": "HTTP Headers test",
+        "dct:description": "For texting purposes only"
+      },
+      "edc:proxyQueryParams": "true",
+      "edc:id": "HTTPHeaders",
+      "edc:contenttype": "text/html",
+      "edc:baseUrl": "https://www.ogc3.grumets.cat/cgi-bin/cgi_temp.cgi",
+      "edc:baseUrlDownloadable": "true"
+    }
+  ]
+}

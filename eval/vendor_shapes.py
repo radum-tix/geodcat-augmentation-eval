@@ -16,6 +16,8 @@ Outputs into `tests/fixtures/shacl/geodcat-ap-3.0/`:
     contexts/geodcat-ap.jsonld      # SEMICeu GeoDCAT-AP context
     contexts/dcat3.jsonld           # W3C DCAT 3 context
     contexts/dcat2.jsonld           # W3C DCAT 2 context
+    contexts/edc-management-v2.jsonld  # EDC Management API context, carried
+                                    # verbatim by federated-catalogue records
 
 Then rewrites the table in `PROVENANCE.md` with the upstream URL, sha256,
 and retrieval timestamp for every file. Re-running overwrites all entries
@@ -27,7 +29,7 @@ Why this is a script rather than a one-shot download in CI:
     not on the sandbox allow-list, and we explicitly do not want CI to
     depend on internet availability for the SHACL conformance gate.
   * Tying the snapshot to a specific upstream commit (see `_SHAPES_COMMIT`)
-    pins Table 1's numbers — re-bumping the commit re-bumps the table.
+    pins E1's numbers — re-bumping the commit re-bumps the table.
 """
 from __future__ import annotations
 
@@ -108,6 +110,18 @@ _SOURCES: list[VendorEntry] = [
     ),
     VendorEntry(relpath="contexts/dcat3.jsonld", url="https://www.w3.org/ns/dcat3.jsonld"),
     VendorEntry(relpath="contexts/dcat2.jsonld", url="https://www.w3.org/ns/dcat2.jsonld"),
+    # Not a GeoDCAT-AP artefact. Records harvested from an EDC federated
+    # catalogue carry this context URL verbatim, so the conformance gate
+    # needs it on disk or it reaches the network per row. w3id.org
+    # 303-redirects to the GitHub Pages copy, which is listed as the
+    # fallback so a re-vendor survives the redirector going down.
+    VendorEntry(
+        relpath="contexts/edc-management-v2.jsonld",
+        url="https://w3id.org/edc/connector/management/v2",
+        alt_urls=(
+            "https://eclipse-edc.github.io/Connector/context/management-context-v2.jsonld",
+        ),
+    ),
 ]
 
 

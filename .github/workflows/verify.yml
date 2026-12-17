@@ -1,0 +1,127 @@
+# Does this repository still produce the numbers it reports?
+#
+# The README claimed "four CI gates" for five releases while there was
+# no CI at all. This workflow is what makes that claim true, and it is
+# deliberately more than a test run: a passing test suite says the code
+# is self-consistent, not that the committed tables came out of it. The
+# regeneration step is the one that checks the second thing.
+#
+# It runs the same six gates as `make verify`, in the same order,
+# fastest first. Every one is a plain Python command, so a reviewer
+# without GitHub Actions is not shut out — `make verify` locally is the
+# same six. CI is explicitly beyond what the open-science methodology
+# this artifact follows asks for; there, verification is a human
+# reproducing the work. This runs the gates on every push so a
+# regression is caught by the author rather than by that person.
+#
+# One job, not five. Installing the locked environment pulls `torch`
+# and, on Linux, its CUDA runtime wheels — some 2.5 GB. Three parallel
+# jobs would download that three times to run gates that together take
+# under ten minutes. The gates are conditioned on `always()` instead, so
+# a failure in one does not hide the others: you get the full picture
+# from one run and one install.
+#
+# Not covered here, and stated rather than left to be noticed:
+#   * The four harvesters. They need internet and would write a new
+#     snapshot of catalogues that have moved on since. The corpus is a
+#     committed observation, not something CI may refresh.
+#   * E4. Panel (b) is wall-clock timing on whatever runner GitHub
+#     allocates; panel (a) is measured against an HTTP service that is
+#     deliberately not part of this repository.
+#   * Platform. This runs on Linux x86-64. The committed results were
+#     produced on macOS arm64, which is what eval/results/provenance/
+#     records. Byte-identical regeneration across both is a stronger
+#     claim than the artifact makes; see REPRODUCIBILITY.md.
+
+name: verify
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: six gates
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # .python-version carries the exact interpreter the committed
+      # results were produced under. If this step fails because that
+      # patch release is no longer available, that is worth knowing
+      # rather than papering over with a looser range.
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+          cache: pip
+          cache-dependency-path: requirements.lock
+
+      # The lock is the closure of requirements*.txt as resolved on the
+      # machine that produced the committed results. Installing it here
+      # also pulls the CUDA runtime wheels torch needs on Linux and not
+      # on macOS; gate 1 reports those as platform additions rather than
+      # failing, which is the honest reading of a version lock.
+      - name: Install the locked environment
+        id: install
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.lock
+
+      - name: Gate 1 — the lock describes this environment
+        if: always() && steps.install.outcome == 'success'
+        run: python -m eval.lock_requirements --check
+
+      - name: Gate 2 — every results CSV matches its declared schema
+        if: always() && steps.install.outcome == 'success'
+        run: python -m eval.make_dictionaries --check
+
+      - name: Gate 3 — the deposit metadata matches the repository
+        if: always() && steps.install.outcome == 'success'
+        run: |
+          python -m eval.make_deposit_metadata --check
+          python -m eval.make_ro_crate --check
+
+      - name: Gate 4 — committed results still hash to what their run recorded
+        if: always() && steps.install.outcome == 'success'
+        run: python -m eval.provenance --verify
+
+      - name: Gate 5 — test suite
+        if: always() && steps.install.outcome == 'success'
+        run: python -m pytest -q
+
+      # The gate that ties the paper's tables to the code. Re-runs E1,
+      # E2 and E3 and byte-compares every file they write
+      # against what is committed.
+      - name: Gate 6 — the committed tables regenerate
+        id: regeneration
+        if: always() && steps.install.outcome == 'success'
+        run: python -m eval.check_regeneration
+
+      # If gate 5 failed, the regenerated files are still on disk and the
+      # committed ones are in git. Publish the difference so it can be
+      # read without re-running anything locally.
+      - name: What differed
+        if: always() && steps.regeneration.outcome == 'failure'
+        run: |
+          git --no-pager diff --stat -- eval/results/ || true
+          git --no-pager diff -- eval/results/ > regeneration.diff || true
+
+      - name: Upload the difference
+        if: always() && steps.regeneration.outcome == 'failure'
+        uses: actions/upload-artifact@v4
+        with:
+          name: regeneration-diff
+          path: regeneration.diff
+          if-no-files-found: ignore

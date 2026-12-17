@@ -28,6 +28,60 @@ def _is_dataset_type(t: Any) -> bool:
     return False
 
 
+def reachable_nodes(graph_doc: dict, root: dict) -> list[dict]:
+    """Nodes in `@graph` reachable from `root` by `@id` reference, minus root.
+
+    A client may inline its structured objects (a `dct:spatial` whose value
+    is a nested dict) or hoist them into sibling `@graph` entries that the
+    dataset points at by `@id`. Both are valid JSON-LD and mean the same
+    thing, but only the inlined form survives being reduced to a single
+    node. Callers that rebuild `@graph` must carry these along or they
+    emit dangling references: the predicate is still there, its object is
+    gone.
+
+    Traversal is by `@id` only. Blank-node identifiers count, since that is
+    how RDF-derived JSON-LD (rdflib, jena, any RDF/XML crosswalk) normally
+    expresses a geometry or a contact point.
+    """
+    nodes = graph_doc.get("@graph", [])
+    if not isinstance(nodes, list):
+        return []
+    by_id: dict[str, dict] = {}
+    for node in nodes:
+        if isinstance(node, dict) and isinstance(node.get("@id"), str):
+            by_id.setdefault(node["@id"], node)
+
+    seen: set[int] = {id(root)}
+    ordered: list[dict] = []
+    stack: list[dict] = [root]
+    while stack:
+        current = stack.pop()
+        for key, value in current.items():
+            if key == "@id":
+                continue
+            for ref in _iter_id_refs(value):
+                target = by_id.get(ref)
+                if target is None or id(target) in seen:
+                    continue
+                seen.add(id(target))
+                ordered.append(target)
+                stack.append(target)
+    return ordered
+
+
+def _iter_id_refs(value: Any):
+    """Every `@id` string appearing anywhere inside `value`."""
+    if isinstance(value, dict):
+        ref = value.get("@id")
+        if isinstance(ref, str):
+            yield ref
+        for inner in value.values():
+            yield from _iter_id_refs(inner)
+    elif isinstance(value, list):
+        for item in value:
+            yield from _iter_id_refs(item)
+
+
 def clone(node: dict) -> dict:
     return copy.deepcopy(node)
 

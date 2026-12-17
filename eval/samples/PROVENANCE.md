@@ -39,7 +39,7 @@ For every row, the script supplies:
 | `segmentation_type` | `INSTANCE` | matches `eval/run_e1_conformance.py` |
 | `coco_access_url` | `https://example.org/coco/{{job_id}}.json` | matches `eval/run_e1_conformance.py` |
 
-These are the same values E1 used when it produced the paper's Table 1
+These are the same values E1 used when it produced the reported
 conformance numbers, so the per-row SHACL outcomes here line up with the
 E1 totals.
 
@@ -59,8 +59,11 @@ eval/samples/
 │   ├── <id>.augmented.jsonld           # ai_ready synthetic rows
 │   └── <id>.skeleton.jsonld            # legacy synthetic rows
 ├── real/
-│   └── <slug>.augmented.jsonld         # one per real-corpus record
-├── conformance.csv                     # SHACL pass/fail per sample
+│   └── <slug>.augmented.jsonld         # one per data.europa.eu record
+├── real_agrospai/
+│   └── <slug>.augmented.jsonld         # one per AgrospAI record
+├── conformance.csv                     # SHACL pass/fail per sample,
+│                                       # with a `source` column
 └── PROVENANCE.md                       # this file
 ```
 
@@ -84,6 +87,6 @@ is the captured library output, not the prose version.
 
 ## SHACL conformance summary (last run)
 
-- Records: **60**
-- Conforming (no `sh:Violation`): **59**
+- Records: **169**
+- Conforming (no `sh:Violation`): **94**
 - Validation backend: `tests.shacl_helpers.validate`

@@ -1,0 +1,67 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xslUtils="java:org.fao.geonet.util.XslUtil" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:void="http://www.w3.org/TR/void/" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dct="http://purl.org/dc/terms/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+      <dcat:CatalogRecord rdf:about="https://catalogue.grumets.cat/geonetwork/metadata/364a81a6-cdbd-4446-a80c-5201534d66fd">
+        <foaf:primaryTopic rdf:resource="https://catalogue.grumets.cat/geonetwork/resource/364a81a6-cdbd-4446-a80c-5201534d66fd" />
+        <dct:issued>2025-08-29</dct:issued>
+        <dct:modified>2025-08-29</dct:modified>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=364a81a6-cdbd-4446-a80c-5201534d66fd">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>application/xml</rdf:value>
+                <rdfs:label>XML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork?uuid=364a81a6-cdbd-4446-a80c-5201534d66fd">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>text/html</rdf:value>
+                <rdfs:label>HTML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+      </dcat:CatalogRecord>
+      <dcat:Dataset rdf:about="https://catalogue.grumets.cat/geonetwork/resource/364a81a6-cdbd-4446-a80c-5201534d66fd">
+        <dct:identifier>364a81a6-cdbd-4446-a80c-5201534d66fd</dct:identifier>
+        <dct:title>AirGradient Air Quality Data from Aston University experiments</dct:title>
+        <dct:abstract>AirGradient is an initiative producing open-sourced sensor platform design for monitoring of outdoor air quality. This online dataset consists of data from AirGradient sensors (Open Air model O-1PST) which has been ingested to a data harmonisation platform and semantically enriched in order to disambiguate the meaning of column names. The metadata describing data columns can be retrieved by making a request to: https://rn3rb93aq5.execute-api.eu-west-2.amazonaws.com/prod/sensor-platform-type/sensor_metadata/5
+
+Useful links
+Main landing page: https://www.airgradient.com/
+User community forum: https://forum.airgradient.com/
+Documentation on data licensing: https://www.airgradient.com/documentation/data-ownership-and-sharing/
+Data access API: https://api.airgradient.com/public/docs/api/v1/
+
+
+Measurement Types.
+Meteorological data:
+Air temperature (in °C), 
+Relative humidity (in %), 
+Air quality data: 
+Particulate matter:  PM1, PM2.5, PM10 (in µg/m3), 
+Carbon dioxide: CO2 (in ppm),
+Nitrogen oxides: NOx,
+Total Volatile Organic Compunds: TVOCs (in ppb).
+
+Data Sources:
+CSV files</dct:abstract>
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/climatologyMeteorologyAtmosphere" />
+        <foaf:thumbnail rdf:resource="https://github.com/AD4GD/Component-AirQualityDataIngestion/raw/main/.github/resources/AAQAPI.webp" />
+        <dct:spatial>
+          <ogc:Polygon xmlns:ogc="http://www.opengis.net/rdf#">
+            <ogc:asWKT rdf:datatype="http://www.opengis.net/rdf#WKTLiteral">&lt;http://www.opengis.net/def/crs/OGC/1.3/CRS84&gt;
+            Polygon((-2.3349 52.2358, -2.3349 52.7548, -1.1109 52.7548, -1.1109 52.2358, -2.3349 52.2358))</ogc:asWKT>
+          </ogc:Polygon>
+        </dct:spatial>
+        <dct:issued>2025-08-25</dct:issued>
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/AirGradient" />
+        <dct:accrualPeriodicity>daily</dct:accrualPeriodicity>
+        <dct:language>eng</dct:language>
+        <dcat:distribution rdf:resource="https://www.airgradient.com/" />
+        <dcat:dataQuality />
+      </dcat:Dataset>
+    </rdf:RDF>

@@ -1,0 +1,78 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "LULC_2017_30m",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "TFVMQy0yMDE3X2NvbnRyYWN0:TFVMQ18yMDE3XzMwbQ==:NTc3YTZhOWMtYWUxNy00YjQ4LWI3ZjUtNjQyYmFkNDUzNzM2",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": [],
+        "odrl:assignee": "BG",
+        "odrl:assigner": "IS"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PULL"
+          },
+          "dcat:accessService": {
+            "@id": "0bdd8b43-5f0a-4a61-abfa-739496dfbed4",
+            "@type": "dcat:DataService"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PUSH"
+          },
+          "dcat:accessService": {
+            "@id": "44408919-ee31-4abb-a849-fc73a96690f0",
+            "@type": "dcat:DataService"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "",
+      "edc:name": "LULC 2017",
+      "edc:metadata": {},
+      "edc:proxyQueryParams": "true",
+      "edc:id": "LULC_2017_30m",
+      "edc:contenttype": "application/x-mmzx",
+      "edc:baseUrl": "https://www.infoambiental.grumets.cat/MapesCobertes_i_Usos/v_2/UsosCobertes_2017_30m.mmzx",
+      "edc:baseUrlDownloadable": "true"
+    }
+  ]
+}

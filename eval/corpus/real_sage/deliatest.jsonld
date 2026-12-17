@@ -1,0 +1,86 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "deliatest",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "QXNzZXRPbmx5Rm9yRWR3aW4=:ZGVsaWF0ZXN0:ZmYzMDRlMmMtNzFiOC00ZTdhLWE4OWItYzcwZDBmMWNkMTVh",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          },
+          "odrl:constraint": {
+            "odrl:leftOperand": {
+              "@id": "https://w3id.org/psnc/policy/v1/participant"
+            },
+            "odrl:operator": {
+              "@id": "odrl:isAnyOf"
+            },
+            "odrl:rightOperand": "did:web:edwin-identity-hub-sage-data-space.apps.bst2.paas.psnc.pl:edwin"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": [],
+        "odrl:assigner": "did:web:sage-public-identity-hub-sage-data-space.apps.bst2.paas.psnc.pl:nttdestest"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PULL"
+          },
+          "dcat:accessService": {
+            "@id": "f2d67f14-ef53-47ee-9b3d-6990476ca33b",
+            "@type": "dcat:DataService"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PUSH"
+          },
+          "dcat:accessService": {
+            "@id": "79bfa540-6085-4d17-be01-93a17950bcb2",
+            "@type": "dcat:DataService"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "1.0",
+      "edc:name": "testDelia2",
+      "edc:metadata": {},
+      "edc:proxyQueryParams": "true",
+      "edc:id": "deliatest",
+      "edc:contenttype": "application/json",
+      "edc:baseUrl": "https//:www.ejemplo.es",
+      "edc:baseUrlDownloadable": "true"
+    }
+  ]
+}

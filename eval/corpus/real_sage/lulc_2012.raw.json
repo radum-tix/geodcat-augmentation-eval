@@ -1,0 +1,59 @@
+{
+  "@id": "LULC_2012",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "TFVMQy0yMDEyLXJlc3RyaWN0ZWQ=:TFVMQ18yMDEy:ZTc2YWRmNjItYmIxMi00MzBiLTk0NGUtN2E0ZTk5NmEwM2Fk",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      },
+      "odrl:constraint": {
+        "odrl:leftOperand": {
+          "@id": "edc:regionLocation"
+        },
+        "odrl:operator": {
+          "@id": "odrl:eq"
+        },
+        "odrl:rightOperand": "es"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "0cf9f571-0217-42d6-9504-2edbc739f0f2",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "ab7ebd39-da0c-48ce-ae75-fce67232187c",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "1.0",
+  "edc:name": "LULC 2012 30m",
+  "edc:metadata": {},
+  "edc:proxyQueryParams": "true",
+  "edc:id": "LULC_2012",
+  "edc:contenttype": "application/x-mmzx",
+  "edc:baseUrl": "https://www.infoambiental.grumets.cat/MapesCobertes_i_Usos/UsosCobertes_2012.mmzx",
+  "edc:baseUrlDownloadable": "true"
+}

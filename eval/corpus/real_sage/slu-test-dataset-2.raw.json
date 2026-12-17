@@ -1,0 +1,50 @@
+{
+  "@id": "Slu-test-dataset-2",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "U0xVIHRlc3Qgb2ZmZXIgMg==:U2x1LXRlc3QtZGF0YXNldC0y:NmFmZDJhYzYtZGZhZS00MWEzLWFjNmMtYmQxNTcyMmQ4Y2Vm",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "f5a2c618-d388-4c77-a89a-15fa00814a7c",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "973259e8-dd4f-47a7-a57f-a4340e0e66e4",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "",
+  "edc:name": "SLu Test Datasets 02",
+  "edc:metadata": {},
+  "edc:proxyQueryParams": "true",
+  "edc:id": "Slu-test-dataset-2",
+  "edc:contenttype": "application/json",
+  "edc:baseUrl": "https://www.slu.se/en/about-slu/organisation/departments/forest-resource-management/miljoanalys/nfi",
+  "edc:baseUrlDownloadable": "true"
+}

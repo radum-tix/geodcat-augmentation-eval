@@ -1,0 +1,115 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/resource/MUCSC-OSM_YYYY_30_m",
+      "@type": "dcat:Dataset",
+      "dcat:dataQuality": "Vidal-Macua JJ, Zabala A, Ninyerola M, Pons X (2017) Developing spatially and thematically detailed backdated maps for land cover studies. International Journal of Digital Earth 10 (2): 175-206. https://dx.doi.org/10.1080/17538947.2016.1213320 <<*>> Padial-Iglesias M, Serra P, Ninyerola M, Pons X. A Framework of Filtering Rules over Ground Truth Samples to Achieve Higher Accuracy in Land Cover Maps. Remote Sensing. 2021; 13(14):2662. https://doi.org/10.3390/rs13142662",
+      "dcat:granularity": "70000",
+      "dcat:keyword": [
+        "Remote Sensing",
+        "cartography (maps)",
+        "land cover",
+        "Land Use"
+      ],
+      "dcat:theme": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/AD4GD%20project%20category/Pilot 2"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/Tesaurus%20del%20MiraMon%20-%20Lloc/Catalunya"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/Continents%2C%20countries%2C%20sea%20regions%20of%20the%20world./"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/farming"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/biota"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/imageryBaseMapsEarthCover"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/inlandWaters"
+        }
+      ],
+      "dct:abstract": "Additional preprocessing of The Land Use Land Cover Map of Catalonia carried out using Open Street Map data. The Land Use Land Cover Map of Catalonia is obtained through automatic classification of Landsat and Sentinel-2 images with a spatial resolution of 30 m and 10 m, with auxiliary information provided by the Generalitat de Catalunya. A specific methodology has been applied to improve the temporal consistency of the entire MUCSC series.",
+      "dct:identifier": "MUCSC-OSM_YYYY_30_m",
+      "dct:issued": "2024-06-04",
+      "dct:language": "eng",
+      "dct:license": "otherRestrictions",
+      "dct:publisher": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/organization/Aston%20University"
+      },
+      "dct:spatial": {
+        "@id": "_:N4f7337b948604bc6a1a0efcbb14bd844"
+      },
+      "dct:title": "Land Use Land Cover Map of Catalonia, enriched with OSM",
+      "dct:updated": "2024-07-05",
+      "foaf:thumbnail": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/srv/api/records/7e034902-1a99-4ff9-823e-84dd5c452d85/attachments/lulc_upd.png"
+      }
+    },
+    {
+      "@id": "_:N4f7337b948604bc6a1a0efcbb14bd844",
+      "@type": "http://www.opengis.net/rdf#Polygon",
+      "http://www.opengis.net/rdf#asWKT": {
+        "@type": "http://www.opengis.net/rdf#WKTLiteral",
+        "@value": "<http://www.opengis.net/def/crs/OGC/1.3/CRS84>\n            Polygon((0.0646708505295 40.512244854855, 0.0646708505295 42.88398258755, 3.362165420945 42.88398258755, 3.362165420945 40.512244854855, 0.0646708505295 40.512244854855))"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/metadata/7e034902-1a99-4ff9-823e-84dd5c452d85",
+      "@type": "dcat:CatalogRecord",
+      "dct:issued": "2024-09-04",
+      "dct:modified": "2024-09-04",
+      "dct:references": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=7e034902-1a99-4ff9-823e-84dd5c452d85"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork?uuid=7e034902-1a99-4ff9-823e-84dd5c452d85"
+        }
+      ],
+      "foaf:primaryTopic": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/MUCSC-OSM_YYYY_30_m"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=7e034902-1a99-4ff9-823e-84dd5c452d85",
+      "dct:format": {
+        "@id": "_:Ncd7cd6b3456c46d0a7733ff0158109df"
+      }
+    },
+    {
+      "@id": "_:Ncd7cd6b3456c46d0a7733ff0158109df",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "application/xml",
+      "rdfs:label": "XML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork?uuid=7e034902-1a99-4ff9-823e-84dd5c452d85",
+      "dct:format": {
+        "@id": "_:N50d07c1af9de4642990a37bab68d321d"
+      }
+    },
+    {
+      "@id": "_:N50d07c1af9de4642990a37bab68d321d",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "text/html",
+      "rdfs:label": "HTML"
+    }
+  ]
+}

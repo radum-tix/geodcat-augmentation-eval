@@ -1,0 +1,94 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=f14ec4da-dfb3-47a3-8ad8-7d44ea927e2b",
+      "dct:format": {
+        "@id": "_:Nb3d787eae3a949548e5a806263f789e5"
+      }
+    },
+    {
+      "@id": "_:Nb3d787eae3a949548e5a806263f789e5",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "application/xml",
+      "rdfs:label": "XML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork?uuid=f14ec4da-dfb3-47a3-8ad8-7d44ea927e2b",
+      "dct:format": {
+        "@id": "_:Nc37f079ad93241ac9dd7d05f56ebe862"
+      }
+    },
+    {
+      "@id": "_:Nc37f079ad93241ac9dd7d05f56ebe862",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "text/html",
+      "rdfs:label": "HTML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/resource/f14ec4da-dfb3-47a3-8ad8-7d44ea927e2b",
+      "@type": "dcat:Dataset",
+      "dcat:dataQuality": "This dataset was obtain from PurpleAir (https://www2.purpleair.com/).\nSensor ID 5428.\nSensor type: Classic PurpleAir PA-II particulate sensor (https://www2.purpleair.com/products/purpleair-pa-ii).\nDual Laser Particle Counters (PMS-5003)\nPressure, Temperature & Humidity Sensor (BME280)",
+      "dcat:distribution": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/srv/api/records/f14ec4da-dfb3-47a3-8ad8-7d44ea927e2b/attachments/5428%202023-10-22%202023-10-23%2030-Minute%20Average.csv"
+      },
+      "dcat:keyword": "",
+      "dcat:theme": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/AD4GD%20project%20category/Pilot 3"
+      },
+      "dct:abstract": "This sample data file was downloaded from PurpleAir data provider. The CSV file contains data for outdoor air quality sensor (sensor ID 5428) for 1 day (2023-10-22) aggregated to 30-minute average. \nLatitude and Longitude data fields are not available for historic data.\n\nAvailable data fields:\ntime_stamp\nrssi\nuptime\npa_latency\nmemory\nhumidity\nhumidity_a\nhumidity_b\ntemperature\ntemperature_a\ntemperature_b\npressure\npressure_a\npressure_b\nvoc\nvoc_a\nvoc_b\nanalog_input\npm2.5_alt\npm2.5_alt_a\npm2.5_alt_b\nscattering_coefficient\nscattering_coefficient_a\nscattering_coefficient_b\ndeciviews\ndeciviews_a\ndeciviews_b\nvisual_range\nvisual_range_a\nvisual_range_b\n0.3_um_count\n0.3_um_count_a\n0.3_um_count_b\n0.5_um_count\n0.5_um_count_a\n0.5_um_count_b\n1.0_um_count\n1.0_um_count_a\n1.0_um_count_b\n2.5_um_count\n2.5_um_count_a\n2.5_um_count_b\n5.0_um_count\n5.0_um_count_a\n5.0_um_count_b\n10.0_um_count\n10.0_um_count_a\n10.0_um_count_b\npm1.0_cf_1\npm1.0_cf_1_a\npm1.0_cf_1_b\npm1.0_atm\npm1.0_atm_a\npm1.0_atm_b\npm2.5_atm\npm2.5_atm_a\npm2.5_atm_b\npm2.5_cf_1\npm2.5_cf_1_a\npm2.5_cf_1_b\npm10.0_atm\npm10.0_atm_a\npm10.0_atm_b\npm10.0_cf_1\npm10.0_cf_1_a\npm10.0_cf_1_b",
+      "dct:accrualPeriodicity": "asNeeded",
+      "dct:identifier": "f14ec4da-dfb3-47a3-8ad8-7d44ea927e2b",
+      "dct:language": "eng",
+      "dct:license": [
+        "otherRestrictions",
+        "Before accessing our API, please be sure to read our Terms of Service (https://www.purpleair.com/terms). A few Terms of Service requirements to be aware of when using the PurpleAir API:\n * Grantback license (see Section 4.4 of the Terms of Service (https://www.purpleair.com/terms))\n * Attribution (see Section 4.8 of the Terms of Service (https://www.purpleair.com/terms) and Attribution page (https://www.purpleair.com/attribution))\n* Limited data distribution to one-level removed (see Section 4.3 of the Terms of Service (https://www.purpleair.com/terms)), i.e., a user of PurpleAir API can utilize PurpleAir data to provide to an end-user (e.g., a viewer of a map or user of an app), but cannot resell data or an API modeled from PurpleAir data\n* Fair Use Policy (see Exhibit A of the Terms of Service (https://www.purpleair.com/terms))"
+      ],
+      "dct:publisher": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/organization/Aston%20University"
+      },
+      "dct:spatial": {
+        "@id": "_:N6bed6e4a54ad4134b9ee3778920b0dea"
+      },
+      "dct:title": "PurpleAir Outdoor Sensor Air Quality Data Sample for AD4GD (Sensor ID 5428)",
+      "foaf:thumbnail": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/srv/api/records/f14ec4da-dfb3-47a3-8ad8-7d44ea927e2b/attachments/Screenshot%202023-10-26%20at%2015-35-22%20Real-Time%20Air%20Quality%20Map%20PurpleAir.png"
+      }
+    },
+    {
+      "@id": "_:N6bed6e4a54ad4134b9ee3778920b0dea",
+      "@type": "http://www.opengis.net/rdf#Polygon",
+      "http://www.opengis.net/rdf#asWKT": {
+        "@type": "http://www.opengis.net/rdf#WKTLiteral",
+        "@value": "<http://www.opengis.net/def/crs/OGC/1.3/CRS84>\n            Polygon((10.8962 43.9226, 10.8962 43.9405, 10.9347 43.9405, 10.9347 43.9226, 10.8962 43.9226))"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/metadata/f14ec4da-dfb3-47a3-8ad8-7d44ea927e2b",
+      "@type": "dcat:CatalogRecord",
+      "dct:issued": "2024-09-04",
+      "dct:modified": "2024-09-04",
+      "dct:references": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=f14ec4da-dfb3-47a3-8ad8-7d44ea927e2b"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork?uuid=f14ec4da-dfb3-47a3-8ad8-7d44ea927e2b"
+        }
+      ],
+      "foaf:primaryTopic": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/f14ec4da-dfb3-47a3-8ad8-7d44ea927e2b"
+      }
+    }
+  ]
+}

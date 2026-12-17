@@ -15,10 +15,11 @@ Design notes:
   (GeoDCAT-AP uses some) actually run.
 * Only `sh:Violation` counts as a failure; `sh:Warning` and `sh:Info` are
   collected separately so the conformance gate stays signal, and the
-  paper's "warning taxonomy" footnote (Table 1) has the raw shape IDs.
-* A `pyld` document loader override resolves the upstream URLs of the
-  vendored JSON-LD contexts back to the local files, so client inputs that
-  reference the official context URLs parse offline.
+  paper's "warning taxonomy" footnote on E1 has the raw shape IDs.
+* `install_offline_context_loader` resolves the upstream URLs of the
+  vendored JSON-LD contexts back to the local files, in both rdflib's
+  JSON-LD parser and `pyld`, so client inputs that reference the official
+  context URLs parse offline.
 """
 from __future__ import annotations
 
@@ -42,21 +43,63 @@ _CONTEXT_URL_TO_FILE: dict[str, str] = {
     # The GeoDCAT-AP context — pyld will substitute the published location.
     "https://semiceu.github.io/GeoDCAT-AP/releases/3.0.0/context/geodcat-ap.jsonld": "geodcat-ap.jsonld",
     "https://raw.githubusercontent.com/SEMICeu/GeoDCAT-AP/master/releases/3.0.0/context/geodcat-ap.jsonld": "geodcat-ap.jsonld",
+    # The EDC Management API context. Records harvested from a data-space
+    # connector's federated catalogue carry this URL in their `@context`
+    # verbatim (see `eval/harvest_dataspace.py`), so without it here the
+    # conformance gate would quietly reach the network for every such row.
+    # w3id.org 303-redirects to the eclipse-edc GitHub Pages copy; both
+    # spellings are mapped so whichever the document carries resolves.
+    "https://w3id.org/edc/connector/management/v2": "edc-management-v2.jsonld",
+    "https://eclipse-edc.github.io/Connector/context/management-context-v2.jsonld": "edc-management-v2.jsonld",
 }
 
 
-# --- pyld offline document loader ------------------------------------------
+# --- offline context loader ------------------------------------------------
+
+
+def _vendored_context(url: str):
+    """The vendored context document for `url`, or None if it is not vendored."""
+    filename = _CONTEXT_URL_TO_FILE.get(url)
+    if not filename:
+        return None
+    return json.loads((CONTEXTS_DIR / filename).read_text(encoding="utf-8"))
+
+
+def _install_rdflib_context_loader() -> None:
+    """Make rdflib's JSON-LD parser read the vendored contexts from disk.
+
+    rdflib fetches a URL-valued `@context` through the `source_to_json`
+    name its context module imports. That name is wrapped here so a
+    vendored URL is answered from the local file; any other source goes
+    to the original function unchanged.
+    """
+    from rdflib.plugins.shared.jsonld import context as rdflib_context
+
+    current = rdflib_context.source_to_json
+    if getattr(current, "_serves_vendored_contexts", False):
+        return
+
+    def _source_to_json(source, *args, **kwargs):  # noqa: ANN001 — rdflib's signature
+        if isinstance(source, str):
+            document = _vendored_context(source)
+            if document is not None:
+                return document, None
+        return current(source, *args, **kwargs)
+
+    _source_to_json._serves_vendored_contexts = True  # type: ignore[attr-defined]
+    rdflib_context.source_to_json = _source_to_json
 
 
 def install_offline_context_loader() -> None:
-    """Make `pyld.jsonld` resolve the vendored contexts from disk.
+    """Resolve the vendored contexts from disk instead of over HTTP.
 
-    pyld is the JSON-LD parser rdflib uses. By default it issues HTTP GETs
-    when a graph's `@context` is a URL. After this call, any URL in
-    `_CONTEXT_URL_TO_FILE` is served from the local file instead.
+    Applies to rdflib's own JSON-LD parser and to `pyld`. After this call
+    any URL in `_CONTEXT_URL_TO_FILE` is served from the local file.
 
-    Idempotent: calling twice is harmless (we re-set the loader).
+    Idempotent: calling twice is harmless.
     """
+    _install_rdflib_context_loader()
+
     from pyld import jsonld as pyld  # type: ignore[import-not-found]
 
     def _loader(url: str, options=None):  # noqa: ANN001 — pyld's signature

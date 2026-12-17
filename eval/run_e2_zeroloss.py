@@ -1,4 +1,4 @@
-"""Experiment E2 — zero-loss augmentation (→ Table 2).
+"""Experiment E2 — zero-loss augmentation.
 
 For each AI-Ready manifest row, run the *real* `augment_ai_ready` and a
 baseline `regenerate_from_scratch` strategy, then diff each output against
@@ -16,8 +16,14 @@ Preservation accounting (per the brief):
 
 Outputs:
     eval/results/e2_per_record.csv    one row per (record, strategy)
-    eval/results/e2_zeroloss.csv      Table 2 — aggregated by
-                                      (origin, strategy)
+    eval/results/e2_zeroloss.csv      the reported aggregate — by
+                                      (source, strategy)
+
+Aggregation is per source, matching E1: the two real catalogues carry
+very different predicate vocabularies (data.europa.eu records lean on a
+`deuropa:` extension namespace, AgrospAI records on `pontus-x:` plus r5r
+HVD terms), so pooling them into one "real" preservation rate would hide
+which vocabulary the augmenter actually preserves.
 
 Run from the root folder:
 
@@ -41,6 +47,8 @@ from src.metadata.augmenter import augment_ai_ready
 from src.metadata.jsonld import find_dataset
 from src.metadata.types import SegmentationType
 from src.metadata import vocab
+
+from eval import provenance
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = REPO_ROOT / "eval" / "corpus" / "manifest.csv"
@@ -75,6 +83,7 @@ _CUSTOM_PREDS = (
 class PerRecord:
     id: str
     origin: str
+    source: str
     richness_tier: str
     strategy: str               # augment | regenerate_from_scratch
     client_triples_in: int
@@ -113,8 +122,8 @@ def _missing_manifest_reason() -> str | None:
 
 
 def _to_graph(doc: dict):
-    """Parse a JSON-LD dict to an rdflib.Graph. Installs the offline pyld
-    loader when the vendored contexts are present so real records (which
+    """Parse a JSON-LD dict to an rdflib.Graph. Installs the offline
+    context loader when the vendored contexts are present so real records (which
     carry URL-shaped @contexts) resolve to local files; synthetic records
     use inline contexts and don't need it.
     """
@@ -178,6 +187,13 @@ def _normalize_subtree(g, root) -> frozenset:
 
 
 def _matches(input_obj, candidate_obj, in_g, out_g) -> bool:
+    """Exact match: same literal signature, same IRI, or an identical
+    normalised subtree.
+
+    Deliberately strict — this is the relation Table 2's preservation rate
+    is defined over, and loosening it (to a subset, say) would let the
+    augmenter alter a client subtree while still scoring as zero-loss.
+    """
     from rdflib.term import BNode, Literal, URIRef
     if isinstance(input_obj, Literal):
         if isinstance(candidate_obj, Literal):
@@ -329,6 +345,17 @@ def _load_manifest() -> list[dict]:
         return list(csv.DictReader(f))
 
 
+def _source_of(row: dict) -> str:
+    """`source` with a backfill for manifests written before the column.
+
+    Mirrors `run_e1_conformance._with_source`: pre-multi-source snapshots
+    had exactly one real catalogue, so the inference is unambiguous.
+    """
+    return row.get("source") or (
+        "synthetic" if row.get("origin") == "synthetic" else "data.europa.eu"
+    )
+
+
 def _ai_ready_rows(manifest: list[dict]) -> Iterable[dict]:
     for row in manifest:
         if row.get("expected_path") == "ai_ready":
@@ -338,7 +365,8 @@ def _ai_ready_rows(manifest: list[dict]) -> Iterable[dict]:
 def _eval_one(input_doc: dict, row: dict, *, strategy: str) -> PerRecord:
     rid = row["id"]
     base = dict(
-        id=rid, origin=row["origin"], richness_tier=row["richness_tier"],
+        id=rid, origin=row["origin"], source=_source_of(row),
+        richness_tier=row["richness_tier"],
         strategy=strategy, client_triples_in=0, preserved=0, lost=0,
         preservation_rate=0.0, lost_predicates="", custom_pass_through="n/a",
     )
@@ -355,7 +383,8 @@ def _eval_one(input_doc: dict, row: dict, *, strategy: str) -> PerRecord:
     rate = preserved / client_in if client_in else 1.0
     custom = _custom_pass_through(output) if rid == "custom_predicates" else "n/a"
     return PerRecord(
-        id=rid, origin=row["origin"], richness_tier=row["richness_tier"],
+        id=rid, origin=row["origin"], source=_source_of(row),
+        richness_tier=row["richness_tier"],
         strategy=strategy, client_triples_in=client_in, preserved=preserved,
         lost=client_in - preserved, preservation_rate=round(rate, 4),
         lost_predicates=";".join(sorted(set(lost_preds))),
@@ -363,13 +392,41 @@ def _eval_one(input_doc: dict, row: dict, *, strategy: str) -> PerRecord:
     )
 
 
+# A record whose input expands to no RDF has no client assertion to lose:
+# the diff would find no root, and scoring it as either a loss or a perfect
+# preservation would both be wrong. Such rows are declared by the harvester
+# and left out of the measurement entirely, so the exit code keeps meaning
+# "something went wrong" rather than "the corpus contains a broken record,
+# as we already recorded". See
+# `eval/harvest_dataspace.UNMEASURABLE_INPUT_MARKER`.
+_UNMEASURABLE_INPUT_MARKER = "unmeasurable-input:"
+
+
+def _is_unmeasurable(row: dict) -> bool:
+    return _UNMEASURABLE_INPUT_MARKER in (row.get("known_input_issues") or "")
+
+
 def run() -> list[PerRecord]:
     manifest = _load_manifest()
     out: list[PerRecord] = []
+    n_unmeasurable = 0
     for row in _ai_ready_rows(manifest):
+        if _is_unmeasurable(row):
+            n_unmeasurable += 1
+            print(
+                f"  excluded {row['id']}: input expands to no RDF "
+                f"(declared unmeasurable in the manifest)",
+                file=sys.stderr,
+            )
+            continue
         input_doc = json.loads((REPO_ROOT / row["path"]).read_text(encoding="utf-8"))
         out.append(_eval_one(input_doc, row, strategy="augment"))
         out.append(_eval_one(input_doc, row, strategy="regenerate_from_scratch"))
+    if n_unmeasurable:
+        print(
+            f"  {n_unmeasurable} record(s) excluded as unmeasurable",
+            file=sys.stderr,
+        )
     return out
 
 
@@ -389,6 +446,7 @@ def _write_per_record(rows: list[PerRecord]) -> None:
 
 
 _SUMMARY_COLUMNS = [
+    "source",
     "origin",
     "strategy",
     "n_records",
@@ -403,13 +461,14 @@ _SUMMARY_COLUMNS = [
 
 def _write_summary(rows: list[PerRecord]) -> None:
     agg: dict[tuple[str, str], dict] = defaultdict(lambda: {
-        "n": 0, "in": 0, "kept": 0, "min": 1.0, "max": 0.0,
+        "n": 0, "in": 0, "kept": 0, "min": 1.0, "max": 0.0, "origin": "",
     })
     for r in rows:
         if r.error:
             continue
-        key = (r.origin, r.strategy)
+        key = (r.source, r.strategy)
         a = agg[key]
+        a["origin"] = r.origin
         a["n"] += 1
         a["in"] += r.client_triples_in
         a["kept"] += r.preserved
@@ -418,10 +477,11 @@ def _write_summary(rows: list[PerRecord]) -> None:
     with SUMMARY_CSV.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=_SUMMARY_COLUMNS)
         w.writeheader()
-        for (origin, strategy), a in sorted(agg.items()):
+        for (source, strategy), a in sorted(agg.items()):
             mean = a["kept"] / a["in"] if a["in"] else 1.0
             w.writerow({
-                "origin": origin,
+                "source": source,
+                "origin": a["origin"],
                 "strategy": strategy,
                 "n_records": a["n"],
                 "client_triples_in_total": a["in"],
@@ -456,6 +516,20 @@ def main() -> None:
     )
     print(f"  → {PER_RECORD_CSV.relative_to(REPO_ROOT)}")
     print(f"  → {SUMMARY_CSV.relative_to(REPO_ROOT)}")
+    provenance.record_run(
+        "e2_zeroloss",
+        command="python -m eval.run_e2_zeroloss",
+        inputs=[MANIFEST],
+        outputs=[PER_RECORD_CSV, SUMMARY_CSV],
+        reproducibility=provenance.DETERMINISTIC,
+        notes=(
+            "mean_preservation_rate is the mean of per-record rates, not "
+            "preserved_total/client_triples_in_total: records are weighted "
+            "equally so a large record cannot dominate. Intentional "
+            "replacements are counted as lost, not excused."
+        ),
+    )
+    print(f"  → {provenance.PROV_DIR.relative_to(REPO_ROOT)}/e2_zeroloss.prov.json")
     if n_err:
         raise SystemExit(2)
 

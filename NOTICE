@@ -4,8 +4,24 @@ geodcat-augmentation-eval
 Code in this repository (everything under `src/metadata/`, `eval/`,
 `tests/`) is licensed under the Apache License 2.0 (see LICENSE).
 
-Data artefacts (corpus, results, sample fixtures) are licensed under
-CC-BY 4.0 (see LICENSE-DATA).
+Our own data contributions (the selection of records, the format
+conversions, the results tables and the synthetic fixtures) are licensed
+under CC-BY 4.0 (see LICENSE-DATA). That licence covers our work, not
+the harvested records themselves: those remain their publishers', under
+whatever terms each publisher set, which for some sources below is
+nothing at all.
+
+The corpus manifest (`eval/corpus/manifest.csv`) is the one exception in
+the other direction: it is descriptive metadata we authored, and it is
+dedicated to the public domain under CC0 1.0 rather than CC-BY 4.0, so a
+catalogue can harvest and republish it without reasoning about terms.
+See LICENSE-DATA section 2.
+
+One exception inside our own contributions: the synthetic fixtures all
+descend from the maize worked example, which is itself derived from a
+real CC-BY-NC-4.0 asset. The elements inherited from it are carved out
+of the CC-BY 4.0 grant. See the "Worked maize example" section below
+and LICENSE-DATA section 5.
 
 This repository redistributes third-party material under its own
 upstream licenses. Attribution and license terms below.
@@ -62,8 +78,244 @@ Real corpus records — data.europa.eu
   Harvested from data.europa.eu. Each record retains the licence of
   its publishing catalogue (varies by record; check the `licence`
   field of the corresponding `.raw.json` payload). The aggregate
-  selection, the conversion to GeoDCAT-AP-shaped JSON-LD, and the
-  manifest are released under CC-BY 4.0 as part of the eval corpus.
+  selection and the conversion to GeoDCAT-AP-shaped JSON-LD are our
+  contribution and fall under CC-BY 4.0, and the manifest rows under
+  CC0 1.0; the record content carried inside the converted files does
+  not, so we assert no licence over those files as a whole.
+
+
+Real corpus records — AgrospAI
+------------------------------
+
+`eval/corpus/real_agrospai/*.raw.json`
+`eval/corpus/real_agrospai/*.jsonld`
+
+  Harvested on 2026-12-13 (seven records) and 2026-12-14 (two) from the
+  AgrospAI DCAT endpoint at https://dcat.agrospai.udl.cat (Universitat
+  de Lleida), which serves the data space's Ocean Enterprise assets as
+  GeoDCAT-AP JSON-LD. The nine records are the datasets the operator
+  identified as carrying geographic metadata and not being test assets.
+  Each record states its own licence in `dct:license` where it has one:
+  CC-BY 4.0 (two records), the French Licence Ouverte, Etalab Open
+  Licence 2.0, the value `unlicensed`, and the value `4.0` (two
+  records); two records state none. Seven records name their originator
+  in `dct:creator`: the Spanish Ministerio de Agricultura, Pesca y
+  Alimentación (SIGPAC), the Generalitat de Catalunya, Universidad de
+  Córdoba, Josephinum Research, and Universitat de Lleida. The other two
+  carry no creator, and their titles reference the French RPG / IGN API
+  Carto.
+  Attribute those from their `dct:license` and source URL. The selection
+  and the `@graph` normalisation are released under CC-BY 4.0 as part of
+  the eval corpus, and the manifest rows under CC0 1.0.
+
+  The harvester applies no other transform: `pontus-x:` extension terms,
+  r5r HVD predicates and the records' own `@context` are preserved
+  verbatim, so the committed snapshot is faithful to what the endpoint
+  served.
+
+
+Real corpus records — AD4GD / GeoNetwork (catalogue.grumets.cat)
+----------------------------------------------------------------
+
+`eval/corpus/real_ad4gd/*.raw.xml`
+`eval/corpus/real_ad4gd/*.jsonld`
+
+  Harvested from the AD4GD catalogue at http://catalogue.grumets.cat
+  via CSW `GetRecords` with `outputSchema=dcat`. The catalogue is run by
+  the Grumets research group (CREAF / Universitat Autònoma de Barcelona)
+  for the AD4GD Horizon Europe project. Datasets are published by a mix
+  of organisations named in each record's `dct:publisher`, principally
+  the Berlin Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und
+  Umwelt, Aston University, ECMWF, AirGradient, ATOS, CREAF and the
+  Generalitat de Catalunya.
+
+  LICENCE STATUS — none asserted. These records carry no
+  machine-readable licence IRIs. `dct:license` is absent altogether on
+  12 of the 40; on the remainder it holds ISO 19115 restriction codes
+  (`otherRestictions`, reproducing the upstream spelling) or free text
+  rather than a licence reference, and exactly one record names a
+  resolvable licence URL (the Copernicus Climate Data Store terms). We
+  therefore assert no licence over these records, on our own behalf or
+  anyone else's.
+
+  They are reproduced here for one purpose: so that the measurements in
+  the accompanying paper can be re-run against the same inputs. Each
+  record is attributed to the publisher named in its own `dct:publisher`
+  and kept as the endpoint served it.
+
+  REDISTRIBUTION. An AD4GD project partner at PSNC confirmed by email on
+  2026-12-08 that he has no objection to our redistributing these
+  records, noting that the catalogue holds a good deal of demonstration
+  data. Two limits on what that consent is: it is a project partner's,
+  not the catalogue operator's (the Grumets group at CREAF / UAB), and
+  it cannot reach the third-party services the records describe. We will
+  remove any record, or the whole snapshot, on request from its
+  publisher or from the catalogue operator.
+
+  The selection and the RDF/XML-to-JSON-LD conversion are our
+  contribution and fall under CC-BY 4.0, and the manifest rows under
+  CC0 1.0. The record content they carry does not, so we assert no
+  licence over the converted files as a whole.
+
+  The harvester applies no repair: the records' non-standard geometry
+  namespace, their `dct:abstract` in place of `dct:description`, and the
+  thesaurus IRIs containing unencoded spaces are all preserved verbatim,
+  so the committed snapshot is faithful to what the endpoint served.
+
+
+Real corpus records — CEADS and SAGE federated catalogues (PSNC)
+----------------------------------------------------------------
+
+`eval/corpus/real_ceads/*.raw.json`
+`eval/corpus/real_ceads/*.jsonld`
+`eval/corpus/real_sage/*.raw.json`
+`eval/corpus/real_sage/*.jsonld`
+
+  Harvested from the federated catalogues of two Eclipse Dataspace
+  Connector deployments operated by PSNC (Poznań Supercomputing and
+  Networking Center): the Common European Agricultural Data Space
+  (CEADS) and SAGE. Both answered the catalogue request without
+  authentication when harvested, and have required it since
+  10 December 2026; see `eval/harvest_dataspace.py` for the exact
+  endpoints. CEADS contributes all 12 datasets its catalogue offered;
+  SAGE offered 244 and the harvester keeps 50 (`MAX_RECORDS`), taken
+  round-robin across
+  participants by sorted identifier rather than as a prefix of the
+  response, so the sample is deterministic and spread over all nine
+  participants (see `eval.harvest_dataspace._selection`; the rule reads
+  no record content). The complete response is kept alongside them as
+  `_envelope.raw.json` (unmodified but for the one redaction noted
+  below).
+
+  These records are *access descriptions* published by data-space
+  participants, not the underlying data. The datasets they point at are
+  largely third-party: Copernicus Marine and Climate services, the
+  Global Human Settlement Layer, GBIF, iNaturalist, the IUCN Red List,
+  Natura 2000, DG SANTE's pesticide register, EODC-hosted STAC
+  collections, and several Generalitat de Catalunya layers. Anyone
+  acting on a record must take the terms of the service it references,
+  not of this corpus.
+
+  LICENCE STATUS — none asserted, and sparser than AD4GD.
+  No CEADS record carries `dct:license` anywhere in the document. SAGE
+  is mixed and the distinction matters: only 2 of its 50 records state a
+  licence on the `dcat:Dataset` node itself (CC-BY 4.0 and CC0 1.0),
+  while 17 state one somewhere in the document — on a distribution or
+  inside an embedded STAC collection — including "proprietary", "other"
+  and a bare "Copernicus_Marine_Service_Product_License" string that
+  resolves to nothing. Dataset-level licensing is therefore absent from
+  48 of 50, and most of what is stated elsewhere is either
+  non-permissive or not machine-resolvable. Publisher attribution is
+  similarly sparse: 5 CEADS records name "PCSS" and the other 7 name
+  nobody; 8 SAGE records name a publisher somewhere in the document —
+  among them GBIF, iNaturalist and the European Commission's DG SANTE —
+  though only 5 do so on the `dcat:Dataset` node itself, and 42 name
+  nobody at all. We therefore assert no licence over these
+  records, on our own behalf or anyone else's.
+
+  As with AD4GD, they are reproduced so the paper's measurements can be
+  re-run against the same inputs, attributed to whatever publisher each
+  record names and kept as served.
+
+  REDISTRIBUTION. The operator at PSNC confirmed by email on 2026-12-08
+  that he has no objection to our redistributing these records, and
+  characterised both deployments as holding mostly example and test
+  data. The harvest corroborates that: 210 of SAGE's 244 offered
+  datasets come from two virtual test participants. Read the conformance
+  figures for these two sources accordingly, as measurements of
+  early-stage dataspace deployments rather than of mature production
+  catalogues. That consent is the operator's own and does not reach the
+  third-party services the records describe; we will remove any record,
+  or either snapshot, on request from its publisher, from PSNC, or from
+  an operator of a referenced upstream service.
+
+  The selection and the `@graph` normalisation (see below) are our
+  contribution and fall under CC-BY 4.0, and the manifest rows under
+  CC0 1.0. The record content they carry does not, so we assert no
+  licence over the converted files as a whole.
+
+  ONE REDACTION. One CEADS record (`uc8_adv`) carries a presigned URL in
+  its `edc:baseUrl`. The values of its three signing parameters are
+  replaced with `REDACTED-BY-HARVESTER`, in the record and in
+  `_envelope.raw.json`, and the manifest row carries a
+  `redacted-credential:` marker. The rest of the URL is untouched and no
+  measurement changes. This is the only departure from verbatim in these
+  two sources.
+
+  Two transforms, both deliberate and both documented in the
+  harvester's `_normalise`: each dataset node is wrapped in a `@graph`
+  envelope carrying its participant's `@context` verbatim, and `@base`
+  is pinned to the catalogue endpoint. The connector emits bare asset
+  identifiers as `@id`, which JSON-LD resolves against the document's
+  own URL; pinning the base preserves the IRIs the served document
+  already had instead of letting them resolve against the reader's
+  working directory. Nothing else is repaired — the connector's
+  `edc:` asset-property vocabulary, its ODRL offers, its synthesised
+  distribution blocks and the sparse DCAT terms are all preserved as
+  served.
+
+  The EDC Management API JSON-LD context these records reference
+  (`tests/fixtures/shacl/geodcat-ap-3.0/contexts/edc-management-v2.jsonld`)
+  is vendored so the conformance gate does not reach the network:
+
+    Copyright © Contributors to the Eclipse Foundation
+    Licensed under the Apache License 2.0
+    Source: https://github.com/eclipse-edc/Connector
+
+
+Worked maize example — AgrifoodTEF, via the AgrospAI node
+---------------------------------------------------------
+
+`eval/samples/maize/*`
+`tests/fixtures/input-geodcat.jsonld`
+`tests/fixtures/output-geodcat.jsonld`
+`tests/fixtures/skeleton-geodcat.jsonld`
+and, by inheritance, `eval/corpus/synthetic/*` and
+`eval/samples/synthetic/*`
+
+  Derived from a real published asset: "Time series of maize images
+  (RGB)", keyworded `agrifoodtef`, published through the AgrospAI node.
+  When the fixture was derived the asset was
+
+    did:op:2222da1779efe727bb2e9ebe6950e905eb5d79148fa0169805acd9bbe6a11fbe
+
+  and stated `dct:license: CC-BY-NC-4.0`. Since the catalogue's
+  migration to Ocean Enterprise the same asset is published as
+
+    did:ope:88a9d7f8554e4cd2f051c178b5406a1ffc52694d831e2378b52c62274aee1f8a
+    https://portal.agrospai.udl.cat/asset/did:ope:88a9d7f8554e4cd2f051c178b5406a1ffc52694d831e2378b52c62274aee1f8a
+
+  and stated CC-BY-NC-4.0
+  (https://creativecommons.org/licenses/by-nc/4.0/) when checked on
+  2026-12-13. The copy harvested for the corpus on 2026-12-14
+  (`eval/corpus/real_agrospai/`) gives the licence as the value `4.0`.
+  The fixtures keep the original identifier.
+
+  LICENCE STATUS — CC-BY-NC-4.0 upstream, nothing asserted by us over
+  the inherited elements.
+
+  Taken from the upstream record: the identifier, the title, the first
+  sentence of the description verbatim, and the date range
+  (2025-07-28 to 2025-08-22) and location (Wieselburg, Austria), which
+  upstream are prose inside the description and here are structured
+  into `dct:temporal` and `dct:spatial`.
+
+  Ours: the GeoDCAT-AP 3.0 structuring around those values, the theme
+  assignments, the typed nodes and the distribution block. "AgrifoodTEF
+  Consortium" as `dct:publisher` and the `dataspace.agrifoodtef.eu`
+  access URL were added by us and are not upstream values; they should
+  not be read as the publisher's own declarations. That access URL does
+  not resolve to the asset; the portal address above does.
+
+  CC-BY-NC-4.0 forbids commercial use, which CC-BY 4.0 permits, so the
+  inherited elements are carved out rather than relicensed. For
+  commercial reuse, treat the title, description, identifier, temporal
+  extent and spatial extent as the publisher's CC-BY-NC-4.0 material.
+
+  Contact us for removal and we will replace the example with wholly
+  synthetic values; the measurements do not depend on these literals,
+  which was verified by re-running E1, E2 and E3 against de-identified
+  copies and obtaining byte-identical headline results.
 
 
 Provenance details (URLs, SHA-256 hashes, retrieval timestamps) for

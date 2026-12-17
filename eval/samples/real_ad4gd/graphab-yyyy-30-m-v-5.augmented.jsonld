@@ -1,0 +1,122 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "org": "http://www.w3.org/ns/org#"
+  },
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/ad4gd_graphab-yyyy-30-m-v-5",
+      "@type": "dcat:Dataset",
+      "dcat:dataQuality": "Jean-Christophe Foltête, Gilles Vuidel, Paul Savary, Céline Clauzel, Yohan Sahraoui, Xavier Girardet, Marc Bourgeois. Graphab: An application for modeling and managing ecological habitat networks, Software Impacts, Volume 8, 2021,100065, ISSN 2665-9638, https://doi.org/10.1016/j.simpa.2021.100065.\nVidal-Macua JJ, Zabala A, Ninyerola M, Pons X (2017) Developing spatially and thematically detailed backdated maps for land cover studies. International Journal of Digital Earth 10 (2): 175-206. https://dx.doi.org/10.1080/17538947.2016.1213320 <<*>> Padial-Iglesias M, Serra P, Ninyerola M, Pons X. A Framework of Filtering Rules over Ground Truth Samples to Achieve Higher Accuracy in Land Cover Maps. Remote Sensing. 2021; 13(14):2662. https://doi.org/10.3390/rs13142662",
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/ad4gd_graphab-yyyy-30-m-v-5#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/ad4gd_graphab-yyyy-30-m-v-5.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ],
+      "dcat:granularity": "70000",
+      "dcat:theme": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/AD4GD%20project%20category/Pilot 2"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/Connectivity"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/Terrestrial habitat connectivity"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/terrestrial habitat connectivity"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/connectivity"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/Remote Sensing"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/cartography (maps)"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/Tesaurus%20del%20MiraMon/Catalunya"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/Continents%2C%20countries%2C%20sea%20regions%20of%20the%20world./"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/biota"
+        }
+      ],
+      "dct:abstract": "Connectivity of habitats of rare and endangered species in Catalonia obtained through land-use/land-cover maps (LULC) processing via Graphab open-access software and based on MUCSC data for Catalonia and expert-defined values of habitat suitability (maximum distance for indefinite species to migrate - 600 meters from forest habitat patches).",
+      "dct:identifier": "ad4gd_graphab-yyyy-30-m-v-5",
+      "dct:issued": "2024-01-05",
+      "dct:language": "cat",
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dct:spatial": {
+        "@id": "_:Na311a1d1b031470b9d62462ae16d8b40"
+      },
+      "dct:title": "Interaction Flow (IF) index — Instance Segmentation",
+      "dct:updated": "2024-01-05",
+      "foaf:thumbnail": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/srv/api/records/95b81008-d73d-4082-9572-0c471b6f5ced/attachments/IF_1987.png"
+      },
+      "dct:description": "Instance segmentation annotations produced by Timeworx.io from client-provided source data.",
+      "dcat:keyword": [
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "prov:wasDerivedFrom": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/Graphab_YYYY_30_m_v_5",
+        "dct:title": "Interaction Flow (IF) index"
+      }
+    },
+    {
+      "@id": "_:Na311a1d1b031470b9d62462ae16d8b40",
+      "@type": "http://www.opengis.net/rdf#Polygon",
+      "http://www.opengis.net/rdf#asWKT": {
+        "@type": "http://www.opengis.net/rdf#WKTLiteral",
+        "@value": "<http://www.opengis.net/def/crs/OGC/1.3/CRS84>\n            Polygon((0.064670850529467 40.5122448548545, 0.064670850529467 42.8839825875495, 3.36216542094461 42.8839825875495, 3.36216542094461 40.5122448548545, 0.064670850529467 40.5122448548545))"
+      }
+    }
+  ]
+}

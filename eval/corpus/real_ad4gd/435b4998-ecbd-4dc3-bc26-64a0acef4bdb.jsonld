@@ -1,0 +1,122 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork?uuid=435b4998-ecbd-4dc3-bc26-64a0acef4bdb",
+      "dct:format": {
+        "@id": "_:N377aa393278643b587e0956a40821e49"
+      }
+    },
+    {
+      "@id": "_:N377aa393278643b587e0956a40821e49",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "text/html",
+      "rdfs:label": "HTML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=435b4998-ecbd-4dc3-bc26-64a0acef4bdb",
+      "dct:format": {
+        "@id": "_:N2c3d9a3db6be471cbd969fd75967e795"
+      }
+    },
+    {
+      "@id": "_:N2c3d9a3db6be471cbd969fd75967e795",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "application/xml",
+      "rdfs:label": "XML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/resource/435b4998-ecbd-4dc3-bc26-64a0acef4bdb",
+      "@type": "dcat:Dataset",
+      "dcat:dataQuality": "All data is gathered from Berlin Wasserportal.",
+      "dcat:distribution": [
+        {
+          "@id": "https://minio-ad4gd-console.dashboard-siba.store/browser/pilot.1/lake_id_geometries/lake_id_geom.csv"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1/lake_id_geometries/lake_id_geom.csv"
+        },
+        {
+          "@id": "https://minio-ad4gd-console.dashboard-siba.store/browser/pilot.1/lake_id_geometries/lake_id_bbox.csv"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1/pilot.1/lake_id_geometries/lake_id_bbox.csv"
+        },
+        {
+          "@id": "https://fbinter.stadt-berlin.de/fb/atom/Gewaesserkarte/Gewaesserkarte.zip"
+        }
+      ],
+      "dcat:granularity": "1000",
+      "dcat:keyword": [
+        "Geometries",
+        "Inland water",
+        "Lake locations",
+        "Surface water",
+        "Water",
+        "Water bodies"
+      ],
+      "dcat:theme": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/inlandWaters"
+        }
+      ],
+      "dct:abstract": "The data contains the lakes IDs and geometries according to the official Berlin Senate map of water bodies (\"Gewaesserkarte\", https://wasserportal.berlin.de/start.php) plus the bounding boxes derived from these geometries. The data is stored in a MinIO server managed by the AD4GD project.",
+      "dct:accrualPeriodicity": "unknown",
+      "dct:identifier": "435b4998-ecbd-4dc3-bc26-64a0acef4bdb",
+      "dct:issued": "2025-03-11",
+      "dct:language": "eng",
+      "dct:license": [
+        "otherRestictions",
+        ""
+      ],
+      "dct:publisher": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/organization/Senatsverwaltung%20f%C3%BCr%20Mobilit%C3%A4t%2C%20Verkehr%2C%20Klimaschutz%20und%20Umwelt"
+      },
+      "dct:spatial": {
+        "@id": "_:N3f7d78ef5d2d4ed796e899cd7152a903"
+      },
+      "dct:title": "Geometries of Berlin lakes",
+      "foaf:thumbnail": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/435b4998-ecbd-4dc3-bc26-64a0acef4bdb/attachments/Berlin_lakes_overview.png"
+      }
+    },
+    {
+      "@id": "_:N3f7d78ef5d2d4ed796e899cd7152a903",
+      "@type": "http://www.opengis.net/rdf#Polygon",
+      "http://www.opengis.net/rdf#asWKT": {
+        "@type": "http://www.opengis.net/rdf#WKTLiteral",
+        "@value": "<http://www.opengis.net/def/crs/OGC/1.3/CRS84>\n            Polygon((13.1487 52.364, 13.1487 52.6424, 13.6733 52.6424, 13.6733 52.364, 13.1487 52.364))"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/metadata/435b4998-ecbd-4dc3-bc26-64a0acef4bdb",
+      "@type": "dcat:CatalogRecord",
+      "dct:issued": "2025-05-27",
+      "dct:modified": "2025-05-27",
+      "dct:references": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=435b4998-ecbd-4dc3-bc26-64a0acef4bdb"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork?uuid=435b4998-ecbd-4dc3-bc26-64a0acef4bdb"
+        }
+      ],
+      "foaf:primaryTopic": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/435b4998-ecbd-4dc3-bc26-64a0acef4bdb"
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "@id": "edwin-meteo-station-list",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "ZWR3aW4tbWV0ZW8tc3RhdGlvbnM=:ZWR3aW4tbWV0ZW8tc3RhdGlvbi1saXN0:ODY0YjM1M2ItYWU1Ny00M2UxLThmMDQtOWQ4OGU5Yzg1MjJm",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "907dc674-065f-4c77-b8d3-d9454a2848b9",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "5e099a4b-75bb-4e0b-919e-3fea43292c4c",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "",
+  "edc:exampleCall": "?active=true&page=0&size=20",
+  "edc:queryParameters": {
+    "edc:active": {
+      "edc:type": "boolean",
+      "edc:example": true,
+      "edc:description": "Filter stations by operational status (true/false)"
+    },
+    "edc:page": {
+      "edc:type": "integer",
+      "edc:example": 0,
+      "edc:description": "Result page index (0-based)"
+    },
+    "edc:size": {
+      "edc:type": "integer",
+      "edc:example": 20,
+      "edc:description": "Number of stations returned per page"
+    }
+  },
+  "edc:name": "eDWIN meteorological station network",
+  "dct:publisher": "PCSS",
+  "edc:baseUrlDownloadable": "true",
+  "dct:format": "application/json",
+  "dcat:endpointURL": "https://ingest.edwin.pcss.pl/dataspace1/observationStation",
+  "edc:endpointTemplate": "/observationStation?active={active}&page={page}&size={size}",
+  "dct:title": "eDWIN meteorological station network",
+  "dcat:theme": "http://publications.europa.eu/resource/authority/data-theme/ENVI",
+  "edc:proxyQueryParams": "true",
+  "edc:id": "edwin-meteo-station-list",
+  "edc:contenttype": "application/json"
+}

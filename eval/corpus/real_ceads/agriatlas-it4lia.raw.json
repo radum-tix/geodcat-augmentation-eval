@@ -1,0 +1,89 @@
+{
+  "@id": "AgriAtlas IT4LIA",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": [
+    {
+      "@id": "VGVzdC1jb250cmFjdC1GQkstMQ==:QWdyaUF0bGFzIElUNExJQQ==:ZDMwNGQzZTYtNGRkOC00MzI5LTk1YjEtYjc4ZmIyYWY0NTMx",
+      "@type": "odrl:Offer",
+      "odrl:permission": {
+        "odrl:action": {
+          "@id": "odrl:use"
+        },
+        "odrl:constraint": [
+          {
+            "odrl:leftOperand": {
+              "@id": "edc:timeInterval"
+            },
+            "odrl:operator": {
+              "@id": "odrl:gteq"
+            },
+            "odrl:rightOperand": "2026-11-05T10:17:06.000Z"
+          },
+          {
+            "odrl:leftOperand": {
+              "@id": "edc:timeInterval"
+            },
+            "odrl:operator": {
+              "@id": "odrl:lteq"
+            },
+            "odrl:rightOperand": "2026-12-05T10:17:08.000Z"
+          }
+        ]
+      },
+      "odrl:prohibition": {
+        "odrl:action": {
+          "@id": "odrl:use"
+        }
+      },
+      "odrl:obligation": [],
+      "odrl:assigner": "did:web:ceads-public-identity-hub-ceads-data-space.apps.bst2.paas.psnc.pl:FBK"
+    },
+    {
+      "@id": "VGVzdC1jb250cmFjdC1GQkstMg==:QWdyaUF0bGFzIElUNExJQQ==:ZmQwMTdmMDAtMzg0Zi00MzliLThhZGMtYzBhOGY4OTYzMTY0",
+      "@type": "odrl:Offer",
+      "odrl:permission": {
+        "odrl:action": {
+          "@id": "odrl:use"
+        }
+      },
+      "odrl:prohibition": {
+        "odrl:action": {
+          "@id": "odrl:use"
+        }
+      },
+      "odrl:obligation": [],
+      "odrl:assigner": "did:web:ceads-public-identity-hub-ceads-data-space.apps.bst2.paas.psnc.pl:FBK"
+    }
+  ],
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "da22ba4b-3614-4a13-bb5f-af49003f2963",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "08ecd368-d1e0-4870-885e-1538b6de8e1d",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "1.0",
+  "edc:name": "AgriAtlas IT4LIA",
+  "edc:metadata": {},
+  "edc:proxyQueryParams": "true",
+  "edc:id": "AgriAtlas IT4LIA",
+  "edc:contenttype": "application/json",
+  "edc:baseUrl": "https://www.agriatlas.eu",
+  "edc:baseUrlDownloadable": "true"
+}

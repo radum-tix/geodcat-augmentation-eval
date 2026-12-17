@@ -1,0 +1,126 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xslUtils="java:org.fao.geonet.util.XslUtil" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:void="http://www.w3.org/TR/void/" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dct="http://purl.org/dc/terms/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+      <dcat:CatalogRecord rdf:about="https://catalogue.grumets.cat/geonetwork/metadata/13b0a842-ceb2-41b1-8950-30f1e2a5f069">
+        <foaf:primaryTopic rdf:resource="https://catalogue.grumets.cat/geonetwork/resource/13b0a842-ceb2-41b1-8950-30f1e2a5f069" />
+        <dct:issued>2024-09-04</dct:issued>
+        <dct:modified>2024-09-04</dct:modified>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=13b0a842-ceb2-41b1-8950-30f1e2a5f069">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>application/xml</rdf:value>
+                <rdfs:label>XML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork?uuid=13b0a842-ceb2-41b1-8950-30f1e2a5f069">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>text/html</rdf:value>
+                <rdfs:label>HTML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+      </dcat:CatalogRecord>
+      <dcat:Dataset rdf:about="https://catalogue.grumets.cat/geonetwork/resource/13b0a842-ceb2-41b1-8950-30f1e2a5f069">
+        <dct:identifier>13b0a842-ceb2-41b1-8950-30f1e2a5f069</dct:identifier>
+        <dct:title>PurpleAir Indoor Sensor Air Quality Data Sample for AD4GD (Sensor ID 157047)</dct:title>
+        <dct:abstract>This sample data file was downloaded from PurpleAir data provider. The CSV file contains data for indoor air quality sensor (sensor ID 157047) for 1 day (2023-10-22) aggregated to 30-minute average. 
+Latitude and Longitude data fields are not available for historic data.
+
+Available data fields:
+time_stamp
+rssi
+uptime
+pa_latency
+memory
+humidity
+humidity_a
+humidity_b
+temperature
+temperature_a
+temperature_b
+pressure
+pressure_a
+pressure_b
+voc
+voc_a
+voc_b
+analog_input
+pm2.5_alt
+pm2.5_alt_a
+pm2.5_alt_b
+scattering_coefficient
+scattering_coefficient_a
+scattering_coefficient_b
+deciviews
+deciviews_a
+deciviews_b
+visual_range
+visual_range_a
+visual_range_b
+0.3_um_count
+0.3_um_count_a
+0.3_um_count_b
+0.5_um_count
+0.5_um_count_a
+0.5_um_count_b
+1.0_um_count
+1.0_um_count_a
+1.0_um_count_b
+2.5_um_count
+2.5_um_count_a
+2.5_um_count_b
+5.0_um_count
+5.0_um_count_a
+5.0_um_count_b
+10.0_um_count
+10.0_um_count_a
+10.0_um_count_b
+pm1.0_cf_1
+pm1.0_cf_1_a
+pm1.0_cf_1_b
+pm1.0_atm
+pm1.0_atm_a
+pm1.0_atm_b
+pm2.5_atm
+pm2.5_atm_a
+pm2.5_atm_b
+pm2.5_cf_1
+pm2.5_cf_1_a
+pm2.5_cf_1_b
+pm10.0_atm
+pm10.0_atm_a
+pm10.0_atm_b
+pm10.0_cf_1
+pm10.0_cf_1_a
+pm10.0_cf_1_b</dct:abstract>
+        <dcat:keyword />
+        <dcat:keyword />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/AD4GD%20project%20category/Pilot 3" />
+        <foaf:thumbnail rdf:resource="https://catalogue.grumets.cat/geonetwork/srv/api/records/13b0a842-ceb2-41b1-8950-30f1e2a5f069/attachments/Screenshot.png" />
+        <dct:spatial>
+          <ogc:Polygon xmlns:ogc="http://www.opengis.net/rdf#">
+            <ogc:asWKT rdf:datatype="http://www.opengis.net/rdf#WKTLiteral">&lt;http://www.opengis.net/def/crs/OGC/1.3/CRS84&gt;
+            Polygon((11.3347 44.5153, 11.3347 44.5215, 11.3439 44.5215, 11.3439 44.5153, 11.3347 44.5153))</ogc:asWKT>
+          </ogc:Polygon>
+        </dct:spatial>
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/Aston%20University" />
+        <dct:accrualPeriodicity>asNeeded</dct:accrualPeriodicity>
+        <dct:language>eng</dct:language>
+        <dct:license>otherRestrictions</dct:license>
+        <dct:license>Before accessing our API, please be sure to read our Terms of Service (https://www.purpleair.com/terms). A few Terms of Service requirements to be aware of when using the PurpleAir API:
+ * Grantback license (see Section 4.4 of the Terms of Service (https://www.purpleair.com/terms))
+ * Attribution (see Section 4.8 of the Terms of Service (https://www.purpleair.com/terms) and Attribution page (https://www.purpleair.com/attribution))
+* Limited data distribution to one-level removed (see Section 4.3 of the Terms of Service (https://www.purpleair.com/terms)), i.e., a user of PurpleAir API can utilize PurpleAir data to provide to an end-user (e.g., a viewer of a map or user of an app), but cannot resell data or an API modeled from PurpleAir data
+* Fair Use Policy (see Exhibit A of the Terms of Service (https://www.purpleair.com/terms))</dct:license>
+        <dcat:distribution rdf:resource="https://catalogue.grumets.cat/geonetwork/srv/eng/catalog.edit" />
+        <dcat:dataQuality>This dataset was obtain from PurpleAir (https://www2.purpleair.com/).
+Sensor ID 157047.
+Sensor type: Classic PurpleAir PA-II particulate sensor (https://www2.purpleair.com/products/purpleair-touch).
+Single Laser Particle Counter (PMS-1003)
+Pressure, Temperature, Humidity &amp; Gas Sensor (BME688)</dcat:dataQuality>
+      </dcat:Dataset>
+    </rdf:RDF>

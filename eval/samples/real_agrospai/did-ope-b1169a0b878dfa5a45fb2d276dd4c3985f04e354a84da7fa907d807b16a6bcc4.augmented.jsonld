@@ -1,0 +1,175 @@
+{
+  "@context": {
+    "bna": "http://data.europa.eu/bna/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "pontus-x": "https://pontus-x/vocab/",
+    "r5r": "http://data.europa.eu/r5r/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "org": "http://www.w3.org/ns/org#"
+  },
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/agrospai_b1169a0b878dfa5a",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/agrospai_b1169a0b878dfa5a#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/agrospai_b1169a0b878dfa5a.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ],
+      "dcat:keyword": [
+        "sigpac",
+        "parcel",
+        "land",
+        "spain",
+        "geojson",
+        "hvd",
+        "gis",
+        "agrospai",
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "dct:accessRights": {
+        "@type": "dct:RightsStatement",
+        "pontus-x:allow": {
+          "@type": "pontus-x:Address",
+          "pontus-x:values": {
+            "pontus-x:address": "*"
+          }
+        },
+        "pontus-x:match_deny": "any"
+      },
+      "dct:creator": {
+        "@type": "foaf:Agent",
+        "foaf:name": "Ministerio de Agricultura, Pesca y Alimentación (Gobierno de España)"
+      },
+      "dct:description": {
+        "@language": "en",
+        "@value": "The [SIGPAC](https://www.mapa.gob.es/es/agricultura/temas/sistema-de-informacion-geografica-de-parcelas-agricolas-sigpac-/default.aspx) (Sistema de Información Geográfica de Parcelas Agrícolas) is the Spanish Land Parcel Identification System, managed by the Ministry of Agriculture, Fisheries and Food. It provides geospatial information on agricultural parcels used for the management and control of Common Agricultural Policy (CAP) aid schemes.\n\nThis dataset exposes a geographic query API that, given the coordinates of a point, returns the boundaries and attributes of the parcel that contains that point (if any), in either GeoJSON or JSON format.\n\n## Parameters\n\n| Parameter | Description | Values |\n|-----------|-------------|--------|\n| srid | Spatial Reference System Identifier | `4326` — WGS84 (Google Maps, Apple Maps, OpenStreetMap)<br/>`4258` — ETRS89 (INSPIRE Directive, EU GIS systems) |\n| lon | Longitude of the point | Decimal degrees |\n| lat | Latitude of the point | Decimal degrees |\n| format | Response format | `geojson` or `json` |\n\n##\n## Response Fields\n\nThe API returns a FeatureCollection (GeoJSON) or JSON object with the following properties for each matching parcel:\n\n| Field | Description | Type | Example |\n|-------|-------------|------|---------|\n| provincia | Province code. | Number | 25 |\n| municipio | Municipality code. | Number | 23 |\n| agregado | Aggregated entity code. | Number | 0 |\n| zona | Zone code. | Number | 0 |\n| poligono | Polygon code. | Number | 3 |\n| parcela | Parcel code. | Number | 132 |\n| recinto | Code for enclosure, the subdivision of a parcel when it contains different land uses. | Number | 1 |\n| superficie | Surface area of the enclosure in hectares. | Number | 1.8789 |\n| pendiente_media | Average slope of the enclosure. | Number | 6.2 |\n| coef_regadio | Irrigation coefficient. | Number | 0 |\n| admisibilidad | Eligibility status for CAP aid. | Text / null | null |\n| incidencias | Incidents or alerts associated with the enclosure. | Text / null | null |\n| uso_sigpac | SIGPAC land use code. | Text | TA |\n| region | Region code. | Number | 3 |\n| altitud | Altitude in metres. | Number | 271 |\n\n###\n### SIGPAC Land Use Codes\n\nCommon `uso_sigpac` values include:\n\n| Code | Description |\n|------|-------------|\n| TA | Tierra Arable (Arable Land) |\n| PR | Pastos (Pastures) |\n| OL | Olivar (Olive Groves) |\n| VI | Viñedo (Vineyards) |\n| FR | Frutales (Orchards) |\n| IM | Improductivo (Unproductive) |\n| CA | Cultivos Asociados (Associated Crops) |\n| CF | Coníferas (Conifers) |\n| FV | Forestal (Forest) |\n| PA | Pastizal Arbustivo (Shrubby Pasture) |\n| ED | Edificaciones (Buildings) |\n| AG | Agua (Water) |\n| ZU | Zona Urbana (Urban Area) |\n| TR | Tierras de Rastrojo (Stubble Fields) |\n| CV | Cultivos de Invernadero (Greenhouse Crops) |\n| CS | Canales y Senderos (Canals and Paths) |\n| CU | Cursos de Agua (Watercourses) |\n\n##\n## Examples\n\n### Request\n\n| Parameter | Description | Values |\n|-----------|-------------|--------|\n| srid | 4326 |\n| lon | 0.561726 |\n| lat | 41.672483 |\n| format | geojson |\n\n### Response\n\n```json\n{\n  \"type\": \"FeatureCollection\",\n  \"features\": [\n    {\n      \"type\": \"Feature\",\n      \"geometry\": {\n        \"type\": \"Polygon\",\n        \"coordinates\": [[\n          [0.562517, 41.673131],\n          [0.562554, 41.672966],\n          [0.562589, 41.672966],\n          [0.562649, 41.672763],\n          [0.562761, 41.672540],\n          [0.562864, 41.672253],\n          [0.562930, 41.672117],\n          [0.562852, 41.672072],\n          [0.562569, 41.672040],\n          [0.562189, 41.672032],\n          [0.561664, 41.672083],\n          [0.561263, 41.672150],\n          [0.560973, 41.672213],\n          [0.560788, 41.672244],\n          [0.560638, 41.672238],\n          [0.560587, 41.672292],\n          [0.560704, 41.672529],\n          [0.560820, 41.672701],\n          [0.561222, 41.673004],\n          [0.561630, 41.673295],\n          [0.561722, 41.673358],\n          [0.561813, 41.673352],\n          [0.561987, 41.673287],\n          [0.562125, 41.673235],\n          [0.562284, 41.673171],\n          [0.562517, 41.673131]\n        ]]\n      },\n      \"properties\": {\n        \"provincia\": 25,\n        \"municipio\": 23,\n        \"agregado\": 0,\n        \"zona\": 0,\n        \"poligono\": 3,\n        \"parcela\": 132,\n        \"recinto\": 1,\n        \"superficie\": 1.8789,\n        \"pendiente_media\": 6.2,\n        \"coef_regadio\": 0,\n        \"admisibilidad\": null,\n        \"incidencias\": null,\n        \"uso_sigpac\": \"TA\",\n        \"region\": 3,\n        \"altitud\": 271\n      }\n    }\n  ],\n  \"crs\": {\n    \"type\": \"EPSG\",\n    \"properties\": {\n      \"code\": \"4326\"\n    }\n  }\n}\n```\n"
+      },
+      "dct:issued": {
+        "@type": "xsd:dateTime",
+        "@value": "2026-10-25T15:28:46Z"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/",
+        "@type": "dct:LicenseDocument"
+      },
+      "dct:modified": {
+        "@type": "xsd:dateTime",
+        "@value": "2026-11-19T23:41:18Z"
+      },
+      "dct:rightsHolder": {
+        "@type": "foaf:Agent",
+        "foaf:name": "Ministerio de Agricultura, Pesca y Alimentación (Gobierno de España)"
+      },
+      "dct:spatial": {
+        "@type": [
+          "dct:Location",
+          "skos:Concept"
+        ],
+        "dcat:bbox": {
+          "@type": "geo:wktLiteral",
+          "@value": "POLYGON((-18.393684 27.436498,4.591075 27.436498,4.591075 43.992179,-18.393684 43.992179,-18.393684 27.436498))"
+        },
+        "skos:prefLabel": "Spain"
+      },
+      "dct:title": "SIGPAC (Spanish LPIS): Coordinates to GeoJSON — Instance Segmentation",
+      "pontus-x:services": {
+        "@id": "urn:7a3ee60f9019f5369ab2c512793f2ac64cec82b2ab95fa6d30d85d8afdb7c845",
+        "@type": "dcat:DataService",
+        "dcat:contactPoint": {
+          "@type": "vcard:Kind",
+          "vcard:fn": "Ministerio de Agricultura, Pesca y Alimentación (Gobierno de España)"
+        },
+        "dcat:endpointURL": {
+          "@id": "https://ocean-node.agrospai.udl.cat"
+        },
+        "dct:description": {
+          "@direction": "ltr",
+          "@language": "en",
+          "@value": "Compute service for data consumption through algorithm services"
+        },
+        "dct:title": "SIGPAC-COORD Compute",
+        "foaf:page": {
+          "@id": "https://ocean-node.agrospai.udl.cat",
+          "@type": [
+            "foaf:Document",
+            "rdfs:Resource"
+          ]
+        },
+        "r5r:applicableLegislation": {
+          "@id": "http://data.europa.eu/eli/reg/2023/2854/oj",
+          "@type": "eli:LegalResource"
+        },
+        "r5r:hvdCategory": {
+          "@id": "bna:c_ad9ae929",
+          "@type": "skos:Concept",
+          "skos:prefLabel": {
+            "@language": "en",
+            "@value": "Land use"
+          }
+        }
+      },
+      "r5r:applicableLegislation": {
+        "@id": "http://data.europa.eu/eli/reg/2023/2854/oj",
+        "@type": "eli:LegalResource"
+      },
+      "r5r:hvdCategory": {
+        "@id": "bna:c_ad9ae929",
+        "@type": "skos:Concept",
+        "skos:prefLabel": {
+          "@language": "en",
+          "@value": "Land use"
+        }
+      },
+      "dct:identifier": "agrospai_b1169a0b878dfa5a",
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "urn:did:ope:b1169a0b878dfa5a45fb2d276dd4c3985f04e354a84da7fa907d807b16a6bcc4",
+        "dct:title": "SIGPAC (Spanish LPIS): Coordinates to GeoJSON",
+        "dct:type": {
+          "@language": "en",
+          "@value": "The [SIGPAC](https://www.mapa.gob.es/es/agricultura/temas/sistema-de-informacion-geografica-de-parcelas-agricolas-sigpac-/default.aspx) (Sistema de Información Geográfica de Parcelas Agrícolas) is the Spanish Land Parcel Identification System, managed by the Ministry of Agriculture, Fisheries and Food. It provides geospatial information on agricultural parcels used for the management and control of Common Agricultural Policy (CAP) aid schemes.\n\nThis dataset exposes a geographic query API that, given the coordinates of a point, returns the boundaries and attributes of the parcel that contains that point (if any), in either GeoJSON or JSON format.\n\n## Parameters\n\n| Parameter | Description | Values |\n|-----------|-------------|--------|\n| srid | Spatial Reference System Identifier | `4326` — WGS84 (Google Maps, Apple Maps, OpenStreetMap)<br/>`4258` — ETRS89 (INSPIRE Directive, EU GIS systems) |\n| lon | Longitude of the point | Decimal degrees |\n| lat | Latitude of the point | Decimal degrees |\n| format | Response format | `geojson` or `json` |\n\n##\n## Response Fields\n\nThe API returns a FeatureCollection (GeoJSON) or JSON object with the following properties for each matching parcel:\n\n| Field | Description | Type | Example |\n|-------|-------------|------|---------|\n| provincia | Province code. | Number | 25 |\n| municipio | Municipality code. | Number | 23 |\n| agregado | Aggregated entity code. | Number | 0 |\n| zona | Zone code. | Number | 0 |\n| poligono | Polygon code. | Number | 3 |\n| parcela | Parcel code. | Number | 132 |\n| recinto | Code for enclosure, the subdivision of a parcel when it contains different land uses. | Number | 1 |\n| superficie | Surface area of the enclosure in hectares. | Number | 1.8789 |\n| pendiente_media | Average slope of the enclosure. | Number | 6.2 |\n| coef_regadio | Irrigation coefficient. | Number | 0 |\n| admisibilidad | Eligibility status for CAP aid. | Text / null | null |\n| incidencias | Incidents or alerts associated with the enclosure. | Text / null | null |\n| uso_sigpac | SIGPAC land use code. | Text | TA |\n| region | Region code. | Number | 3 |\n| altitud | Altitude in metres. | Number | 271 |\n\n###\n### SIGPAC Land Use Codes\n\nCommon `uso_sigpac` values include:\n\n| Code | Description |\n|------|-------------|\n| TA | Tierra Arable (Arable Land) |\n| PR | Pastos (Pastures) |\n| OL | Olivar (Olive Groves) |\n| VI | Viñedo (Vineyards) |\n| FR | Frutales (Orchards) |\n| IM | Improductivo (Unproductive) |\n| CA | Cultivos Asociados (Associated Crops) |\n| CF | Coníferas (Conifers) |\n| FV | Forestal (Forest) |\n| PA | Pastizal Arbustivo (Shrubby Pasture) |\n| ED | Edificaciones (Buildings) |\n| AG | Agua (Water) |\n| ZU | Zona Urbana (Urban Area) |\n| TR | Tierras de Rastrojo (Stubble Fields) |\n| CV | Cultivos de Invernadero (Greenhouse Crops) |\n| CS | Canales y Senderos (Canals and Paths) |\n| CU | Cursos de Agua (Watercourses) |\n\n##\n## Examples\n\n### Request\n\n| Parameter | Description | Values |\n|-----------|-------------|--------|\n| srid | 4326 |\n| lon | 0.561726 |\n| lat | 41.672483 |\n| format | geojson |\n\n### Response\n\n```json\n{\n  \"type\": \"FeatureCollection\",\n  \"features\": [\n    {\n      \"type\": \"Feature\",\n      \"geometry\": {\n        \"type\": \"Polygon\",\n        \"coordinates\": [[\n          [0.562517, 41.673131],\n          [0.562554, 41.672966],\n          [0.562589, 41.672966],\n          [0.562649, 41.672763],\n          [0.562761, 41.672540],\n          [0.562864, 41.672253],\n          [0.562930, 41.672117],\n          [0.562852, 41.672072],\n          [0.562569, 41.672040],\n          [0.562189, 41.672032],\n          [0.561664, 41.672083],\n          [0.561263, 41.672150],\n          [0.560973, 41.672213],\n          [0.560788, 41.672244],\n          [0.560638, 41.672238],\n          [0.560587, 41.672292],\n          [0.560704, 41.672529],\n          [0.560820, 41.672701],\n          [0.561222, 41.673004],\n          [0.561630, 41.673295],\n          [0.561722, 41.673358],\n          [0.561813, 41.673352],\n          [0.561987, 41.673287],\n          [0.562125, 41.673235],\n          [0.562284, 41.673171],\n          [0.562517, 41.673131]\n        ]]\n      },\n      \"properties\": {\n        \"provincia\": 25,\n        \"municipio\": 23,\n        \"agregado\": 0,\n        \"zona\": 0,\n        \"poligono\": 3,\n        \"parcela\": 132,\n        \"recinto\": 1,\n        \"superficie\": 1.8789,\n        \"pendiente_media\": 6.2,\n        \"coef_regadio\": 0,\n        \"admisibilidad\": null,\n        \"incidencias\": null,\n        \"uso_sigpac\": \"TA\",\n        \"region\": 3,\n        \"altitud\": 271\n      }\n    }\n  ],\n  \"crs\": {\n    \"type\": \"EPSG\",\n    \"properties\": {\n      \"code\": \"4326\"\n    }\n  }\n}\n```\n"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/sage_balticsea_multiyear_phy_003_011_eodc",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "Y2RfQkFMVElDU0VBX01VTFRJWUVBUl9QSFlfMDAzXzAxMV9FT0RD:QkFMVElDU0VBX01VTFRJWUVBUl9QSFlfMDAzXzAxMV9FT0RD:ZjY2Y2RkYTktYTk3NC00N2U0LWFmYTQtNzU5NjExMzNmZDQy",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/sage_balticsea_multiyear_phy_003_011_eodc#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/sage_balticsea_multiyear_phy_003_011_eodc.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "1.0",
+      "edc:name": "Baltic Sea Physics Reanalysis",
+      "edc:metadata": {
+        "@type": "dcat:Dataset",
+        "dct:description": "Baltic Sea Physics Reanalysis, produced by SMHI/DMI using the\nBaltic Sea configuration of the\n[NEMO](https://data.marine.copernicus.eu/product/BALTICSEA_MULTIYEAR_PHY_003_011/description)\n(Nemo-Nordic) ocean-ice model, assimilating satellite sea surface\ntemperature and in-situ temperature/salinity profiles, forced by\nECMWF ERA5 atmospheric reanalysis. Extends the companion forecast\nproduct (BALTICSEA_ANALYSISFORECAST_PHY_003_006) backward for a\nlong-term, consistent historical record.\n\nCoverage spans the Baltic Sea including the transition area to the\nNorth Sea, at 1 nautical mile (~2x2 km) resolution with 56 vertical\nlayers, providing daily, monthly, and annual means from 1993 up to\nabout a year behind present. Level 4 processing (gap-free, gridded,\nmodel-based)\n",
+        "dcat:keyword": [
+          "numerical-model",
+          "baltic-sea",
+          "oceanographic-geographical-features",
+          "multi-year"
+        ],
+        "dcat:landingPage": {
+          "@id": "https://browser.moregeo.it/external/eodag.development.eodc.eu/collections/BALTICSEA_MULTIYEAR_PHY_003_011"
+        },
+        "dcat:qualifiedRelation": [
+          {
+            "@type": "dcat:Relationship",
+            "dct:relation": "https://eodag.development.eodc.eu/collections/BALTICSEA_MULTIYEAR_PHY_003_011/queryables",
+            "dcat:hadRole": "http://www.opengis.net/def/rel/ogc/1.0/queryables"
+          },
+          {
+            "@type": "dcat:Relationship",
+            "dct:relation": "https://eodag.development.eodc.eu/collections/BALTICSEA_MULTIYEAR_PHY_003_011/items",
+            "dcat:hadRole": "http://www.opengis.net/def/rel/ogc/1.0/items"
+          },
+          {
+            "@type": "dcat:Relationship",
+            "dct:relation": "https://eodag.development.eodc.eu/collections/BALTICSEA_MULTIYEAR_PHY_003_011",
+            "dcat:hadRole": "http://www.opengis.net/def/rel/iana/1.0/self"
+          },
+          {
+            "@type": "dcat:Relationship",
+            "dct:relation": {
+              "@id": "urn:eodag:sensor-type:REANALYSIS_MODEL",
+              "@type": "skos:Concept",
+              "skos:prefLabel": "REANALYSIS_MODEL"
+            },
+            "dcat:hadRole": "urn:eodag:relation-role:sensor-type"
+          },
+          {
+            "@type": "dcat:Relationship",
+            "dct:relation": {
+              "@id": "urn:eodag:item-format:NETCDF",
+              "@type": "skos:Concept",
+              "skos:prefLabel": "NETCDF"
+            },
+            "dcat:hadRole": "urn:eodag:relation-role:item-format"
+          },
+          {
+            "@type": "dcat:Relationship",
+            "dct:relation": {
+              "@id": "urn:eodag:backend:cop_marine",
+              "skos:prefLabel": "cop_marine"
+            },
+            "dcat:hadRole": "urn:eodag:relation-role:federation-backend"
+          }
+        ],
+        "dct:spatial": [
+          {
+            "@type": "dct:Location",
+            "dcat:bbox": {
+              "@type": "gsp:wktLiteral",
+              "@value": "POLYGON(( -180.0 -90.0, -180.0 90.0, 180.0 90.0, 180.0 -90.0, -180.0 -90.0 ))"
+            }
+          },
+          {
+            "@id": "https://www.geonames.org/6295630/",
+            "@type": "dct:Location",
+            "skos:prefLabel": "Earth"
+          }
+        ],
+        "adms:status": {
+          "@id": "urn:eodag:status:ONGOING",
+          "@type": "skos:Concept",
+          "skos:prefLabel": "ONGOING"
+        },
+        "dcat:distribution": [
+          {
+            "@id": "urn:stac:collection:BALTICSEA_MULTIYEAR_PHY_003_011:items",
+            "@type": "dcat:Distribution",
+            "dcat:accessURL": {
+              "@id": "https://eodag.development.eodc.eu/collections/BALTICSEA_MULTIYEAR_PHY_003_011/items"
+            },
+            "dcat:mediaType": "http://www.iana.org/assignments/media-types/application/geo+json",
+            "dct:license": "Copernicus_Marine_Service_Product_License",
+            "dct:description": "STAC Items endpoint for the collection",
+            "dcat:accessService": {
+              "@id": "urn:stac:service:BALTICSEA_MULTIYEAR_PHY_003_011",
+              "@type": "dcat:DataService",
+              "dcat:endpointURL": {
+                "@id": "https://eodag.development.eodc.eu/collections/BALTICSEA_MULTIYEAR_PHY_003_011/items"
+              },
+              "dct:conformsTo": {
+                "@id": "https://api.stacspec.org/v1.0.0/ogcapi-features/"
+              }
+            }
+          },
+          {
+            "@id": "urn:stac:collection:BALTICSEA_MULTIYEAR_PHY_003_011:preview",
+            "@type": "dcat:Distribution",
+            "dcat:downloadURL": {
+              "@id": "https://data.eodc.eu/collections/PUBLIC_ASSETS/thumbnails/thumbnail_balticsea_multiyear_phy_003_011.png"
+            },
+            "dcat:mediaType": "image/png",
+            "dct:description": "Thumbnail"
+          }
+        ]
+      },
+      "edc:proxyQueryParams": "true",
+      "edc:id": "BALTICSEA_MULTIYEAR_PHY_003_011_EODC",
+      "edc:contenttype": "json",
+      "edc:baseUrlDownloadable": "true",
+      "dct:identifier": "sage_balticsea_multiyear_phy_003_011_eodc",
+      "dct:title": "Untitled Dataset — Instance Segmentation",
+      "dct:description": "Instance segmentation annotations produced by Timeworx.io from client-provided source data.",
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dcat:keyword": [
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "prov:wasDerivedFrom": {
+        "@id": "BALTICSEA_MULTIYEAR_PHY_003_011_EODC"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/radum-tix/geodcat-augmentation-eval/eval/results/schemas/e1_warning_taxonomy.schema.json",
+  "title": "E1 warning taxonomy row",
+  "type": "object",
+  "properties": {
+    "shape_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "SHACL shape node IRI."
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Warning results for this shape."
+    },
+    "representative_message": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "One validator message."
+    }
+  },
+  "required": [
+    "shape_id",
+    "count"
+  ],
+  "additionalProperties": false,
+  "description": "Intentionally empty in this corpus: zero SHACL warnings. The file is written anyway so 'no warnings' is a recorded observation."
+}

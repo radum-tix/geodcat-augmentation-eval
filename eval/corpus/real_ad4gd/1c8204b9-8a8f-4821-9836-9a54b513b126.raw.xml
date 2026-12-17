@@ -1,0 +1,57 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xslUtils="java:org.fao.geonet.util.XslUtil" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:void="http://www.w3.org/TR/void/" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dct="http://purl.org/dc/terms/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+      <dcat:CatalogRecord rdf:about="https://catalogue.grumets.cat/geonetwork/metadata/73a4ad42-63da-40e3-9658-04218db67279">
+        <foaf:primaryTopic rdf:resource="https://catalogue.grumets.cat/geonetwork/resource/1c8204b9-8a8f-4821-9836-9a54b513b126" />
+        <dct:issued>2025-04-10</dct:issued>
+        <dct:modified>2025-04-10</dct:modified>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=73a4ad42-63da-40e3-9658-04218db67279">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>application/xml</rdf:value>
+                <rdfs:label>XML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork?uuid=73a4ad42-63da-40e3-9658-04218db67279">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>text/html</rdf:value>
+                <rdfs:label>HTML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+      </dcat:CatalogRecord>
+      <dcat:Dataset rdf:about="https://catalogue.grumets.cat/geonetwork/resource/1c8204b9-8a8f-4821-9836-9a54b513b126">
+        <dct:identifier>1c8204b9-8a8f-4821-9836-9a54b513b126</dct:identifier>
+        <dct:title>Camera trap pictures and occurrences</dct:title>
+        <dct:abstract>Preliminary data of camera tram observations in Catalonia. It contains the original references to pictures as well as the occurrences observations</dct:abstract>
+        <dcat:keyword>Biodiversity</dcat:keyword>
+        <dcat:keyword>Camera trap</dcat:keyword>
+        <dcat:keyword>Connectivity</dcat:keyword>
+        <dcat:keyword>Mining concessions</dcat:keyword>
+        <dcat:keyword>Geoessential</dcat:keyword>
+        <dcat:keyword />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment" />
+        <foaf:thumbnail rdf:resource="https://catalogue.grumets.cat/geonetwork/srv/api/records/73a4ad42-63da-40e3-9658-04218db67279/attachments/gat_fer.jpg" />
+        <dct:spatial>
+          <ogc:Polygon xmlns:ogc="http://www.opengis.net/rdf#">
+            <ogc:asWKT rdf:datatype="http://www.opengis.net/rdf#WKTLiteral">&lt;http://www.opengis.net/def/crs/OGC/1.3/CRS84&gt;
+            Polygon((0.06 42.88, 0.06 4051.00, 3.34 4051.00, 3.34 42.88, 0.06 42.88))</ogc:asWKT>
+          </ogc:Polygon>
+        </dct:spatial>
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/CREAF" />
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/CREAF" />
+        <dct:accrualPeriodicity>asNeeded</dct:accrualPeriodicity>
+        <dcat:granularity>1000</dcat:granularity>
+        <dct:language>eng</dct:language>
+        <dct:license>intellectualPropertyRights</dct:license>
+        <dct:license>intellectualPropertyRights</dct:license>
+        <dct:license />
+        <dcat:distribution rdf:resource="https://frost.iotlab.com/sensorthings3/v1.1/ObservedProperties(58)/Datastreams(35)/Observations?$expand=Datastream($select=unitOfMeasurement;$expand=ObservedProperty($select=definition)),FeatureOfInterest($select=feature)" />
+        <dcat:distribution rdf:resource="https://frost.iotlab.com/sensorthings3/v1.1/ObservedProperties(59)/Datastreams(36)/Observations?$expand=Datastream($select=unitOfMeasurement;$expand=ObservedProperty($select=definition)),FeatureOfInterest($select=feature)" />
+        <dcat:distribution rdf:resource="https://frost.iotlab.com/sensorthings3/v1.1/ObservedProperties(58)/Datastreams(35)/Observations?$expand=ObservationGroups($expand=Observations),Datastream($select=unitOfMeasurement;$expand=ObservedProperty($select=definition))" />
+      </dcat:Dataset>
+    </rdf:RDF>

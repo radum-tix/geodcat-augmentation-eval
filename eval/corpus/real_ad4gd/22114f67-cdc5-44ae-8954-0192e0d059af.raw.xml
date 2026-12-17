@@ -1,0 +1,66 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xslUtils="java:org.fao.geonet.util.XslUtil" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:void="http://www.w3.org/TR/void/" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dct="http://purl.org/dc/terms/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+      <dcat:CatalogRecord rdf:about="https://catalogue.grumets.cat/geonetwork/metadata/22114f67-cdc5-44ae-8954-0192e0d059af">
+        <foaf:primaryTopic rdf:resource="https://catalogue.grumets.cat/geonetwork/resource/22114f67-cdc5-44ae-8954-0192e0d059af" />
+        <dct:issued>2025-07-17</dct:issued>
+        <dct:modified>2025-07-17</dct:modified>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=22114f67-cdc5-44ae-8954-0192e0d059af">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>application/xml</rdf:value>
+                <rdfs:label>XML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork?uuid=22114f67-cdc5-44ae-8954-0192e0d059af">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>text/html</rdf:value>
+                <rdfs:label>HTML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+      </dcat:CatalogRecord>
+      <dcat:Dataset rdf:about="https://catalogue.grumets.cat/geonetwork/resource/22114f67-cdc5-44ae-8954-0192e0d059af">
+        <dct:identifier>22114f67-cdc5-44ae-8954-0192e0d059af</dct:identifier>
+        <dct:title>Biesdorfer Baggersee lake (Station ID: 5800317) - Water level predictions</dct:title>
+        <dct:abstract>This data consists on water level predictions for Biesdorfer Baggersee lake in Berlin at 15 minute intervals and on a daily basis, filtered by selected days, in JSON-LD format for three weather scenarios: no precipitation, normal and high precipitation. The data is originated by a prediction model that considers previous in-situ measurements from station 5800317 managed by Berlin senate. Predictions are stored in a MinIO server managed by the AD4GD project.
+
+Lake information
+-Station ID: 5800317
+-Location (UTM Zone 33N, EPSG:32633):
+--Easting: 401403
+--Northing: 5817806
+
+Predicted parameters
+-Water Level (cm)
+
+Generic paths
+-MinIO Console: https://minio-ad4gd-console.dashboard-siba.store/browser/pilot.1.predictions
+-MinIO API: https://minio-ad4gd-api.dashboard-siba.store/browser/pilot.1.predictions</dct:abstract>
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/inlandWaters" />
+        <foaf:thumbnail rdf:resource="https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/22114f67-cdc5-44ae-8954-0192e0d059af/attachments/Biesdorfer_Baggersee_from_CrowdWater_with_credits.jpg" />
+        <dct:spatial>
+          <ogc:Polygon xmlns:ogc="http://www.opengis.net/rdf#">
+            <ogc:asWKT rdf:datatype="http://www.opengis.net/rdf#WKTLiteral">&lt;http://www.opengis.net/def/crs/OGC/1.3/CRS84&gt;
+            Polygon((13.5468 52.5014, 13.5468 52.5056, 13.5506 52.5056, 13.5506 52.5014, 13.5468 52.5014))</ogc:asWKT>
+          </ogc:Polygon>
+        </dct:spatial>
+        <dct:issued>2025-05-02</dct:issued>
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/ATOS" />
+        <dct:accrualPeriodicity>irregular</dct:accrualPeriodicity>
+        <dcat:granularity>100</dcat:granularity>
+        <dct:language>eng</dct:language>
+        <dct:license>otherRestictions</dct:license>
+        <dct:license>Requires access through the Green Deal Data Space</dct:license>
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1.predictions/predictions_2025-04-06/5800317_predictions_no_precipitations_2025-04-06.jsonld" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1/hourlyData/waterlevel/5800317_wasserstand_ew_19_01_2025.csv" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1/hourlyData/waterlevel/5800317_wasserstand_ew_27_01_2025.csv" />
+        <dct:relation rdf:resource="https://catalogue.grumets.cat/geonetwork/metadata/6231e4ef-368b-444b-86d1-77adf24a9cbd" />
+        <dcat:dataQuality>All source data is gathered from Berlin Wasserportal. Part of these data is used to train an AI model. Current data is used to execute the model and get predictions of the water level.</dcat:dataQuality>
+      </dcat:Dataset>
+    </rdf:RDF>

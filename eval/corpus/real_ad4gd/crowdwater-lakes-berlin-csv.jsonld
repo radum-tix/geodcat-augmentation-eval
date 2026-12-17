@@ -1,0 +1,135 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork?uuid=665f500a-7f5f-445c-9bcc-3182122643cb",
+      "dct:format": {
+        "@id": "_:N1d9b34897bae4c3786497bd7c8e29fff"
+      }
+    },
+    {
+      "@id": "_:N1d9b34897bae4c3786497bd7c8e29fff",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "text/html",
+      "rdfs:label": "HTML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/metadata/665f500a-7f5f-445c-9bcc-3182122643cb",
+      "@type": "dcat:CatalogRecord",
+      "dct:issued": "2025-05-27",
+      "dct:modified": "2025-05-27",
+      "dct:references": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=665f500a-7f5f-445c-9bcc-3182122643cb"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork?uuid=665f500a-7f5f-445c-9bcc-3182122643cb"
+        }
+      ],
+      "foaf:primaryTopic": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/crowdwater_lakes_berlin.csv"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/resource/crowdwater_lakes_berlin.csv",
+      "@type": "dcat:Dataset",
+      "dcat:dataQuality": "All data is collected by citizens using the CrowdWater App.",
+      "dcat:distribution": [
+        {
+          "@id": "https://minio-ad4gd-console.dashboard-siba.store/browser/pilot.1/crowdwater_data/crowdwater_lakes_berlin.csv"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1/crowdwater_data/crowdwater_lakes_berlin.csv"
+        }
+      ],
+      "dcat:granularity": "1000",
+      "dcat:keyword": [
+        "Water level",
+        "Water quality",
+        "Water body",
+        "Lake",
+        "Citizen science",
+        "lake usage",
+        "lake access",
+        "lake shore state",
+        "litter in water",
+        "lake swim",
+        "lake transparency",
+        "lake water colour",
+        "lake smell",
+        "lake shore vegetation",
+        "lake plants underwater",
+        "floating leave plants",
+        "duckweed",
+        "lake mussels",
+        "lake deadwood",
+        "lake animals",
+        "lake water level",
+        "lake dries out"
+      ],
+      "dcat:theme": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/inlandWaters"
+        }
+      ],
+      "dct:abstract": "Subset of hydrological observations in the Berlin metropolitan area captured by citizens using the CrowdWater App (https://crowdwater.ch). The data is exported in CSV format from CrowdWater and stored in a MinIO server managed by the AD4GD project.\n\nThe data consists on two different types of information:\n-Water level: Numerical value to estimate water level based on physical or virtual gauge\n-Water quality: Answers of a questionnaire (qualitative data)\n\nFor both types of information the same attribute table is used (columns left blank if not needed): \nID, ROOT_ID, LATITUDE, LONGITUDE, CREATED_AT, MODIFIED_AT, PRESELECT_WATER_TYPE, CATEGORY, IMAGE, LAKE_USAGE, LAKE_ACCESS, LAKE_SHORE_STATE, LITTER_IN_WATER, LAKE_SWIM, LAKE_TRANSPARENCY, LAKE_WATER_COLOUR, LAKE_SMELL, LAKE_SHORE_VEGETATION, LAKE_PLANTS_UNDERWATER, FLOATING_LEAVE_PLANTS, DUCKWEED, LAKE_MUSSELS, LAKE_DEADWOOD, LAKE_ANIMALS, LAKE_WATER_LEVEL, LAKE_DRIES_OUT, PHYSICAL_SCALE_UNIT, PHYSICAL_SCALE_LEVEL, SPOTTED_AT, DESCRIPTION",
+      "dct:accrualPeriodicity": "irregular",
+      "dct:identifier": "crowdwater_lakes_berlin.csv",
+      "dct:issued": "2025-03-14",
+      "dct:language": "eng",
+      "dct:license": [
+        "otherRestictions",
+        ""
+      ],
+      "dct:publisher": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/organization/CrowdWater%2C%20Hydrology%20%26%20Climate%20group%20%28H2K%29%2C%20Department%20of%20Geography%20University%20of%20Zurich%20-%20Irchel%20Winterthurerstr.%20190%20CH-8057%20Zurich%2C%20Switzerland"
+      },
+      "dct:spatial": {
+        "@id": "_:Ncbc057116f814946b795f5bd888d4948"
+      },
+      "dct:title": "Citizen science observations in the Berlin lakes - CrowdWater data",
+      "dct:updated": "2025-05-26",
+      "foaf:thumbnail": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/665f500a-7f5f-445c-9bcc-3182122643cb/attachments/crowdwater_app.png"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/665f500a-7f5f-445c-9bcc-3182122643cb/attachments/crowdwater_lakes_berlin_images.png"
+        }
+      ]
+    },
+    {
+      "@id": "_:Ncbc057116f814946b795f5bd888d4948",
+      "@type": "http://www.opengis.net/rdf#Polygon",
+      "http://www.opengis.net/rdf#asWKT": {
+        "@type": "http://www.opengis.net/rdf#WKTLiteral",
+        "@value": "<http://www.opengis.net/def/crs/OGC/1.3/CRS84>\n            Polygon((13.1487 52.364, 13.1487 52.6424, 13.6733 52.6424, 13.6733 52.364, 13.1487 52.364))"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=665f500a-7f5f-445c-9bcc-3182122643cb",
+      "dct:format": {
+        "@id": "_:N2613ac94f6654ef0a6063343ce0ed273"
+      }
+    },
+    {
+      "@id": "_:N2613ac94f6654ef0a6063343ce0ed273",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "application/xml",
+      "rdfs:label": "XML"
+    }
+  ]
+}

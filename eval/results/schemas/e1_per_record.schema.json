@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/radum-tix/geodcat-augmentation-eval/eval/results/schemas/e1_per_record.schema.json",
+  "title": "E1 per-record row",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Manifest id."
+    },
+    "output_type": {
+      "enum": [
+        "ai_ready",
+        "legacy"
+      ],
+      "description": "Augmentation path."
+    },
+    "origin": {
+      "enum": [
+        "real",
+        "synthetic"
+      ],
+      "description": "As manifest."
+    },
+    "source": {
+      "enum": [
+        "catalogue.grumets.cat",
+        "ceads-data-space.apps.bst2.paas.psnc.pl",
+        "data.europa.eu",
+        "dcat.agrospai.udl.cat",
+        "sage-data-space.apps.bst2.paas.psnc.pl",
+        "synthetic"
+      ],
+      "description": "Catalogue host, or 'synthetic'. The only aggregation key; results are never pooled across these."
+    },
+    "richness_tier": {
+      "enum": [
+        "minimal",
+        "partial",
+        "rich"
+      ],
+      "description": "As manifest."
+    },
+    "conforms": {
+      "enum": [
+        "yes",
+        "no"
+      ],
+      "description": "Whether the output validates clean."
+    },
+    "n_violations": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Violation results on the output."
+    },
+    "n_warnings": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Warning results on the output."
+    },
+    "n_input_violation_paths": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Distinct paths the input already violated. Null means the input was not validated (every legacy row); distinct from 0, which means validated and clean."
+    },
+    "n_paths_added_by_augmenter": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Paths on the output but not the input. The central E1 claim is that this is 0. Null where the input was not validated."
+    },
+    "n_paths_removed_by_augmenter": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Paths on the input but not the output. NOT a repair figure."
+    },
+    "distinct_warning_shapes": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "';'-separated warning shape ids."
+    },
+    "first_violation": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "One violation for triage, chosen deterministically; blank nodes normalised to _:blank. Diagnostic only."
+    },
+    "error": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Why the row was excluded. Null means processed normally."
+    }
+  },
+  "required": [
+    "id",
+    "output_type",
+    "origin",
+    "source",
+    "richness_tier",
+    "conforms",
+    "n_violations",
+    "n_warnings"
+  ],
+  "additionalProperties": false
+}

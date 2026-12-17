@@ -1,0 +1,42 @@
+{
+  "@id": "SLU-FWO-1",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "U0xVLUZXTy1jb2ctdGVzdA==:U0xVLUZXTy0x:ODIxMTE0YTMtZTEwOS00ODVjLThmZGUtN2Y2OTliZmVjNjgy",
+    "@type": "odrl:Offer",
+    "odrl:permission": [],
+    "odrl:prohibition": [],
+    "odrl:obligation": [],
+    "odrl:assigner": "did:web:sage-public-identity-hub-sage-data-space.apps.bst2.paas.psnc.pl:sage-virtual-participant-1"
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "c0cce4d0-a8cb-43ef-a6be-84e097fcac49",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "e3dc4659-60fb-45c6-931f-766b95bf22e1",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "1.0",
+  "edc:name": "SLU-FWO-cog-test",
+  "dct:title": "SLU-FWO-cog-test",
+  "edc:proxyQueryParams": "true",
+  "edc:id": "SLU-FWO-1",
+  "edc:contenttype": "image/tiff",
+  "edc:baseUrlDownloadable": "true"
+}

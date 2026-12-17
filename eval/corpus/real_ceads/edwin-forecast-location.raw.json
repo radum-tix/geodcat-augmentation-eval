@@ -1,0 +1,85 @@
+{
+  "@id": "edwin-forecast-location",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "ZWR3aW4tZm9yZWNhc3QtbG9jYXRpb24=:ZWR3aW4tZm9yZWNhc3QtbG9jYXRpb24=:OWE3OWE3ZmUtYTdmMC00OTVjLThmY2UtOTFiOGYyOTJkYTU5",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "2bd1cd1e-1d3e-4176-8979-2f58f85e3bea",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "3cb72678-db8f-458b-a6b4-485348682a1e",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "",
+  "edc:exampleCall": "/51.111111/18.11111?stationsCount=1&page=0&size=100",
+  "edc:queryParameters": {
+    "edc:stationsCount": {
+      "edc:type": "integer",
+      "edc:example": 1,
+      "edc:description": "Number of nearest stations to include in the forecast"
+    },
+    "edc:page": {
+      "edc:type": "integer",
+      "edc:example": 0,
+      "edc:description": "Result page index (0-based)"
+    },
+    "edc:size": {
+      "edc:type": "integer",
+      "edc:example": 100,
+      "edc:description": "Number of records returned per page"
+    }
+  },
+  "edc:pathParameters": {
+    "edc:latitude": {
+      "edc:type": "number",
+      "edc:example": 51.111111,
+      "edc:description": "Geographic latitude in decimal degrees (WGS84)"
+    },
+    "edc:longitude": {
+      "edc:type": "number",
+      "edc:example": 18.11111,
+      "edc:description": "Geographic longitude in decimal degrees (WGS84)"
+    }
+  },
+  "edc:name": "eDWIN weather forecast by location",
+  "dct:publisher": "PCSS",
+  "dct:spatial": "WGS84",
+  "edc:baseUrlDownloadable": "true",
+  "dct:format": "application/json",
+  "dcat:endpointURL": "https://ingest.edwin.pcss.pl/dataspace2/forecast/location/",
+  "edc:endpointTemplate": "/forecast/location/{latitude}/{longitude}?stationsCount={stationsCount}&page={page}&size={size}",
+  "dct:title": "eDWIN weather forecast by location",
+  "dcat:theme": "http://publications.europa.eu/resource/authority/data-theme/ENVI",
+  "edc:proxyQueryParams": "true",
+  "edc:id": "edwin-forecast-location",
+  "edc:contenttype": "application/json"
+}

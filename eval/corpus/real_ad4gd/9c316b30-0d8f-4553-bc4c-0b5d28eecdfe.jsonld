@@ -1,0 +1,106 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/resource/9c316b30-0d8f-4553-bc4c-0b5d28eecdfe",
+      "@type": "dcat:Dataset",
+      "dcat:dataQuality": "",
+      "dcat:distribution": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/srv/api/records/9c316b30-0d8f-4553-bc4c-0b5d28eecdfe/attachments/Weid_Aqua100Data.csv"
+      },
+      "dcat:keyword": [
+        "Conductivity",
+        "Water temperature",
+        "Surface Water",
+        "River",
+        "Combined Sewer Overflow",
+        "Urban Water Cycle",
+        ""
+      ],
+      "dcat:theme": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/AD4GD%20project%20category/Pilot 1"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/inlandWaters"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment"
+        }
+      ],
+      "dct:abstract": "Conductivity sensor (Probe AquaTroll 100) during summer 2016, installed close to Weidendammer Brücke at river Spree in the Berlin City Center. Time interval of measurements is 15 min. Besides Conductivity, the water temperature is measured, too. Suspended solids is calculated based on conductivity measurements.",
+      "dct:accrualPeriodicity": "notPlanned",
+      "dct:identifier": "9c316b30-0d8f-4553-bc4c-0b5d28eecdfe",
+      "dct:issued": "2016-09-01",
+      "dct:language": "eng",
+      "dct:license": "",
+      "dct:publisher": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/organization/Kompetenzzentrum%20Wasser%20Berlin%20gGmbH"
+      },
+      "dct:spatial": {
+        "@id": "_:Ne51f4aa6e9b4415a8852dd938eabf44a"
+      },
+      "dct:temporal": "2016-06-16\n          /\n          2016-08-02",
+      "dct:title": "Surface water conductivity in river Spree, 2016"
+    },
+    {
+      "@id": "_:Ne51f4aa6e9b4415a8852dd938eabf44a",
+      "@type": "http://www.opengis.net/rdf#Polygon",
+      "http://www.opengis.net/rdf#asWKT": {
+        "@type": "http://www.opengis.net/rdf#WKTLiteral",
+        "@value": "<http://www.opengis.net/def/crs/OGC/1.3/CRS84>\n            Polygon((13.3888 52.5225, 13.3888 52.5225, 13.3888 52.5225, 13.3888 52.5225, 13.3888 52.5225))"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/metadata/9c316b30-0d8f-4553-bc4c-0b5d28eecdfe",
+      "@type": "dcat:CatalogRecord",
+      "dct:issued": "2025-05-27",
+      "dct:modified": "2025-05-27",
+      "dct:references": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=9c316b30-0d8f-4553-bc4c-0b5d28eecdfe"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork?uuid=9c316b30-0d8f-4553-bc4c-0b5d28eecdfe"
+        }
+      ],
+      "foaf:primaryTopic": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/9c316b30-0d8f-4553-bc4c-0b5d28eecdfe"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork?uuid=9c316b30-0d8f-4553-bc4c-0b5d28eecdfe",
+      "dct:format": {
+        "@id": "_:Nbab70abc3d974cdeafc560b307e177ba"
+      }
+    },
+    {
+      "@id": "_:Nbab70abc3d974cdeafc560b307e177ba",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "text/html",
+      "rdfs:label": "HTML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=9c316b30-0d8f-4553-bc4c-0b5d28eecdfe",
+      "dct:format": {
+        "@id": "_:N541282634f1b47a9a230cfa96813f0dc"
+      }
+    },
+    {
+      "@id": "_:N541282634f1b47a9a230cfa96813f0dc",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "application/xml",
+      "rdfs:label": "XML"
+    }
+  ]
+}

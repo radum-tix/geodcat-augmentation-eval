@@ -1,0 +1,98 @@
+{
+  "@context": {
+    "bna": "http://data.europa.eu/bna/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "pontus-x": "https://pontus-x/vocab/",
+    "r5r": "http://data.europa.eu/r5r/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "urn:did:ope:88a9d7f8554e4cd2f051c178b5406a1ffc52694d831e2378b52c62274aee1f8a",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@id": "urn:c2267e18b227c46da7f20a6d833e203330b53c2568631f96640de763e606f6ab",
+        "@type": "dcat:Distribution",
+        "dcat:accessURL": {
+          "@id": "https://ocean-node.agrospai.udl.cat",
+          "@type": "rdfs:Resource"
+        },
+        "dct:description": {
+          "@direction": "ltr",
+          "@language": "en",
+          "@value": "Download the dataset"
+        },
+        "dct:license": {
+          "@id": "4.0",
+          "@type": "dct:LicenseDocument"
+        },
+        "dct:title": "Access Token",
+        "foaf:page": {
+          "@id": "https://ocean-node.agrospai.udl.cat",
+          "@type": [
+            "foaf:Document",
+            "rdfs:Resource"
+          ]
+        }
+      },
+      "dcat:keyword": [
+        "agrifoodtef",
+        "image"
+      ],
+      "dct:accessRights": {
+        "@type": "dct:RightsStatement",
+        "pontus-x:allow": {
+          "@type": "pontus-x:Address",
+          "pontus-x:values": {
+            "pontus-x:address": "*"
+          }
+        },
+        "pontus-x:match_deny": "any"
+      },
+      "dct:creator": {
+        "@type": "foaf:Agent",
+        "foaf:name": "Josephinum Research"
+      },
+      "dct:description": {
+        "@language": "en",
+        "@value": "Time series images of maize plants from one field\nCapture Device: DJI Mavic 3T Zoom Lens\nLocation: Wieselburg (AT)\nImage resolution: 4000x3000\nNumber of images: 3194\nNumber of time series: 69\nBBCH scale: 13 - 16\nTime series range: 2025-07-28 until 2025-08-22\n\nAdditional metadata as exif data in the image files\n\n"
+      },
+      "dct:issued": {
+        "@type": "xsd:dateTime",
+        "@value": "2026-11-06T22:25:26Z"
+      },
+      "dct:license": {
+        "@id": "4.0",
+        "@type": "dct:LicenseDocument"
+      },
+      "dct:modified": {
+        "@type": "xsd:dateTime",
+        "@value": "2026-12-13T18:10:20.851Z"
+      },
+      "dct:rightsHolder": {
+        "@type": "foaf:Agent",
+        "foaf:name": "Josephinum Research"
+      },
+      "dct:spatial": {
+        "@type": [
+          "dct:Location",
+          "skos:Concept"
+        ],
+        "dcat:bbox": {
+          "@type": "geo:wktLiteral",
+          "@value": "POLYGON((15.1254343 48.1127005,15.1626808 48.1127005,15.1626808 48.1460335,15.1254343 48.1460335,15.1254343 48.1127005))"
+        },
+        "skos:prefLabel": "Wieselburg, Bezirk Scheibbs, Baja Austria, Austria"
+      },
+      "dct:title": "Time series of maize images (RGB)",
+      "pontus-x:termsAndConditions": true
+    }
+  ]
+}

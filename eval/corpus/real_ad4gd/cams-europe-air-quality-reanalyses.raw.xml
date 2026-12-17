@@ -1,0 +1,44 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xslUtils="java:org.fao.geonet.util.XslUtil" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:void="http://www.w3.org/TR/void/" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dct="http://purl.org/dc/terms/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+      <dcat:CatalogRecord rdf:about="https://catalogue.grumets.cat/geonetwork/metadata/cams-europe-air-quality-reanalyses">
+        <foaf:primaryTopic rdf:resource="https://catalogue.grumets.cat/geonetwork/resource/cams-europe-air-quality-reanalyses" />
+        <dct:issued>2025-05-23</dct:issued>
+        <dct:modified>2025-05-23</dct:modified>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=cams-europe-air-quality-reanalyses">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>application/xml</rdf:value>
+                <rdfs:label>XML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork?uuid=cams-europe-air-quality-reanalyses">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>text/html</rdf:value>
+                <rdfs:label>HTML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+      </dcat:CatalogRecord>
+      <dcat:Dataset rdf:about="https://catalogue.grumets.cat/geonetwork/resource/cams-europe-air-quality-reanalyses">
+        <dct:identifier>cams-europe-air-quality-reanalyses</dct:identifier>
+        <dct:title>CAMS European air quality reanalyses</dct:title>
+        <dct:abstract>This dataset provides annual air quality reanalyses for Europe based on both unvalidated and validated observations.
+CAMS produces annual air quality reanalyses for the European domain at significantly higher spatial resolution (0.1 degrees, approx. 10km) than is available from the global reanalyses. The production is currently based on an ensemble of eleven air quality data assimilation systems across Europe. A median ensemble is calculated from individual outputs, since ensemble products yield on average better performance than the individual model products. The spread between the eleven models can be used to provide an estimate of the analysis uncertainty. 
+The reanalysis combines model data with observations provided by the European Environment Agency (EEA) into a complete and consistent dataset using various data assimilation techniques depending upon the air-quality forecasting system used. Additional sources of observations can complement the in-situ data assimilation, like satellite data. 
+An interim reanalysis is provided each year for the year before based on the unvalidated near-real-time observation data stream that has not undergone full quality control by the data providers yet. Once the fully quality-controlled observations are available from the data provider, typically with an additional delay of about 1 year, a final validated annual reanalysis is provided. Both reanalyses are available at hourly time steps at height levels.</dct:abstract>
+        <dcat:keyword>main variables: ammonia: units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" carbon monoxide: units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" formaldehyde: units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" glyoxal: units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" nitrogen dioxide: units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" nitrogen monoxide: units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" non-methane volatile organic compounds vocs : units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" ozone: units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm10 dust: units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm10 sea salt dry : units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm10 wildfires: units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm2 5 residential elementary carbon: units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm2 5 secondary inorganic aerosol: units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm2 5 total elementary carbon: units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm2 5 total organic matter: units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" "particulate matter &lt; 10 \xb5m pm10 ": units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" "particulate matter &lt; 2 5 \xb5m pm2 5 ": units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" peroxyacyl nitrates: units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;" sulphur dioxide: units: "\xb5g m&lt;sup&gt;-3&lt;/sup&gt;"</dcat:keyword>
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/Variable%20domain/Atmosphere (surface)" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/Variable%20domain/Atmosphere (upper air)" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/climatologyMeteorologyAtmosphere" />
+        <foaf:thumbnail rdf:resource="https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/cams-europe-air-quality-reanalyses/attachments/overview_bbfe0b2e1170acdb9c1e489b34a4c7db89080f96fcde03acfdca90f450c8582a.webp" />
+        <dct:issued>2021-09-03</dct:issued>
+        <dct:updated>2021-09-03</dct:updated>
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/ECMWF" />
+        <dct:accrualPeriodicity>asNeeded</dct:accrualPeriodicity>
+      </dcat:Dataset>
+    </rdf:RDF>

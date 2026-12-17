@@ -1,0 +1,130 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/sage_295edb10-a675-4b2c-a46e-8fcf1e39d84b",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "MWY5YjJjNzEtMmZmNC00ZGYzLThjMjktNDNhOTliNTYxZGVi:Mjk1ZWRiMTAtYTY3NS00YjJjLWE0NmUtOGZjZjFlMzlkODRi:MWUyM2NjZDYtMzI2Mi00MDcxLWJiZGEtNGNkZDAwMTA3NWFi",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          },
+          "odrl:constraint": {
+            "odrl:leftOperand": {
+              "@id": "https://w3id.org/psnc/policy/v1/participant"
+            },
+            "odrl:operator": {
+              "@id": "odrl:isAnyOf"
+            },
+            "odrl:rightOperand": "did:web:sage-public-identity-hub-sage-data-space.apps.bst2.paas.psnc.pl:sage-virtual-participant-1"
+          }
+        },
+        "odrl:prohibition": [],
+        "odrl:obligation": [],
+        "odrl:assigner": "did:web:sage-public-identity-hub-sage-data-space.apps.bst2.paas.psnc.pl:sage-virtual-participant-1"
+      },
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/sage_295edb10-a675-4b2c-a46e-8fcf1e39d84b#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/sage_295edb10-a675-4b2c-a46e-8fcf1e39d84b.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ],
+      "edc:proxyPath": "false",
+      "edc:version": "1.0",
+      "edc:exampleCall": "/occurrence/search?geometry=POLYGON((16.85%2052.35,17.00%2052.35,17.00%2052.45,16.85%2052.45,16.85%2052.35))&limit=50&offset=0",
+      "edc:queryParameters": {
+        "edc:geometry": {
+          "edc:type": "array",
+          "edc:items": {
+            "edc:type": "string"
+          },
+          "edc:example": "POLYGON((16.85 52.35,17.00 52.35,17.00 52.45,16.85 52.45,16.85 52.35))",
+          "edc:description": "Search for occurrences inside a Well-Known Text (WKT) POLYGON or MULTIPOLYGON. Coordinates are longitude followed by latitude in decimal degrees; polygon points must be ordered anticlockwise. The parameter may be repeated for multiple geometries. URL-encode each WKT query value, including spaces as %20; the endpoint template shows a single geometry."
+        },
+        "edc:limit": {
+          "edc:type": "integer",
+          "edc:example": 50,
+          "edc:description": "Number of results per page. The minimum is 0; values above the service maximum of 300 are reduced to 300."
+        },
+        "edc:offset": {
+          "edc:type": "integer",
+          "edc:example": 0,
+          "edc:description": "Zero-based offset into the search results. The minimum is 0 and the maximum offset for this service is 100,000."
+        }
+      },
+      "edc:pathParameters": {},
+      "edc:name": "GBIF polygon",
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dct:spatial": "Global",
+      "edc:baseUrlDownloadable": "true",
+      "dct:format": "application/json",
+      "dcat:endpointURL": "https://api.gbif.org/v1",
+      "edc:endpointTemplate": "/occurrence/search?geometry={geometry}&limit={limit}&offset={offset}",
+      "dct:title": "GBIF occurrence search by geographic area — Instance Segmentation",
+      "dcat:theme": "http://publications.europa.eu/resource/authority/data-theme/ENVI",
+      "edc:proxyQueryParams": "true",
+      "edc:id": "295edb10-a675-4b2c-a46e-8fcf1e39d84b",
+      "edc:contenttype": "application/json",
+      "dct:identifier": "sage_295edb10-a675-4b2c-a46e-8fcf1e39d84b",
+      "dct:description": "Instance segmentation annotations produced by Timeworx.io from client-provided source data.",
+      "dcat:keyword": [
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "prov:wasDerivedFrom": {
+        "@id": "295edb10-a675-4b2c-a46e-8fcf1e39d84b",
+        "dct:title": "GBIF occurrence search by geographic area"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xslUtils="java:org.fao.geonet.util.XslUtil" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:void="http://www.w3.org/TR/void/" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dct="http://purl.org/dc/terms/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+      <dcat:CatalogRecord rdf:about="https://catalogue.grumets.cat/geonetwork/metadata/9c316b30-0d8f-4553-bc4c-0b5d28eecdfe">
+        <foaf:primaryTopic rdf:resource="https://catalogue.grumets.cat/geonetwork/resource/9c316b30-0d8f-4553-bc4c-0b5d28eecdfe" />
+        <dct:issued>2025-05-27</dct:issued>
+        <dct:modified>2025-05-27</dct:modified>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=9c316b30-0d8f-4553-bc4c-0b5d28eecdfe">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>application/xml</rdf:value>
+                <rdfs:label>XML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork?uuid=9c316b30-0d8f-4553-bc4c-0b5d28eecdfe">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>text/html</rdf:value>
+                <rdfs:label>HTML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+      </dcat:CatalogRecord>
+      <dcat:Dataset rdf:about="https://catalogue.grumets.cat/geonetwork/resource/9c316b30-0d8f-4553-bc4c-0b5d28eecdfe">
+        <dct:identifier>9c316b30-0d8f-4553-bc4c-0b5d28eecdfe</dct:identifier>
+        <dct:title>Surface water conductivity in river Spree, 2016</dct:title>
+        <dct:abstract>Conductivity sensor (Probe AquaTroll 100) during summer 2016, installed close to Weidendammer Brücke at river Spree in the Berlin City Center. Time interval of measurements is 15 min. Besides Conductivity, the water temperature is measured, too. Suspended solids is calculated based on conductivity measurements.</dct:abstract>
+        <dcat:keyword>Conductivity</dcat:keyword>
+        <dcat:keyword>Water temperature</dcat:keyword>
+        <dcat:keyword>Surface Water</dcat:keyword>
+        <dcat:keyword>River</dcat:keyword>
+        <dcat:keyword>Combined Sewer Overflow</dcat:keyword>
+        <dcat:keyword>Urban Water Cycle</dcat:keyword>
+        <dcat:keyword />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/AD4GD%20project%20category/Pilot 1" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/inlandWaters" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment" />
+        <dct:spatial>
+          <ogc:Polygon xmlns:ogc="http://www.opengis.net/rdf#">
+            <ogc:asWKT rdf:datatype="http://www.opengis.net/rdf#WKTLiteral">&lt;http://www.opengis.net/def/crs/OGC/1.3/CRS84&gt;
+            Polygon((13.3888 52.5225, 13.3888 52.5225, 13.3888 52.5225, 13.3888 52.5225, 13.3888 52.5225))</ogc:asWKT>
+          </ogc:Polygon>
+        </dct:spatial>
+        <dct:temporal>2016-06-16
+          /
+          2016-08-02</dct:temporal>
+        <dct:issued>2016-09-01</dct:issued>
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/Kompetenzzentrum%20Wasser%20Berlin%20gGmbH" />
+        <dct:accrualPeriodicity>notPlanned</dct:accrualPeriodicity>
+        <dct:language>eng</dct:language>
+        <dct:license />
+        <dcat:distribution rdf:resource="https://catalogue.grumets.cat/geonetwork/srv/api/records/9c316b30-0d8f-4553-bc4c-0b5d28eecdfe/attachments/Weid_Aqua100Data.csv" />
+        <dcat:dataQuality />
+      </dcat:Dataset>
+    </rdf:RDF>

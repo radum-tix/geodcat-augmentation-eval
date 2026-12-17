@@ -1,0 +1,72 @@
+{
+  "@id": "adp-1",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "YWRwLWNkLTE=:YWRwLTE=:ZWVjNjM4ODMtNzlmOS00NmI0LWIwYTktYzA0NzI5MWNiMmVl",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": [],
+    "odrl:assigner": "did:web:ceads-public-identity-hub-ceads-data-space.apps.bst2.paas.psnc.pl:AgroData-Polska"
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "697a3ef6-a6ab-4b1d-a832-ea478b68c023",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "de39557d-6714-4325-922b-0f6e6b0b0105",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "1.0",
+  "edc:name": "Polish Farm Soil Monitoring",
+  "edc:metadata": {
+    "dct:title": "Polish Farm Soil Monitoring",
+    "dct:description": "Soil moisture and temperature observations from agricultural sensors in Poland.",
+    "dct:spatial": [
+      {
+        "@type": "dct:Location",
+        "dcat:bbox": {
+          "@type": "gsp:wktLiteral",
+          "@value": "POLYGON((14.12 49.00, 14.12 54.84, 24.15 54.84, 24.15 49.00, 14.12 49.00))"
+        }
+      },
+      {
+        "@id": "https://www.geonames.org/798544/",
+        "@type": "dct:Location",
+        "skos:prefLabel": "Poland"
+      }
+    ],
+    "dcat:keyword": [
+      "agriculture",
+      "soil moisture",
+      "Poland"
+    ]
+  },
+  "edc:proxyQueryParams": "true",
+  "edc:id": "adp-1",
+  "edc:contenttype": "application/json",
+  "edc:baseUrlDownloadable": "true"
+}

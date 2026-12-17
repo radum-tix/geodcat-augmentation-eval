@@ -1,0 +1,87 @@
+{
+  "runner": "e1_conformance",
+  "command": "python -m eval.run_e1_conformance",
+  "generated_at": "2026-12-17T09:25:54+00:00",
+  "reproducibility": "deterministic",
+  "code": {
+    "commit": "7edd89e5ef4075149909f4f408583c7e6bbe7b86",
+    "commit_short": "7edd89e5ef40",
+    "dirty": false,
+    "dirty_paths": null,
+    "branch": "main",
+    "note": null
+  },
+  "environment": {
+    "python": "3.11.7",
+    "python_implementation": "CPython",
+    "platform": "macOS-26.7.3-arm64-arm-64bit",
+    "machine": "arm64",
+    "packages": {
+      "pyshacl": "0.29.1",
+      "rdflib": "7.1.4",
+      "PyLD": "2.0.4",
+      "httpx": "0.28.1",
+      "pytest": "8.3.4",
+      "pycocotools": "2.0.8",
+      "torchvision": "0.20.1",
+      "locust": "2.31.5",
+      "matplotlib": "3.9.2"
+    },
+    "randomness": "No RNG is used in anything that produces a reported number, so there is no seed to fix: determinism follows from the absence of randomness rather than from seeding. The one exception is eval/locustfile.py, which mints a uuid4 per request so the service under test cannot deduplicate them; it affects only E4 panel (a), which is already recorded as not reproducible here. See REPRODUCIBILITY.md."
+  },
+  "inputs": [
+    {
+      "path": "eval/corpus/manifest.csv",
+      "exists": true,
+      "sha256": "bea4f8671efef0d73ebc9fc95280d64fd8af3b38321cc80e1ca36991aab6c7ca",
+      "bytes": 117349
+    }
+  ],
+  "input_set": {
+    "n_files": 335,
+    "sha256": "a95654ee641b62b6d1ad8afa0b03cd3fbdfcd6f2b3005c243dd67e3ac85021e1"
+  },
+  "outputs": [
+    {
+      "path": "eval/results/e1_per_record.csv",
+      "exists": true,
+      "sha256": "5497c98e14ed7f78a374b0305a1dacad97ef1481af10eebd92b34799094bda53",
+      "bytes": 36218
+    },
+    {
+      "path": "eval/results/e1_conformance.csv",
+      "exists": true,
+      "sha256": "4a99495bd3038e51a0b0b73dcd0c3770e543d051d1af2e0c405ba80f855118aa",
+      "bytes": 596
+    },
+    {
+      "path": "eval/results/e1_warning_taxonomy.csv",
+      "exists": true,
+      "sha256": "4bc5d81d66fe8c50e069c579009ce7994e1fa642b4501c3793ac8d74ed6deadb",
+      "bytes": 39
+    },
+    {
+      "path": "eval/results/e1_warning_taxonomy_by_source.csv",
+      "exists": true,
+      "sha256": "0e7f298761507abca31f8e552fc60adbd635d4169f4e5b31c989506f9a862183",
+      "bytes": 65
+    },
+    {
+      "path": "eval/results/e1_violation_taxonomy_by_source.csv",
+      "exists": true,
+      "sha256": "47af7e79f30ef8e532b7f5a0a2d42c4b40447a9138653cc1ba6a4a39d24ca5f5",
+      "bytes": 29114
+    },
+    {
+      "path": "eval/results/e1_violation_delta_by_source.csv",
+      "exists": true,
+      "sha256": "e7a2929335ff9eb3b5f6dfaac9210de078b7fdf49e2bb50004cdd6d5422a513e",
+      "bytes": 1033
+    }
+  ],
+  "notes": "Conformance is reported per source and never pooled. `n_records` in e1_conformance.csv is the scored count; unmeasurable records are in neither numerator nor denominator.",
+  "schema": {
+    "about": "A = T(I) in E. See eval/provenance.py.",
+    "verify": "python -m eval.provenance --verify"
+  }
+}

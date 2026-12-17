@@ -1,0 +1,157 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/resource/ee6a3c20-ae6a-422e-88d9-6bed9fcdb77b",
+      "@type": "dcat:Dataset",
+      "dcat:dataQuality": "All data is gathered from Berlin water portal in CSV format and then transformed to JSON-LD by the AD4GD project.",
+      "dcat:distribution": [
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1/hourlyData/watertemperature/5800305_wassertemperatur_ew_19_01_2025.csv"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1/hourlyData/watertemperature/5800305_wassertemperatur_ew_27_01_2025.csv"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1/hourlyData/waterlevel/5800305_wasserstand_ew_19_01_2025.csv"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1/hourlyData/waterlevel/5800305_wasserstand_ew_27_01_2025.csv"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1/dailyData/watertemperature/5800305_wassertemperatur_tw_01_01_2025.csv"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1/dailyData/watertemperature/5800305_wassertemperatur_tw_26_03_2025.csv"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1/dailyData/watertemperature/5800305_wassertemperatur_tw_30_03_2025.csv"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1/dailyData/waterlevel/5800305_wasserstand_tw_01_01_2025.csv"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1/dailyData/waterlevel/5800305_wasserstand_tw_26_03_2025.csv"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1/dailyData/watertemperature/5800305_wasserstand_tw_30_03_2025.csv"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1.harmonized/watertemperature/5800305_wassertemperatur_tw_01_01_2025.jsonld"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1.harmonized/watertemperature/5800305_wassertemperatur_tw_26_03_2025.jsonld"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1.harmonized/watertemperature/5800305_wassertemperatur_tw_30_03_2025.jsonld"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1.harmonized/waterlevel/5800305_wasserstand_tw_01_01_2025.jsonld"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1.harmonized/waterlevel/5800305_wasserstand_tw_26_03_2025.jsonld"
+        },
+        {
+          "@id": "https://minio-ad4gd-api.dashboard-siba.store/pilot.1.harmonized/waterlevel/5800305_wasserstand_tw_30_03_2025.jsonld"
+        },
+        {
+          "@id": "https://frost.iotlab.com/sensorthings3/v1.1/Things?$filter=substringof(%27Station%20number:%205800305%27,description)%20and%20substringof(%27Wasserportal%20Berlin%20-%20Water%20Level%27,name)"
+        },
+        {
+          "@id": "https://frost.iotlab.com/sensorthings3/v1.1/Things?$filter=substringof(%27Station%20number:%205800305%27,description)%20and%20substringof(%27Wasserportal%20Berlin%20-%20Water%20Temperature%27,name)"
+        }
+      ],
+      "dcat:granularity": "100",
+      "dcat:theme": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/AD4GD%20project%20category/Pilot 1"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/inlandWaters"
+        }
+      ],
+      "dct:abstract": "This data consists on water temperature and water level measurements for Groß Glienicker See Lake at hourly basis (15 minute intervals) and on a daily basis, filtered for selected time periods, in both raw (CSV) and harmonized (JSON-LD) formats. The data originates from an in-situ monitoring station and is considered representative of the entire lake. It is made available through the Berlin Wasserportal (https://wasserportal.berlin.de). It is stored in a MinIO server and a FROST server managed by the AD4GD project.\n\nMeasuring point information\n-Station ID: 5800305\n-Location (UTM Zone 33N, EPSG:32633):\n--Easting: 371780\n--Northing: 5813789\n\nMeasured parameters\n-Water Temperature (°C)\n-Water Level (cm)\n\nGeneric paths\n-MinIO Console: https://minio-ad4gd-console.dashboard-siba.store/browser/\n-MinIO API: https://minio-ad4gd-api.dashboard-siba.store/\n-FROST server: https://frost.iotlab.com/sensorthings3/v1.1/Things",
+      "dct:accrualPeriodicity": "irregular",
+      "dct:identifier": "ee6a3c20-ae6a-422e-88d9-6bed9fcdb77b",
+      "dct:issued": "2024-05-20",
+      "dct:language": "eng",
+      "dct:license": [
+        "otherRestictions",
+        ""
+      ],
+      "dct:publisher": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/organization/Senatsverwaltung%20f%C3%BCr%20Mobilit%C3%A4t%2C%20Verkehr%2C%20Klimaschutz%20und%20Umwelt"
+      },
+      "dct:spatial": {
+        "@id": "_:N288d678b78c04fd49f8791731d196486"
+      },
+      "dct:title": "Groß Glienicker See lake (Station ID: 5800305) - Water temperature and water level data",
+      "dct:updated": "2025-05-23",
+      "foaf:thumbnail": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/ee6a3c20-ae6a-422e-88d9-6bed9fcdb77b/attachments/Gro%C3%9F-Glienicker-See_with_credits.jpg"
+      }
+    },
+    {
+      "@id": "_:N288d678b78c04fd49f8791731d196486",
+      "@type": "http://www.opengis.net/rdf#Polygon",
+      "http://www.opengis.net/rdf#asWKT": {
+        "@type": "http://www.opengis.net/rdf#WKTLiteral",
+        "@value": "<http://www.opengis.net/def/crs/OGC/1.3/CRS84>\n            Polygon((13.1105 52.459, 13.1105 52.4739, 13.1188 52.4739, 13.1188 52.459, 13.1105 52.459))"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=ee6a3c20-ae6a-422e-88d9-6bed9fcdb77b",
+      "dct:format": {
+        "@id": "_:Na554420623f1421a96d55aee1047dde6"
+      }
+    },
+    {
+      "@id": "_:Na554420623f1421a96d55aee1047dde6",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "application/xml",
+      "rdfs:label": "XML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork?uuid=ee6a3c20-ae6a-422e-88d9-6bed9fcdb77b",
+      "dct:format": {
+        "@id": "_:Nd6859e4473074434a73d26b4769426d5"
+      }
+    },
+    {
+      "@id": "_:Nd6859e4473074434a73d26b4769426d5",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "text/html",
+      "rdfs:label": "HTML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/metadata/ee6a3c20-ae6a-422e-88d9-6bed9fcdb77b",
+      "@type": "dcat:CatalogRecord",
+      "dct:issued": "2026-01-05",
+      "dct:modified": "2026-01-05",
+      "dct:references": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=ee6a3c20-ae6a-422e-88d9-6bed9fcdb77b"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork?uuid=ee6a3c20-ae6a-422e-88d9-6bed9fcdb77b"
+        }
+      ],
+      "foaf:primaryTopic": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/ee6a3c20-ae6a-422e-88d9-6bed9fcdb77b"
+      }
+    }
+  ]
+}

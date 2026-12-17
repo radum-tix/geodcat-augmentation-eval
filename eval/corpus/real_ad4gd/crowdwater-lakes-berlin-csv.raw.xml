@@ -1,0 +1,83 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xslUtils="java:org.fao.geonet.util.XslUtil" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:void="http://www.w3.org/TR/void/" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dct="http://purl.org/dc/terms/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+      <dcat:CatalogRecord rdf:about="https://catalogue.grumets.cat/geonetwork/metadata/665f500a-7f5f-445c-9bcc-3182122643cb">
+        <foaf:primaryTopic rdf:resource="https://catalogue.grumets.cat/geonetwork/resource/crowdwater_lakes_berlin.csv" />
+        <dct:issued>2025-05-27</dct:issued>
+        <dct:modified>2025-05-27</dct:modified>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=665f500a-7f5f-445c-9bcc-3182122643cb">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>application/xml</rdf:value>
+                <rdfs:label>XML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork?uuid=665f500a-7f5f-445c-9bcc-3182122643cb">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>text/html</rdf:value>
+                <rdfs:label>HTML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+      </dcat:CatalogRecord>
+      <dcat:Dataset rdf:about="https://catalogue.grumets.cat/geonetwork/resource/crowdwater_lakes_berlin.csv">
+        <dct:identifier>crowdwater_lakes_berlin.csv</dct:identifier>
+        <dct:title>Citizen science observations in the Berlin lakes - CrowdWater data</dct:title>
+        <dct:abstract>Subset of hydrological observations in the Berlin metropolitan area captured by citizens using the CrowdWater App (https://crowdwater.ch). The data is exported in CSV format from CrowdWater and stored in a MinIO server managed by the AD4GD project.
+
+The data consists on two different types of information:
+-Water level: Numerical value to estimate water level based on physical or virtual gauge
+-Water quality: Answers of a questionnaire (qualitative data)
+
+For both types of information the same attribute table is used (columns left blank if not needed): 
+ID, ROOT_ID, LATITUDE, LONGITUDE, CREATED_AT, MODIFIED_AT, PRESELECT_WATER_TYPE, CATEGORY, IMAGE, LAKE_USAGE, LAKE_ACCESS, LAKE_SHORE_STATE, LITTER_IN_WATER, LAKE_SWIM, LAKE_TRANSPARENCY, LAKE_WATER_COLOUR, LAKE_SMELL, LAKE_SHORE_VEGETATION, LAKE_PLANTS_UNDERWATER, FLOATING_LEAVE_PLANTS, DUCKWEED, LAKE_MUSSELS, LAKE_DEADWOOD, LAKE_ANIMALS, LAKE_WATER_LEVEL, LAKE_DRIES_OUT, PHYSICAL_SCALE_UNIT, PHYSICAL_SCALE_LEVEL, SPOTTED_AT, DESCRIPTION</dct:abstract>
+        <dcat:keyword />
+        <dcat:keyword>Water level</dcat:keyword>
+        <dcat:keyword>Water quality</dcat:keyword>
+        <dcat:keyword>Water body</dcat:keyword>
+        <dcat:keyword>Lake</dcat:keyword>
+        <dcat:keyword>Citizen science</dcat:keyword>
+        <dcat:keyword>lake usage</dcat:keyword>
+        <dcat:keyword>lake access</dcat:keyword>
+        <dcat:keyword>lake shore state</dcat:keyword>
+        <dcat:keyword>litter in water</dcat:keyword>
+        <dcat:keyword>lake swim</dcat:keyword>
+        <dcat:keyword>lake transparency</dcat:keyword>
+        <dcat:keyword>lake water colour</dcat:keyword>
+        <dcat:keyword>lake smell</dcat:keyword>
+        <dcat:keyword>lake shore vegetation</dcat:keyword>
+        <dcat:keyword>lake plants underwater</dcat:keyword>
+        <dcat:keyword>floating leave plants</dcat:keyword>
+        <dcat:keyword>duckweed</dcat:keyword>
+        <dcat:keyword>lake mussels</dcat:keyword>
+        <dcat:keyword>lake deadwood</dcat:keyword>
+        <dcat:keyword>lake animals</dcat:keyword>
+        <dcat:keyword>lake water level</dcat:keyword>
+        <dcat:keyword>lake dries out</dcat:keyword>
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/inlandWaters" />
+        <foaf:thumbnail rdf:resource="https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/665f500a-7f5f-445c-9bcc-3182122643cb/attachments/crowdwater_app.png" />
+        <foaf:thumbnail rdf:resource="https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/665f500a-7f5f-445c-9bcc-3182122643cb/attachments/crowdwater_lakes_berlin_images.png" />
+        <dct:spatial>
+          <ogc:Polygon xmlns:ogc="http://www.opengis.net/rdf#">
+            <ogc:asWKT rdf:datatype="http://www.opengis.net/rdf#WKTLiteral">&lt;http://www.opengis.net/def/crs/OGC/1.3/CRS84&gt;
+            Polygon((13.1487 52.364, 13.1487 52.6424, 13.6733 52.6424, 13.6733 52.364, 13.1487 52.364))</ogc:asWKT>
+          </ogc:Polygon>
+        </dct:spatial>
+        <dct:issued>2025-03-14</dct:issued>
+        <dct:updated>2025-05-26</dct:updated>
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/CrowdWater%2C%20Hydrology%20%26%20Climate%20group%20%28H2K%29%2C%20Department%20of%20Geography%20University%20of%20Zurich%20-%20Irchel%20Winterthurerstr.%20190%20CH-8057%20Zurich%2C%20Switzerland" />
+        <dct:accrualPeriodicity>irregular</dct:accrualPeriodicity>
+        <dcat:granularity>1000</dcat:granularity>
+        <dct:language>eng</dct:language>
+        <dct:license>otherRestictions</dct:license>
+        <dct:license />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-console.dashboard-siba.store/browser/pilot.1/crowdwater_data/crowdwater_lakes_berlin.csv" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1/crowdwater_data/crowdwater_lakes_berlin.csv" />
+        <dcat:dataQuality>All data is collected by citizens using the CrowdWater App.</dcat:dataQuality>
+      </dcat:Dataset>
+    </rdf:RDF>

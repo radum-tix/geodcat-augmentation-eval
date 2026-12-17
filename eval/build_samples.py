@@ -2,7 +2,7 @@
 
 For each row in `eval/corpus/manifest.csv` this script writes the
 augmented (AI-Ready) or skeleton (Legacy) JSON-LD that the sidecar's
-augmentation library emits, so a reader of the CoopIS 2026 paper can
+augmentation library emits, so a reader of the accompanying paper can
 inspect the exact "after" graph that backs Section 7.
 
 Generated files (layout mirrors `eval/corpus/`):
@@ -21,7 +21,11 @@ Generated files (layout mirrors `eval/corpus/`):
         <id>.skeleton.jsonld      for legacy rows
       real/
         <slug>.augmented.jsonld   one per harvested data.europa.eu record
+      real_agrospai/
+        <slug>.augmented.jsonld   one per harvested AgrospAI record
       conformance.csv             one row per sample: SHACL pass/fail
+                                  (carries `source`, so outcomes are
+                                  readable per catalogue)
       PROVENANCE.md               how + caveats
 
 Provenance: these samples are the deterministic output of
@@ -62,7 +66,7 @@ REAL_OUT = SAMPLES_DIR / "real"
 CONFORMANCE_CSV = SAMPLES_DIR / "conformance.csv"
 
 # Match `eval/run_e1_conformance.py` so the generated samples are the same
-# graphs that scored the paper's Table 1 conformance numbers.
+# graphs that scored E1's reported conformance numbers.
 _COCO_URL_TEMPLATE = "https://example.org/coco/{job_id}.json"
 _SEGMENTATION_TYPE = SegmentationType.INSTANCE
 
@@ -126,6 +130,7 @@ class ManifestRow:
     id: str
     path: str
     origin: str            # synthetic | real
+    source: str            # synthetic | data.europa.eu | dcat.agrospai.udl.cat
     richness_tier: str     # minimal | partial | rich
     expected_path: str     # ai_ready | legacy
     known_input_issues: str = ""
@@ -137,9 +142,16 @@ class ManifestRow:
 class SampleRecord:
     id: str
     origin: str
+    source: str
     expected_path: str
     out_path: Path
     augmented: dict
+    # True when the *client* record expands to no RDF. The sample itself is
+    # still written — it is what the augmenter produces, and a reader should
+    # be able to see it — but it is left out of the conformance tally, which
+    # would otherwise count a well-formed skeleton built from nothing as a
+    # pass and disagree with `eval/results/e1_conformance.csv`.
+    unmeasurable: bool = False
 
 
 # --- Manifest IO -----------------------------------------------------------
@@ -188,9 +200,17 @@ def _skeleton(row: ManifestRow, body: dict) -> dict:
 
 
 def _out_path_for(row: ManifestRow) -> Path:
-    base = Path(row.path).stem  # corpus filename without extension
+    """Mirror the corpus layout under `eval/samples/`.
+
+    The output directory is taken from the corpus file's own parent, so
+    each source keeps its own folder (`real/` for data.europa.eu,
+    `real_agrospai/` for AgrospAI) and a third source needs no change
+    here — samples land beside their inputs automatically.
+    """
+    corpus_path = Path(row.path)
+    base = corpus_path.stem  # corpus filename without extension
     if row.origin == "real":
-        return REAL_OUT / f"{base}.augmented.jsonld"
+        return SAMPLES_DIR / corpus_path.parent.name / f"{base}.augmented.jsonld"
     # synthetic
     suffix = "augmented" if row.expected_path == "ai_ready" else "skeleton"
     return SYN_OUT / f"{base}.{suffix}.jsonld"
@@ -254,12 +274,19 @@ def build_samples(manifest: list[ManifestRow]) -> list[SampleRecord]:
             SampleRecord(
                 id=row.id,
                 origin=row.origin,
+                source=row.source,
                 expected_path=row.expected_path,
                 out_path=out_path,
                 augmented=out,
+                unmeasurable=_UNMEASURABLE_INPUT_MARKER in (row.known_input_issues or ""),
             )
         )
     return records
+
+
+# Kept in step with `eval.harvest_dataspace.UNMEASURABLE_INPUT_MARKER` and
+# the two CI gates, which skip these rows for the same reason.
+_UNMEASURABLE_INPUT_MARKER = "unmeasurable-input:"
 
 
 # --- SHACL conformance --------------------------------------------------
@@ -295,6 +322,18 @@ def write_conformance_csv(records: list[SampleRecord]) -> tuple[int, int, bool]:
     n_total = 0
     n_conf = 0
     for rec in records:
+        if rec.unmeasurable:
+            rows.append({
+                "id": rec.id,
+                "origin": rec.origin,
+                "source": rec.source,
+                "expected_path": rec.expected_path,
+                "out_path": str(rec.out_path.relative_to(REPO_ROOT)),
+                "conforms": "unmeasurable",
+                "n_violations": "",
+                "n_warnings": "",
+            })
+            continue
         n_total += 1
         result = _try_validate(rec.augmented)
         if result is None:
@@ -302,6 +341,7 @@ def write_conformance_csv(records: list[SampleRecord]) -> tuple[int, int, bool]:
             rows.append({
                 "id": rec.id,
                 "origin": rec.origin,
+                "source": rec.source,
                 "expected_path": rec.expected_path,
                 "out_path": str(rec.out_path.relative_to(REPO_ROOT)),
                 "conforms": "skipped",
@@ -315,6 +355,7 @@ def write_conformance_csv(records: list[SampleRecord]) -> tuple[int, int, bool]:
         rows.append({
             "id": rec.id,
             "origin": rec.origin,
+            "source": rec.source,
             "expected_path": rec.expected_path,
             "out_path": str(rec.out_path.relative_to(REPO_ROOT)),
             "conforms": "yes" if conforms else "no",
@@ -324,7 +365,7 @@ def write_conformance_csv(records: list[SampleRecord]) -> tuple[int, int, bool]:
 
     SAMPLES_DIR.mkdir(parents=True, exist_ok=True)
     fields = [
-        "id", "origin", "expected_path", "out_path",
+        "id", "origin", "source", "expected_path", "out_path",
         "conforms", "n_violations", "n_warnings",
     ]
     with CONFORMANCE_CSV.open("w", encoding="utf-8", newline="") as f:
@@ -378,7 +419,7 @@ For every row, the script supplies:
 | `segmentation_type` | `INSTANCE` | matches `eval/run_e1_conformance.py` |
 | `coco_access_url` | `https://example.org/coco/{{job_id}}.json` | matches `eval/run_e1_conformance.py` |
 
-These are the same values E1 used when it produced the paper's Table 1
+These are the same values E1 used when it produced the reported
 conformance numbers, so the per-row SHACL outcomes here line up with the
 E1 totals.
 
@@ -398,8 +439,11 @@ eval/samples/
 │   ├── <id>.augmented.jsonld           # ai_ready synthetic rows
 │   └── <id>.skeleton.jsonld            # legacy synthetic rows
 ├── real/
-│   └── <slug>.augmented.jsonld         # one per real-corpus record
-├── conformance.csv                     # SHACL pass/fail per sample
+│   └── <slug>.augmented.jsonld         # one per data.europa.eu record
+├── real_agrospai/
+│   └── <slug>.augmented.jsonld         # one per AgrospAI record
+├── conformance.csv                     # SHACL pass/fail per sample,
+│                                       # with a `source` column
 └── PROVENANCE.md                       # this file
 ```
 
@@ -465,7 +509,11 @@ def main() -> None:
     )
     print(f"  → {maize_dir.relative_to(REPO_ROOT)}/ (worked maize example)")
     print(f"  → {SYN_OUT.relative_to(REPO_ROOT)}/")
-    print(f"  → {REAL_OUT.relative_to(REPO_ROOT)}/")
+    # One line per real source — the output dirs mirror the corpus, so
+    # enumerate what was actually written rather than assuming `real/`.
+    for out_dir in sorted({r.out_path.parent for r in records if r.origin == "real"}):
+        n = sum(1 for r in records if r.out_path.parent == out_dir)
+        print(f"  → {out_dir.relative_to(REPO_ROOT)}/ ({n} records)")
     print(f"  → {CONFORMANCE_CSV.relative_to(REPO_ROOT)}")
     print(f"  → {prov.relative_to(REPO_ROOT)}")
     if validated:

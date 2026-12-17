@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/radum-tix/geodcat-augmentation-eval/eval/results/schemas/e2_per_record.schema.json",
+  "title": "E2 per-record row",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Manifest id."
+    },
+    "origin": {
+      "enum": [
+        "real",
+        "synthetic"
+      ],
+      "description": "As manifest."
+    },
+    "source": {
+      "enum": [
+        "catalogue.grumets.cat",
+        "ceads-data-space.apps.bst2.paas.psnc.pl",
+        "data.europa.eu",
+        "dcat.agrospai.udl.cat",
+        "sage-data-space.apps.bst2.paas.psnc.pl",
+        "synthetic"
+      ],
+      "description": "Catalogue host, or 'synthetic'. The only aggregation key; results are never pooled across these."
+    },
+    "richness_tier": {
+      "enum": [
+        "minimal",
+        "partial",
+        "rich"
+      ],
+      "description": "As manifest."
+    },
+    "strategy": {
+      "enum": [
+        "augment",
+        "regenerate_from_scratch"
+      ],
+      "description": "As above."
+    },
+    "client_triples_in": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Client triples presented for this record."
+    },
+    "preserved": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Client triples surviving. preserved + lost == client_triples_in."
+    },
+    "lost": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Client triples absent from the output."
+    },
+    "preservation_rate": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "preserved / client_triples_in."
+    },
+    "lost_predicates": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "';'-separated predicate IRIs that did not survive."
+    },
+    "custom_pass_through": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "'yes', 'n/a', or 'no (<n> missing: ...)'. 'n/a' means the record carries no custom predicates, distinct from a passed check."
+    },
+    "error": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Augmentation error. Null means none."
+    }
+  },
+  "required": [
+    "id",
+    "origin",
+    "source",
+    "richness_tier",
+    "strategy",
+    "client_triples_in",
+    "preserved",
+    "lost",
+    "preservation_rate"
+  ],
+  "additionalProperties": false,
+  "description": "166 records x 2 strategies. The 5 manifest records absent are the 3 legacy rows and the 2 unmeasurable ones, none of which has a client graph to preserve."
+}

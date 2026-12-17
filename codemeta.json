@@ -1,0 +1,141 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "identifier": "https://doi.org/10.5281/zenodo.20598936",
+  "name": "GeoDCAT-AP augmentation evaluation framework and corpus",
+  "version": "2.0.0",
+  "description": "Reproducible evaluation framework and corpus for measuring GeoDCAT-AP 3.0 / SHACL conformance, zero-loss metadata augmentation, MS COCO toolchain compatibility and sidecar overhead. Corpus of 171 metadata records across 6 sources. Licensing is not uniform: the code is Apache-2.0, our data contributions are CC-BY-4.0, the metadata we authored is CC0-1.0, and no licence is asserted over the harvested third-party records. See LICENSE-DATA.",
+  "author": [
+    {
+      "@type": "Person",
+      "familyName": "Marin",
+      "givenName": "Radu-Corneliu",
+      "@id": "https://orcid.org/0009-0003-1918-3791",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "University POLITEHNICA of Bucharest (UPB)"
+      }
+    },
+    {
+      "@type": "Person",
+      "familyName": "Gherghina-Pestrea",
+      "givenName": "Alexandru",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "University POLITEHNICA of Bucharest (UPB)"
+      }
+    },
+    {
+      "@type": "Person",
+      "familyName": "Soares",
+      "givenName": "Filipi Miranda",
+      "@id": "https://orcid.org/0000-0002-0674-7960",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Mathématiques, Informatique et STatistique pour l’Environnement et l’Agronomie (MISTEA), University of Montpellier, INRAE & Institut Agro"
+      }
+    },
+    {
+      "@type": "Person",
+      "familyName": "Jonquet",
+      "givenName": "Clément",
+      "@id": "https://orcid.org/0000-0002-2404-1582",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Mathématiques, Informatique et STatistique pour l’Environnement et l’Agronomie (MISTEA), University of Montpellier, INRAE & Institut Agro"
+      }
+    },
+    {
+      "@type": "Person",
+      "familyName": "García",
+      "givenName": "Roberto",
+      "@id": "https://orcid.org/0000-0003-2207-9605",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Universitat de Lleida"
+      }
+    },
+    {
+      "@type": "Person",
+      "familyName": "Palma",
+      "givenName": "Raul",
+      "@id": "https://orcid.org/0000-0003-4289-4922",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Poznań Supercomputing and Networking Center (PSNC)"
+      }
+    },
+    {
+      "@type": "Person",
+      "familyName": "Parkhanovich",
+      "givenName": "Daniel",
+      "@id": "https://orcid.org/0009-0006-3434-273X",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Poznań Supercomputing and Networking Center (PSNC)"
+      }
+    },
+    {
+      "@type": "Person",
+      "familyName": "Świercz",
+      "givenName": "Mateusz",
+      "@id": "https://orcid.org/0009-0000-9302-4447",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Poznań Supercomputing and Networking Center (PSNC)"
+      }
+    },
+    {
+      "@type": "Person",
+      "familyName": "Ciobanu",
+      "givenName": "Radu-Ioan",
+      "@id": "https://orcid.org/0000-0002-4114-1139",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "University POLITEHNICA of Bucharest (UPB)"
+      }
+    }
+  ],
+  "codeRepository": "https://github.com/radum-tix/geodcat-augmentation-eval",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "license": [
+    "https://spdx.org/licenses/Apache-2.0",
+    "https://spdx.org/licenses/CC-BY-4.0",
+    "https://spdx.org/licenses/CC0-1.0"
+  ],
+  "programmingLanguage": {
+    "@type": "ComputerLanguage",
+    "name": "Python",
+    "version": "3.11"
+  },
+  "runtimePlatform": "Python 3.11 (Python 3.11.7 (CPython) on macOS-26.7.3-arm64-arm-64bit)",
+  "operatingSystem": [
+    "macOS (the committed results were produced here)",
+    "Linux (CI runs the same six gates on ubuntu-24.04)"
+  ],
+  "developmentStatus": "active",
+  "applicationCategory": "Research software",
+  "keywords": [
+    "GeoDCAT-AP",
+    "SHACL",
+    "Data Space",
+    "JSON-LD",
+    "COCO",
+    "reproducibility",
+    "evaluation framework"
+  ],
+  "readme": "https://github.com/radum-tix/geodcat-augmentation-eval/blob/main/README.md",
+  "softwareHelp": "https://github.com/radum-tix/geodcat-augmentation-eval/blob/main/REPRODUCIBILITY.md",
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "name": "Preserving Catalog Semantics and Provenance across Computer Vision Pipelines in Agricultural Data Spaces",
+    "description": "Submitted to the ESWC 2027 In-Use track and not accepted at the time of this release, so it has no DOI. This entry carries the title only and is completed on acceptance."
+  },
+  "relatedLink": [
+    "https://doi.org/10.5281/zenodo.20598936",
+    "https://github.com/radum-tix/geodcat-augmentation-eval/blob/main/FAIR-ASSESSMENT.md"
+  ],
+  "contIntegration": "https://github.com/radum-tix/geodcat-augmentation-eval/actions/workflows/verify.yml",
+  "issueTracker": "https://github.com/radum-tix/geodcat-augmentation-eval/issues"
+}

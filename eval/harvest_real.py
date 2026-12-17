@@ -44,6 +44,8 @@ from typing import Iterator, Optional
 
 import httpx
 
+from eval import manifest_sentinels as sentinels
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 REAL_DIR = REPO_ROOT / "eval" / "corpus" / "real"
 MANIFEST = REPO_ROOT / "eval" / "corpus" / "manifest.csv"
@@ -69,10 +71,16 @@ USER_AGENT = "timeworx-sidecar-eval/0.1 (+https://timeworx.io)"
 HTTP_TIMEOUT_S = 30.0
 PAGE_PAUSE_S = 0.25  # gentle to the search backend
 
+SOURCE_ID = "data.europa.eu"
+
 MANIFEST_COLUMNS = [
     "id",
     "path",
     "origin",
+    # See build_corpus.MANIFEST_COLUMNS — `source` names the catalogue so
+    # per-source conformance is reportable. Every row this module writes is
+    # `data.europa.eu`; `eval/harvest_agrospai.py` writes the second source.
+    "source",
     "richness_tier",
     "expected_path",
     "known_input_issues",
@@ -682,7 +690,14 @@ def _existing_source_urls() -> set[str]:
     if not MANIFEST.exists():
         return set()
     with MANIFEST.open("r", encoding="utf-8", newline="") as f:
-        return {row["source_url"] for row in csv.DictReader(f) if row.get("source_url")}
+        # `present` filters the sentinels as well as the empty string: a
+        # row reading "not applicable" records that there is no source
+        # URL, and must never be taken for one already harvested.
+        return {
+            row["source_url"]
+            for row in csv.DictReader(f)
+            if sentinels.present(row.get("source_url"))
+        }
 
 
 def _append_manifest(rows: list[dict]) -> None:
@@ -769,9 +784,12 @@ def harvest(
                     "id": f"real_{slug}",
                     "path": str(norm_path.relative_to(REPO_ROOT)),
                     "origin": "real",
+                    "source": SOURCE_ID,
                     "richness_tier": _richness_tier(jsonld),
                     "expected_path": "ai_ready",
-                    "known_input_issues": "",  # E1 will populate via the warning taxonomy
+                    # E1 populates the taxonomy separately; nothing was
+                    # detected at harvest, which is itself a finding.
+                    "known_input_issues": sentinels.NONE_OBSERVED,
                     "source_url": source_url,
                     "retrieved_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                 }

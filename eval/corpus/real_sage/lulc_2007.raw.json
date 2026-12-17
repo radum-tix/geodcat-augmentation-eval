@@ -1,0 +1,58 @@
+{
+  "@id": "LULC_2007",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "TFVMQ18yMDA3X2luX3NwYWlu:TFVMQ18yMDA3:NDdmOWE1NjgtYTZmZS00ZTAxLThiZTUtODgwZWU3MTRkMzZm",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      },
+      "odrl:constraint": {
+        "odrl:leftOperand": {
+          "@id": "edc:regionLocation"
+        },
+        "odrl:operator": {
+          "@id": "odrl:eq"
+        },
+        "odrl:rightOperand": "es"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "68a31953-e212-47bd-96b3-325ef74f1074",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "4468ddf7-948b-4953-8630-d02cbb1ebbcb",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "8.0",
+  "edc:name": "LULC 2007",
+  "dct:title": "LULC 2007",
+  "edc:proxyQueryParams": "true",
+  "edc:id": "LULC_2007",
+  "edc:contenttype": "application/z-mmz",
+  "edc:baseUrlDownloadable": "true"
+}

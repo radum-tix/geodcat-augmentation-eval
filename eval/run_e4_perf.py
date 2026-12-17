@@ -1,6 +1,6 @@
-"""Experiment E4 — sidecar overhead (→ Figure 1).
+"""Experiment E4 — sidecar overhead.
 
-Figure 1 has two panels and two CSVs:
+Two measurements, two panels of one figure, two CSVs:
 
   Panel (a) — POST /api/v1/segment/{type} 202 latency under concurrency.
   Driven by `eval/locustfile.py` against a running sidecar (uvicorn must
@@ -15,7 +15,7 @@ Figure 1 has two panels and two CSVs:
   input, run `augment_ai_ready` N times and record per-run wall time.
 
 This runner produces panel (b) data and (when matplotlib + the locust
-CSV are both present) draws the combined Figure 1. The stub
+CSV are both present) draws both panels in one image. The stub
 SegmentationService backend is what makes the 202 latency a
 sidecar-overhead measurement rather than an AI-compute one — state that
 in the figure caption.
@@ -28,10 +28,10 @@ Outputs:
     eval/results/fig1_broker_overhead.png panels (a) + (b) combined PNG —
                                           quick inspection only
     eval/results/fig1a_latency.pdf        panel (a) standalone PDF — the
-                                          artefact \includegraphics'd into
+                                          artefact \\includegraphics'd into
                                           the paper's subfigure (a)
     eval/results/fig1b_augment_cost.pdf   panel (b) standalone PDF — the
-                                          artefact \includegraphics'd into
+                                          artefact \\includegraphics'd into
                                           the paper's subfigure (b)
 
 Run from the root folder:
@@ -58,6 +58,8 @@ from typing import Iterable, Optional
 
 from src.metadata.augmenter import augment_ai_ready
 from src.metadata.types import SegmentationType
+
+from eval import provenance
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SYNTHETIC_DIR = REPO_ROOT / "eval" / "corpus" / "synthetic"
@@ -400,6 +402,30 @@ def main() -> None:
             "--host http://127.0.0.1:8000 --csv=eval/results/e4_latency",
             file=sys.stderr,
         )
+    outputs = [AUGMENT_COST_CSV]
+    if latency_rows:
+        outputs.append(LATENCY_NORMALISED_CSV)
+    if not fig_note:
+        outputs += [FIGURE_PATH, FIGURE_A_PDF, FIGURE_B_PDF]
+    provenance.record_run(
+        "e4_perf",
+        command=f"python -m eval.run_e4_perf --repeats {args.repeats}",
+        inputs=[],
+        outputs=outputs,
+        reproducibility=provenance.STOCHASTIC_TIMING,
+        notes=(
+            "Panel (b), e4_augment_cost.csv, is wall-clock timing: the "
+            "numbers move between runs and between machines, so its "
+            "hashes must not be gated on. Panel (a), e4_latency.csv, is "
+            "derived from locust output measured against a running HTTP "
+            "service that is deliberately not part of this repository, so "
+            "it cannot be regenerated here at all and is reported as "
+            "measured. The figures are redrawn from both."
+        ),
+        input_set=provenance.tree_digest(
+            [p for p in sorted(RESULTS_DIR.glob("e4_latency_c*_stats.csv"))]
+        ),
+    )
     if fig_note:
         print(f"figure: {fig_note}", file=sys.stderr)
     else:

@@ -1,0 +1,98 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/sage_slu-test-dataset-01",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "c2x1LXRlc3Qtb2ZmZXI=:c2x1LXRlc3QtZGF0YXNldC0wMQ==:ZTA4NzkyMDctYTQ3Zi00NmIwLWIzNDctODMxNDFlMTZmMTZi",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/sage_slu-test-dataset-01#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/sage_slu-test-dataset-01.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "",
+      "edc:name": "SLU Test Dataset 01",
+      "edc:metadata": {},
+      "edc:proxyQueryParams": "true",
+      "edc:id": "slu-test-dataset-01",
+      "edc:contenttype": "application/json",
+      "edc:baseUrl": "https://forestwardobservatory.hpc2n.umu.se:8443/media/upload_batches/package.zip",
+      "edc:baseUrlDownloadable": "true",
+      "dct:identifier": "sage_slu-test-dataset-01",
+      "dct:title": "Untitled Dataset — Instance Segmentation",
+      "dct:description": "Instance segmentation annotations produced by Timeworx.io from client-provided source data.",
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dcat:keyword": [
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "prov:wasDerivedFrom": {
+        "@id": "slu-test-dataset-01"
+      }
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "@id": "GFM_EODC",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "Y2RfR0ZNX0VPREM=:R0ZNX0VPREM=:N2U1OWY5YzYtOGJjNi00MjkwLWIyYTAtZjQyODQ1Mzk5N2Mw",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "92c38d45-f292-43b5-bd8b-4954a20fef7b",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "58f9c21d-5647-431e-927a-2c6a586812e3",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "1.0",
+  "edc:name": "Global Flood Monitoring",
+  "edc:metadata": {
+    "@type": "dcat:Dataset",
+    "dct:description": "The Global Flood Monitoring (GFM) product is a new component of the EU's Copernicus Emergency Management Service (CEMS) that provides continuous monitoring of floods worldwide, by processing and analysing in near real-time (NRT) all incoming Synthetic Aperture Radar (SAR) imagery acquired by the EU's Copernicus Sentinel-1 satellites, in Interferometric Wide Swath (IW) mode and as Ground Range Detected (GRD) products.",
+    "dcat:keyword": [
+      "jrc",
+      "emergency",
+      "sentinel",
+      "esa",
+      "flood",
+      "copernicus"
+    ],
+    "dcat:landingPage": {
+      "@id": "https://browser.moregeo.it/external/eodag.development.eodc.eu/collections/GFM"
+    },
+    "dcat:qualifiedRelation": [
+      {
+        "@type": "dcat:Relationship",
+        "dct:relation": "https://eodag.development.eodc.eu/collections/GFM/queryables",
+        "dcat:hadRole": "http://www.opengis.net/def/rel/ogc/1.0/queryables"
+      },
+      {
+        "@type": "dcat:Relationship",
+        "dct:relation": "https://eodag.development.eodc.eu/collections/GFM/items",
+        "dcat:hadRole": "http://www.opengis.net/def/rel/ogc/1.0/items"
+      },
+      {
+        "@type": "dcat:Relationship",
+        "dct:relation": "https://eodag.development.eodc.eu/collections/GFM",
+        "dcat:hadRole": "http://www.opengis.net/def/rel/iana/1.0/self"
+      },
+      {
+        "@type": "dcat:Relationship",
+        "dct:relation": {
+          "@id": "urn:eodag:sensor-type:RADAR",
+          "@type": "skos:Concept",
+          "skos:prefLabel": "RADAR"
+        },
+        "dcat:hadRole": "urn:eodag:relation-role:sensor-type"
+      },
+      {
+        "@type": "dcat:Relationship",
+        "dct:relation": {
+          "@id": "urn:eodag:backend:eodc",
+          "skos:prefLabel": "eodc"
+        },
+        "dcat:hadRole": "urn:eodag:relation-role:federation-backend"
+      }
+    ],
+    "dct:temporal": {
+      "@type": "dct:PeriodOfTime",
+      "dcat:startDate": {
+        "@value": "2015-01-01T00:00:00Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    "dct:spatial": [
+      {
+        "@type": "dct:Location",
+        "dcat:bbox": {
+          "@type": "gsp:wktLiteral",
+          "@value": "POLYGON(( -180 -90, -180 90, 180 90, 180 -90, -180 -90 ))"
+        }
+      },
+      {
+        "@id": "https://www.geonames.org/6295630/",
+        "@type": "dct:Location",
+        "skos:prefLabel": "Earth"
+      }
+    ],
+    "stac:constellation": "sentinel-1",
+    "adms:status": {
+      "@id": "urn:eodag:status:ONGOING",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "ONGOING"
+    },
+    "dcat:distribution": {
+      "@id": "urn:stac:collection:GFM:items",
+      "@type": "dcat:Distribution",
+      "dcat:accessURL": {
+        "@id": "https://eodag.development.eodc.eu/collections/GFM/items"
+      },
+      "dcat:mediaType": "http://www.iana.org/assignments/media-types/application/geo+json",
+      "dct:license": "proprietary",
+      "dct:description": "STAC Items endpoint for the collection",
+      "dcat:accessService": {
+        "@id": "urn:stac:service:GFM",
+        "@type": "dcat:DataService",
+        "dcat:endpointURL": {
+          "@id": "https://eodag.development.eodc.eu/collections/GFM/items"
+        },
+        "dct:conformsTo": {
+          "@id": "https://api.stacspec.org/v1.0.0/ogcapi-features/"
+        }
+      }
+    }
+  },
+  "edc:proxyQueryParams": "true",
+  "edc:id": "GFM_EODC",
+  "edc:contenttype": "json",
+  "edc:baseUrl": "https://eodag.development.eodc.eu/collections/GFM",
+  "edc:baseUrlDownloadable": "true"
+}

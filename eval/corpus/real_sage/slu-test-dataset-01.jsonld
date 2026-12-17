@@ -1,0 +1,76 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "slu-test-dataset-01",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "c2x1LXRlc3Qtb2ZmZXI=:c2x1LXRlc3QtZGF0YXNldC0wMQ==:ZTA4NzkyMDctYTQ3Zi00NmIwLWIzNDctODMxNDFlMTZmMTZi",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PULL"
+          },
+          "dcat:accessService": {
+            "@id": "33219f0c-201e-4390-ab4e-5accdfeb6f8f",
+            "@type": "dcat:DataService"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PUSH"
+          },
+          "dcat:accessService": {
+            "@id": "f058efed-bac2-4834-805a-2f1a70161e20",
+            "@type": "dcat:DataService"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "",
+      "edc:name": "SLU Test Dataset 01",
+      "edc:metadata": {},
+      "edc:proxyQueryParams": "true",
+      "edc:id": "slu-test-dataset-01",
+      "edc:contenttype": "application/json",
+      "edc:baseUrl": "https://forestwardobservatory.hpc2n.umu.se:8443/media/upload_batches/package.zip",
+      "edc:baseUrlDownloadable": "true"
+    }
+  ]
+}

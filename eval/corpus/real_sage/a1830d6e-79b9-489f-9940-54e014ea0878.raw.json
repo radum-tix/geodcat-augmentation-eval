@@ -1,0 +1,110 @@
+{
+  "@id": "a1830d6e-79b9-489f-9940-54e014ea0878",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "MWY5YjJjNzEtMmZmNC00ZGYzLThjMjktNDNhOTliNTYxZGVi:YTE4MzBkNmUtNzliOS00ODlmLTk5NDAtNTRlMDE0ZWEwODc4:MzU3ZTYzYWMtYWRiMS00NzQ0LWEyOWYtMjFkY2ZlNGFiMDBj",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      },
+      "odrl:constraint": {
+        "odrl:leftOperand": {
+          "@id": "https://w3id.org/psnc/policy/v1/participant"
+        },
+        "odrl:operator": {
+          "@id": "odrl:isAnyOf"
+        },
+        "odrl:rightOperand": "did:web:sage-public-identity-hub-sage-data-space.apps.bst2.paas.psnc.pl:sage-virtual-participant-1"
+      }
+    },
+    "odrl:prohibition": [],
+    "odrl:obligation": [],
+    "odrl:assigner": "did:web:sage-public-identity-hub-sage-data-space.apps.bst2.paas.psnc.pl:sage-virtual-participant-1"
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "0476597f-2ce6-4ea6-b8b7-46c146146d57",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "17ee949f-c40d-47e4-a7f3-d88c08fd2bb0",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "false",
+  "edc:version": "1.0",
+  "edc:exampleCall": "/observations?lat=52.4064&lng=16.9252&radius=10&quality_grade=research&per_page=50&locale=pl",
+  "edc:queryParameters": {
+    "edc:lat": {
+      "edc:type": "number",
+      "edc:example": 52.4064,
+      "edc:description": "Latitude of the center of the search circle; use with lng and radius"
+    },
+    "edc:lng": {
+      "edc:type": "number",
+      "edc:example": 16.9252,
+      "edc:description": "Longitude of the center of the search circle; use with lat and radius"
+    },
+    "edc:radius": {
+      "edc:type": "string",
+      "edc:example": "10",
+      "edc:description": "Search radius in kilometers around the specified lat and lng"
+    },
+    "edc:quality_grade": {
+      "edc:type": "string",
+      "edc:example": "research",
+      "edc:description": "Filter observations by quality grade: casual, needs_id, or research"
+    },
+    "edc:per_page": {
+      "edc:type": "string",
+      "edc:example": "50",
+      "edc:description": "Number of results to return per page; the maximum is generally 200 unless otherwise noted"
+    },
+    "edc:locale": {
+      "edc:type": "string",
+      "edc:example": "pl",
+      "edc:description": "Locale preference for taxon common names"
+    },
+    "edc:page": {
+      "edc:type": "string",
+      "edc:example": "1",
+      "edc:description": "Pagination page number; page-based retrieval is not supported for large result sets"
+    },
+    "edc:id_above": {
+      "edc:type": "string",
+      "edc:example": "1000",
+      "edc:description": "Return observations with IDs above this value; can be used with per_page to retrieve large result sets"
+    },
+    "edc:id_below": {
+      "edc:type": "string",
+      "edc:example": "1000",
+      "edc:description": "Return observations with IDs below this value; can be used with per_page to retrieve large result sets"
+    }
+  },
+  "edc:pathParameters": {},
+  "edc:name": "Inaturalist By Location",
+  "dct:publisher": "iNaturalist",
+  "dct:spatial": "Global",
+  "edc:baseUrlDownloadable": "true",
+  "dct:format": "application/json",
+  "dcat:endpointURL": "https://api.inaturalist.org/v1",
+  "edc:endpointTemplate": "/observations?lat={lat}&lng={lng}&radius={radius}&quality_grade={quality_grade}&per_page={per_page}&locale={locale}",
+  "dct:title": "iNaturalist observations by location",
+  "dcat:theme": "http://publications.europa.eu/resource/authority/data-theme/ENVI",
+  "edc:proxyQueryParams": "true",
+  "edc:id": "a1830d6e-79b9-489f-9940-54e014ea0878",
+  "edc:contenttype": "application/json"
+}

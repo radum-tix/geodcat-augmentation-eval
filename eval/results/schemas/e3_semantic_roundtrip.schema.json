@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/radum-tix/geodcat-augmentation-eval/eval/results/schemas/e3_semantic_roundtrip.schema.json",
+  "title": "E3 semantic URI round-trip row",
+  "type": "object",
+  "properties": {
+    "sample_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "COCO sample identifier."
+    },
+    "theme_uris": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "AGROVOC theme URIs on the JSON-LD side."
+    },
+    "semantic_uris": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "semantic_uri values on the COCO side."
+    },
+    "intersection": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "URIs present on both sides."
+    },
+    "set_equal": {
+      "enum": [
+        "yes",
+        "no"
+      ],
+      "description": "Whether the two URI sets match exactly."
+    },
+    "missing_in_coco": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Theme URIs absent from the COCO file."
+    },
+    "extra_in_coco": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "semantic_uri values with no matching theme."
+    }
+  },
+  "required": [
+    "sample_id",
+    "theme_uris",
+    "semantic_uris",
+    "intersection",
+    "set_equal"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,169 @@
+{
+  "@context": {
+    "bna": "http://data.europa.eu/bna/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "pontus-x": "https://pontus-x/vocab/",
+    "r5r": "http://data.europa.eu/r5r/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "urn:did:ope:c4a2dd47e37a0cd8cbeae9e2527a5925746daa928d4f9da4505b10b2b2512ce3",
+      "@type": "dcat:Dataset",
+      "dcat:keyword": [
+        "agrospai",
+        "parcel-identification-system",
+        "parcel",
+        "agricultural-parcels",
+        "crop-distribution",
+        "geospatial-data"
+      ],
+      "dcat:theme": [
+        {
+          "@id": "http://aims.fao.org/aos/agrovoc/c_fdfbb37f",
+          "@type": "skos:Concept",
+          "dct:source": {
+            "@id": "http://agroportal.eu/ontologies/AGROVOC?p=classes&conceptid=http%3A%2F%2Faims.fao.org%2Faos%2Fagrovoc%2Fc_fdfbb37f"
+          },
+          "skos:inScheme": {
+            "@id": "https://data.agroportal.eu/ontologies/AGROVOC",
+            "@type": "skos:ConceptScheme",
+            "dct:title": "AGROVOC",
+            "rdfs:label": "AGROVOC"
+          },
+          "skos:prefLabel": {
+            "@language": "en",
+            "@value": "parcels"
+          }
+        },
+        {
+          "@id": "http://aims.fao.org/aos/agrovoc/c_92363",
+          "@type": "skos:Concept",
+          "dct:source": {
+            "@id": "http://agroportal.eu/ontologies/AGROVOC?p=classes&conceptid=http%3A%2F%2Faims.fao.org%2Faos%2Fagrovoc%2Fc_92363"
+          },
+          "skos:inScheme": {
+            "@id": "https://data.agroportal.eu/ontologies/AGROVOC",
+            "@type": "skos:ConceptScheme",
+            "dct:title": "AGROVOC"
+          },
+          "skos:prefLabel": {
+            "@language": "en",
+            "@value": "precision agriculture"
+          }
+        },
+        {
+          "@id": "http://aims.fao.org/aos/agrovoc/c_40da9d3b",
+          "@type": "skos:Concept",
+          "dct:source": {
+            "@id": "http://agroportal.eu/ontologies/AGROVOC?p=classes&conceptid=http%3A%2F%2Faims.fao.org%2Faos%2Fagrovoc%2Fc_40da9d3b"
+          },
+          "skos:inScheme": {
+            "@id": "https://data.agroportal.eu/ontologies/AGROVOC",
+            "@type": "skos:ConceptScheme",
+            "dct:title": "AGROVOC"
+          },
+          "skos:prefLabel": {
+            "@language": "en",
+            "@value": "spatial analysis"
+          }
+        },
+        {
+          "@id": "http://aims.fao.org/aos/agrovoc/c_379bbe9f",
+          "@type": "skos:Concept",
+          "dct:source": {
+            "@id": "http://agroportal.eu/ontologies/AGROVOC?p=classes&conceptid=http%3A%2F%2Faims.fao.org%2Faos%2Fagrovoc%2Fc_379bbe9f"
+          },
+          "skos:inScheme": {
+            "@id": "https://data.agroportal.eu/ontologies/AGROVOC",
+            "@type": "skos:ConceptScheme",
+            "dct:title": "AGROVOC"
+          },
+          "skos:prefLabel": {
+            "@language": "en",
+            "@value": "spatial data"
+          }
+        },
+        {
+          "@id": "bna:c_642643e6",
+          "@type": "skos:Concept",
+          "dct:source": {
+            "@id": "http://agroportal.eu/ontologies/HVDC?p=classes&conceptid=http%3A%2F%2Fdata.europa.eu%2Fbna%2Fc_642643e6"
+          },
+          "skos:inScheme": {
+            "@id": "https://data.agroportal.eu/ontologies/HVDC",
+            "@type": "skos:ConceptScheme",
+            "dct:title": "HVDC",
+            "rdfs:label": "HVDC"
+          },
+          "skos:prefLabel": {
+            "@language": "en",
+            "@value": "Agricultural parcels"
+          }
+        }
+      ],
+      "dct:accessRights": {
+        "@type": "dct:RightsStatement",
+        "pontus-x:allow": {
+          "@type": "pontus-x:Address",
+          "pontus-x:values": {
+            "pontus-x:address": "*"
+          }
+        }
+      },
+      "dct:description": {
+        "@language": "en",
+        "@value": "This dataset asset represents access to the IGN API Carto RPG module, an official API service for querying the French Registre Parcellaire Graphique (RPG).\n\nThe RPG is the French agricultural parcel identification dataset. It is used as the geographic information system for identifying agricultural parcels and is the reference tool for processing and controlling CAP/PAC agricultural aid declarations in France. The dataset provides information about the location and characteristics of agricultural parcels declared by farmers in the context of the Common Agricultural Policy.\n\nThe API Carto RPG module provides programmatic access to RPG information by returning features that intersect a submitted geometry, either a point or a surface geometry. Responses are provided as GeoJSON FeatureCollections. In this AgrospAI workflow, the API is used by a Dockerized algorithm to retrieve RPG parcel data dynamically for a user-specified year and bounding box.\n\nThis asset is intended to support Compute-to-Data workflows in AgrospAI / Pontus-X where the data source is an official geospatial API rather than a static file. The associated algorithm uses user-defined parameters such as year and bounding box coordinates to query the API, process the returned parcel geometries, and generate crop distribution outputs.\n\nThe asset is relevant to agricultural data space use cases involving Parcel Identification System / LPIS-type data, crop distribution analysis, geospatial data processing, and High-Value Dataset reuse scenarios.\n"
+      },
+      "dct:issued": {
+        "@type": "xsd:dateTime",
+        "@value": "2026-11-04T20:57:27Z"
+      },
+      "dct:license": {
+        "@id": "https://spdx.org/licenses/etalab-2.0.html",
+        "@type": "dct:LicenseDocument"
+      },
+      "dct:modified": {
+        "@type": "xsd:dateTime",
+        "@value": "2026-11-04T22:31:16Z"
+      },
+      "dct:spatial": {
+        "@type": [
+          "dct:Location",
+          "skos:Concept"
+        ],
+        "dcat:bbox": {
+          "@type": "geo:wktLiteral",
+          "@value": "POLYGON((-178.3873749 -50.2187169,172.3057152 -50.2187169,172.3057152 51.3055721,-178.3873749 51.3055721,-178.3873749 -50.2187169))"
+        },
+        "skos:prefLabel": "France"
+      },
+      "dct:title": "IGN API Carto RPG - French Agricultural Parcel Identification Data",
+      "pontus-x:providedBy": "AgrospAI",
+      "pontus-x:services": {
+        "@id": "urn:b54f14c787fc1adde780ba6cd8b243eee013fc7254f3adac5cda105bbc30feb1",
+        "@type": "dcat:DataService",
+        "dcat:endpointURL": {
+          "@id": "https://ocean-node.agrospai.udl.cat",
+          "@type": "rdfs:Resource"
+        },
+        "dct:title": "Access Token",
+        "foaf:page": {
+          "@id": "https://ocean-node.agrospai.udl.cat",
+          "@type": [
+            "foaf:Document",
+            "rdfs:Resource"
+          ]
+        }
+      },
+      "pontus-x:termsAndConditions": true
+    }
+  ]
+}

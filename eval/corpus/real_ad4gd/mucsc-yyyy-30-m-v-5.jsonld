@@ -1,0 +1,121 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/metadata/a110782b-b213-4922-988a-8778a66f8d9d",
+      "@type": "dcat:CatalogRecord",
+      "dct:issued": "2025-04-08",
+      "dct:modified": "2025-04-08",
+      "dct:references": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=a110782b-b213-4922-988a-8778a66f8d9d"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork?uuid=a110782b-b213-4922-988a-8778a66f8d9d"
+        }
+      ],
+      "foaf:primaryTopic": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/MUCSC_YYYY_30_m_v_5"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/resource/MUCSC_YYYY_30_m_v_5",
+      "@type": "dcat:Dataset",
+      "dcat:dataQuality": "Vidal-Macua JJ, Zabala A, Ninyerola M, Pons X (2017) Developing spatially and thematically detailed backdated maps for land cover studies. International Journal of Digital Earth 10 (2): 175-206. https://dx.doi.org/10.1080/17538947.2016.1213320 <<*>> Padial-Iglesias M, Serra P, Ninyerola M, Pons X. A Framework of Filtering Rules over Ground Truth Samples to Achieve Higher Accuracy in Land Cover Maps. Remote Sensing. 2021; 13(14):2662. https://doi.org/10.3390/rs13142662",
+      "dcat:granularity": "70000",
+      "dcat:theme": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/AD4GD%20project%20category/Pilot 2"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/Land Use"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/land cover"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/Remote Sensing"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/cartography (maps)"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/Tesaurus%20del%20MiraMon/Catalunya"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/farming"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/biota"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/imageryBaseMapsEarthCover"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/inlandWaters"
+        }
+      ],
+      "dct:abstract": "The Land Use Land Cover Map of Catalonia is obtained through automatic classification of Landsat and Sentinel-2 images with a spatial resolution of 30 m and 10 m, with auxiliary information provided by the Generalitat de Catalunya. A specific methodology has been applied to improve the temporal consistency of the entire MUCSC series.",
+      "dct:identifier": "MUCSC_YYYY_30_m_v_5",
+      "dct:issued": "2022-01-01",
+      "dct:language": "cat",
+      "dct:publisher": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/organization/Grup%20de%20Recerca%20en%20Teledetecci%C3%B3%20i%20Sistemes%20d%27Informaci%C3%B3%20Geogr%C3%A0fica%20%5BGrumets%2C%20CREAF-UAB%5D"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/organization/Generalitat%20de%20Catalunya"
+        }
+      ],
+      "dct:spatial": {
+        "@id": "_:N29f04bb5454641abab8f5fab2d56124a"
+      },
+      "dct:title": "Land Use Land Cover Map of Catalonia",
+      "foaf:thumbnail": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/a110782b-b213-4922-988a-8778a66f8d9d/attachments/MCSC_1987.PNG"
+      }
+    },
+    {
+      "@id": "_:N29f04bb5454641abab8f5fab2d56124a",
+      "@type": "http://www.opengis.net/rdf#Polygon",
+      "http://www.opengis.net/rdf#asWKT": {
+        "@type": "http://www.opengis.net/rdf#WKTLiteral",
+        "@value": "<http://www.opengis.net/def/crs/OGC/1.3/CRS84>\n            Polygon((0.064670850529467 40.5122448548545, 0.064670850529467 42.8839825875495, 3.36216542094461 42.8839825875495, 3.36216542094461 40.5122448548545, 0.064670850529467 40.5122448548545))"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=a110782b-b213-4922-988a-8778a66f8d9d",
+      "dct:format": {
+        "@id": "_:Nfcc71a7cee614832925c71de554da402"
+      }
+    },
+    {
+      "@id": "_:Nfcc71a7cee614832925c71de554da402",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "application/xml",
+      "rdfs:label": "XML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork?uuid=a110782b-b213-4922-988a-8778a66f8d9d",
+      "dct:format": {
+        "@id": "_:Nc522f761492c4069b6de64fe84f6c059"
+      }
+    },
+    {
+      "@id": "_:Nc522f761492c4069b6de64fe84f6c059",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "text/html",
+      "rdfs:label": "HTML"
+    }
+  ]
+}

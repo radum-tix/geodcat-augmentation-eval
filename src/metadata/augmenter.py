@@ -44,12 +44,33 @@ def augment_ai_ready(
         derived_from["dct:title"] = original_title
     if original_description is not None:
         derived_from["dct:type"] = original_description
-    dataset["prov:wasDerivedFrom"] = derived_from
+    # Append rather than assign. A client that already states its own
+    # lineage is asserting something we have no licence to overwrite:
+    # prov:wasDerivedFrom is in this function's *added* set, not its
+    # replaced set, so by the zero-loss invariant above the client's value
+    # has to survive alongside ours. Overwriting it destroyed the only
+    # provenance two SAGE records carried. The predicate is many-valued in
+    # PROV, so a list is the correct shape, and records that assert nothing
+    # here — every other record in the corpus — still come out with the
+    # single node they did before.
+    existing = dataset.get("prov:wasDerivedFrom")
+    if existing is None:
+        dataset["prov:wasDerivedFrom"] = derived_from
+    else:
+        prior = existing if isinstance(existing, list) else [existing]
+        dataset["prov:wasDerivedFrom"] = [derived_from, *prior]
 
     jsonld.replace_distribution(dataset, vocab.coco_distribution(dataset_iri, coco_access_url))
 
     jsonld.ensure_context_prefixes(cloned, vocab.OUTPUT_CONTEXT_PREFIXES)
-    cloned["@graph"] = [dataset]
+    # Keep any sibling node the dataset still references. Reducing @graph to
+    # the dataset alone silently deletes hoisted objects (geometries,
+    # contact points) while leaving the predicate pointing at them, which
+    # turns zero-loss output into dangling references. Clients that inline
+    # everything are unaffected: there is nothing to carry, and @graph comes
+    # out exactly as before.
+    carried = jsonld.reachable_nodes(cloned, dataset)
+    cloned["@graph"] = [dataset] + carried
     return cloned
 
 

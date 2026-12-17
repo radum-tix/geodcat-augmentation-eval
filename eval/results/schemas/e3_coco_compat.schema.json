@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/radum-tix/geodcat-augmentation-eval/eval/results/schemas/e3_coco_compat.schema.json",
+  "title": "E3 COCO compatibility row, as reported",
+  "type": "object",
+  "properties": {
+    "sample_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "COCO sample identifier."
+    },
+    "loader": {
+      "enum": [
+        "plain_json",
+        "pycocotools_COCO",
+        "pycocotools_COCOeval",
+        "torchvision_CocoDetection"
+      ],
+      "description": "Unmodified third-party loader. Nothing is patched."
+    },
+    "parses_without_error": {
+      "enum": [
+        "yes",
+        "no"
+      ],
+      "description": "Loader accepted the file."
+    },
+    "standard_fields_accessible": {
+      "enum": [
+        "yes",
+        "no"
+      ],
+      "description": "Standard COCO fields readable after load."
+    },
+    "semantic_uri_preserved_or_ignored": {
+      "enum": [
+        "yes",
+        "no"
+      ],
+      "description": "The additive extension survived or was ignored, never caused a failure."
+    },
+    "diagnostic": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Failure detail. Null means none."
+    }
+  },
+  "required": [
+    "sample_id",
+    "loader",
+    "parses_without_error",
+    "standard_fields_accessible",
+    "semantic_uri_preserved_or_ignored"
+  ],
+  "additionalProperties": false
+}

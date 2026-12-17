@@ -1,0 +1,56 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xslUtils="java:org.fao.geonet.util.XslUtil" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:void="http://www.w3.org/TR/void/" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dct="http://purl.org/dc/terms/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+      <dcat:CatalogRecord rdf:about="https://catalogue.grumets.cat/geonetwork/metadata/63a296c5-f132-4174-bac5-babe5ad94f2a">
+        <foaf:primaryTopic rdf:resource="https://catalogue.grumets.cat/geonetwork/resource/63a296c5-f132-4174-bac5-babe5ad94f2a" />
+        <dct:issued>2025-04-08</dct:issued>
+        <dct:modified>2025-04-08</dct:modified>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=63a296c5-f132-4174-bac5-babe5ad94f2a">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>application/xml</rdf:value>
+                <rdfs:label>XML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork?uuid=63a296c5-f132-4174-bac5-babe5ad94f2a">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>text/html</rdf:value>
+                <rdfs:label>HTML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+      </dcat:CatalogRecord>
+      <dcat:Dataset rdf:about="https://catalogue.grumets.cat/geonetwork/resource/63a296c5-f132-4174-bac5-babe5ad94f2a">
+        <dct:identifier>63a296c5-f132-4174-bac5-babe5ad94f2a</dct:identifier>
+        <dct:title>Mammals occurrences GBIF</dct:title>
+        <dct:abstract>Subset query performed on 23/10/2023 on GBIF mammals occurrences data on the overall 2017 year.</dct:abstract>
+        <dcat:keyword>Mammals</dcat:keyword>
+        <dcat:keyword>GBIF</dcat:keyword>
+        <dcat:keyword>Occurrence</dcat:keyword>
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/biota" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment" />
+        <foaf:thumbnail rdf:resource="https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/63a296c5-f132-4174-bac5-babe5ad94f2a/attachments/GBIF_Mammals_overview.png" />
+        <dct:spatial>
+          <ogc:Polygon xmlns:ogc="http://www.opengis.net/rdf#">
+            <ogc:asWKT rdf:datatype="http://www.opengis.net/rdf#WKTLiteral">&lt;http://www.opengis.net/def/crs/OGC/1.3/CRS84&gt;
+            Polygon((0.40 40.36, 0.40 43.00, 3.62 43.00, 3.62 40.36, 0.40 40.36))</ogc:asWKT>
+          </ogc:Polygon>
+        </dct:spatial>
+        <dct:temporal>2017-01-01
+          /
+          2017-12-31</dct:temporal>
+        <dct:issued>2023-10-23</dct:issued>
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/CREAF" />
+        <dct:accrualPeriodicity>notPlanned</dct:accrualPeriodicity>
+        <dct:language>eng</dct:language>
+        <dct:license>copyright</dct:license>
+        <dct:license>otherRestictions</dct:license>
+        <dct:license />
+        <dcat:distribution rdf:resource="https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/63a296c5-f132-4174-bac5-babe5ad94f2a/attachments/GBIF_Mammals_ANSI.csv" />
+        <dcat:dataQuality>Extracció de dades del GBIF</dcat:dataQuality>
+      </dcat:Dataset>
+    </rdf:RDF>

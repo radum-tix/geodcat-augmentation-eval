@@ -50,14 +50,14 @@ trusted.
 
 Two reasons:
 
-1. **Reproducibility.** The paper's Table 1 numbers are computed against a
+1. **Reproducibility.** E1's reported numbers are computed against a
    specific shapes commit. If SEMICeu changes a shape between two runs the
    warning counts shift — the table becomes uninterpretable without a
    pinned version.
 2. **Offline CI.** `pytest tests/test_geodcat_ap_conformance.py` must run
    without internet and without flakiness from upstream availability.
 
-A `pyld` document loader override (see `tests/shacl_helpers.py`) maps the
+A context loader override (see `tests/shacl_helpers.py`) maps the
 upstream URLs back to the local files at parse time, so JSON-LD inputs
 that reference the official context URLs validate against the vendored
 copies transparently.

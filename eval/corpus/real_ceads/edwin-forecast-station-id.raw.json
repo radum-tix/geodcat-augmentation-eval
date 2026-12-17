@@ -1,0 +1,75 @@
+{
+  "@id": "edwin-forecast-station-id",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "ZWR3aW4tZm9yZWNhc3Qtc3RhdGlvbi1pZA==:ZWR3aW4tZm9yZWNhc3Qtc3RhdGlvbi1pZA==:ZDBlZDRhYjItYTczOS00MGMyLTk0NGItMGRjNmZhODI2OWZj",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "e4e9bfa9-10d7-42f3-83ba-48f09cd61b2b",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "dceac2a5-0753-40cb-82f2-3a36c0db1202",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "",
+  "edc:exampleCall": "/forecast/station/ICM1&page=0&size=10",
+  "edc:queryParameters": {
+    "edc:page": {
+      "edc:type": "integer",
+      "edc:example": 0,
+      "edc:description": "Result page index (0-based)"
+    },
+    "edc:size": {
+      "edc:type": "integer",
+      "edc:example": 10,
+      "edc:description": "Number of records returned per page"
+    }
+  },
+  "edc:pathParameters": {
+    "edc:stationId": {
+      "edc:type": "string",
+      "edc:example": "ICM1",
+      "edc:description": "Forecast station Id"
+    }
+  },
+  "edc:name": "eDWIN weather forecast by  station id",
+  "dct:publisher": "PCSS",
+  "dct:spatial": "WGS84",
+  "edc:baseUrlDownloadable": "true",
+  "dct:format": "application/json",
+  "dcat:endpointURL": "https://ingest.edwin.pcss.pl/dataspace2/forecast/location/",
+  "edc:endpointTemplate": "/forecast/station/{stationId}&page={page}&size={size}",
+  "dct:title": "eDWIN weather forecast by  station id",
+  "dcat:theme": "http://publications.europa.eu/resource/authority/data-theme/ENVI",
+  "edc:proxyQueryParams": "true",
+  "edc:id": "edwin-forecast-station-id",
+  "edc:contenttype": "application/json"
+}

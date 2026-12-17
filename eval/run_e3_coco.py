@@ -1,4 +1,4 @@
-"""Experiment E3 — COCO toolchain compatibility + semantic round-trip (→ Table 3).
+"""Experiment E3 — COCO toolchain compatibility + semantic round-trip.
 
 Two questions:
 
@@ -19,7 +19,7 @@ Two questions:
      `categories[].semantic_uri` on the COCO. Reported as match / total.
 
 Outputs:
-    eval/results/e3_coco_compat.csv          Table 3
+    eval/results/e3_coco_compat.csv          one row per sample-loader pair
     eval/results/e3_semantic_roundtrip.csv   match/total per pair
 
 Each loader probe runs independently — one missing loader does not skip
@@ -46,6 +46,8 @@ from pathlib import Path
 from src.metadata.augmenter import augment_ai_ready
 from src.metadata.coco import inject_semantic_uris
 from src.metadata.types import SegmentationType
+
+from eval import provenance
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = REPO_ROOT / "eval" / "corpus" / "manifest.csv"
@@ -161,11 +163,17 @@ def _stub_coco(class_to_agrovoc: dict[str, str]) -> dict:
     }
 
 
-def _synthetic_samples() -> list[tuple[str, dict, dict]]:
-    """For each AI-Ready synthetic row that carries AGROVOC themes,
-    build a (sample_id, broker_coco, augmented_geodcat) triple. The
-    broker_coco is a stub with one category per AGROVOC class, run
-    through the production inject_semantic_uris.
+def _stub_coco_samples() -> list[tuple[str, dict, dict]]:
+    """For every AI-Ready manifest row carrying AGROVOC themes, build a
+    (sample_id, broker_coco, augmented_geodcat) triple. The broker_coco is
+    a *stub* with one category per AGROVOC class, run through the
+    production `inject_semantic_uris` — hence the `stub_` prefix on the
+    sample id, which describes the COCO, not the corpus row.
+
+    This walks the whole manifest, not just the synthetic half. Until the
+    corpus gained a second source that was a distinction without a
+    difference (only synthetic rows carried AGROVOC themes); AgrospAI
+    records carry them too, so two of its nine rows are exercised here.
     """
     out: list[tuple[str, dict, dict]] = []
     if not MANIFEST.exists():
@@ -194,7 +202,7 @@ def _synthetic_samples() -> list[tuple[str, dict, dict]]:
             segmentation_type=_SEGMENTATION_TYPE,
             coco_access_url=_COCO_URL_TEMPLATE.format(job_id=row["id"]),
         )
-        out.append((f"synthetic_{row['id']}", coco, augmented))
+        out.append((f"stub_{row['id']}", coco, augmented))
     return out
 
 
@@ -442,7 +450,7 @@ def _roundtrip(sample_id: str, coco: dict, augmented_geodcat: dict | None) -> Ro
 
 def _samples() -> list[tuple[str, dict, dict | None]]:
     samples: list[tuple[str, dict, dict | None]] = [_existing_fixture_sample()]
-    for sid, coco, augmented in _synthetic_samples():
+    for sid, coco, augmented in _stub_coco_samples():
         samples.append((sid, coco, augmented))
     return samples
 
@@ -540,6 +548,21 @@ def main() -> None:
     )
     print(f"  → {COMPAT_CSV.relative_to(REPO_ROOT)}")
     print(f"  → {ROUNDTRIP_CSV.relative_to(REPO_ROOT)}")
+    provenance.record_run(
+        "e3_coco",
+        command="python -m eval.run_e3_coco",
+        inputs=[MANIFEST],
+        outputs=[COMPAT_CSV, ROUNDTRIP_CSV],
+        reproducibility=provenance.DETERMINISTIC,
+        notes=(
+            "Loaders are unmodified third-party libraries; nothing is "
+            "patched or monkeypatched. Loader versions are in "
+            "environment.packages, and a different pycocotools or "
+            "torchvision version is the first thing to check if these "
+            "results move."
+        ),
+    )
+    print(f"  → {provenance.PROV_DIR.relative_to(REPO_ROOT)}/e3_coco.prov.json")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/radum-tix/geodcat-augmentation-eval/eval/results/schemas/e4_augment_cost.schema.json",
+  "title": "E4 augmentation cost row",
+  "type": "object",
+  "properties": {
+    "pad_predicates": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Synthetic predicates added to vary input size."
+    },
+    "input_triples_approx": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Resulting approximate triple count."
+    },
+    "n_runs": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Repeats at this size."
+    },
+    "p50_ms": {
+      "type": "number",
+      "minimum": 0.0,
+      "description": "Median augmentation wall time."
+    },
+    "p95_ms": {
+      "type": "number",
+      "minimum": 0.0,
+      "description": "95th percentile."
+    },
+    "p99_ms": {
+      "type": "number",
+      "minimum": 0.0,
+      "description": "99th percentile."
+    },
+    "min_ms": {
+      "type": "number",
+      "minimum": 0.0,
+      "description": "Fastest run."
+    },
+    "max_ms": {
+      "type": "number",
+      "minimum": 0.0,
+      "description": "Slowest run."
+    }
+  },
+  "required": [
+    "pad_predicates",
+    "input_triples_approx",
+    "n_runs",
+    "p50_ms",
+    "p95_ms",
+    "p99_ms",
+    "min_ms",
+    "max_ms"
+  ],
+  "additionalProperties": false
+}

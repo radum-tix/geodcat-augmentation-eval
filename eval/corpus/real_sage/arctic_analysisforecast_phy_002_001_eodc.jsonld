@@ -1,0 +1,182 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "ARCTIC_ANALYSISFORECAST_PHY_002_001_EODC",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "Y2RfQVJDVElDX0FOQUxZU0lTRk9SRUNBU1RfUEhZXzAwMl8wMDFfRU9EQw==:QVJDVElDX0FOQUxZU0lTRk9SRUNBU1RfUEhZXzAwMl8wMDFfRU9EQw==:NTViMTZmZDYtYjZlZS00YTZjLTkxZTctNTg2ZDQ1N2I5Y2Iw",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PULL"
+          },
+          "dcat:accessService": {
+            "@id": "2cc24401-e3e9-41f1-a2b0-0da5f1717a3a",
+            "@type": "dcat:DataService"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PUSH"
+          },
+          "dcat:accessService": {
+            "@id": "1a444eaa-2eaf-46d4-a63c-79e50228ed19",
+            "@type": "dcat:DataService"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "1.0",
+      "edc:name": "Arctic Ocean Physics Analysis and Forecast",
+      "edc:metadata": {
+        "@type": "dcat:Dataset",
+        "dct:description": "Arctic Ocean Physics Analysis and Forecast (TOPAZ5), produced by\nMET Norway using the [HYCOM](https://data.marine.copernicus.eu/product/ARCTIC_ANALYSISFORECAST_PHY_002_001/description)\nocean model coupled to the CICE sea ice model, on a 6.25 km polar\nstereographic grid centered on the North Pole. A 100-member ensemble\nKalman filter assimilates sea level, sea surface temperature, sea ice\nconcentration/thickness, and in-situ temperature/salinity profiles\nweekly; the forecast itself is the 10-member ensemble average run\ndaily for a 10-day outlook.\n\nCoverage spans the Arctic and northern North Atlantic (50°N to 90°N)\nacross 40 depth levels, at hourly, daily, and monthly output, from\nJuly 2021 to present. Level 4 processing (gap-free, gridded,\nmodel-based).\n",
+        "dcat:keyword": [
+          "numerical-model",
+          "oceanographic-geographical-features",
+          "near-real-time",
+          "arctic-ocean",
+          "forecast"
+        ],
+        "dcat:landingPage": {
+          "@id": "https://browser.moregeo.it/external/eodag.development.eodc.eu/collections/ARCTIC_ANALYSISFORECAST_PHY_002_001"
+        },
+        "dcat:qualifiedRelation": [
+          {
+            "@type": "dcat:Relationship",
+            "dct:relation": "https://eodag.development.eodc.eu/collections/ARCTIC_ANALYSISFORECAST_PHY_002_001/queryables",
+            "dcat:hadRole": "http://www.opengis.net/def/rel/ogc/1.0/queryables"
+          },
+          {
+            "@type": "dcat:Relationship",
+            "dct:relation": "https://eodag.development.eodc.eu/collections/ARCTIC_ANALYSISFORECAST_PHY_002_001/items",
+            "dcat:hadRole": "http://www.opengis.net/def/rel/ogc/1.0/items"
+          },
+          {
+            "@type": "dcat:Relationship",
+            "dct:relation": "https://eodag.development.eodc.eu/collections/ARCTIC_ANALYSISFORECAST_PHY_002_001",
+            "dcat:hadRole": "http://www.opengis.net/def/rel/iana/1.0/self"
+          },
+          {
+            "@type": "dcat:Relationship",
+            "dct:relation": {
+              "@id": "urn:eodag:sensor-type:REANALYSIS_MODEL",
+              "@type": "skos:Concept",
+              "skos:prefLabel": "REANALYSIS_MODEL"
+            },
+            "dcat:hadRole": "urn:eodag:relation-role:sensor-type"
+          },
+          {
+            "@type": "dcat:Relationship",
+            "dct:relation": {
+              "@id": "urn:eodag:item-format:NETCDF",
+              "@type": "skos:Concept",
+              "skos:prefLabel": "NETCDF"
+            },
+            "dcat:hadRole": "urn:eodag:relation-role:item-format"
+          },
+          {
+            "@type": "dcat:Relationship",
+            "dct:relation": {
+              "@id": "urn:eodag:backend:cop_marine",
+              "skos:prefLabel": "cop_marine"
+            },
+            "dcat:hadRole": "urn:eodag:relation-role:federation-backend"
+          }
+        ],
+        "dct:spatial": [
+          {
+            "@type": "dct:Location",
+            "dcat:bbox": {
+              "@type": "gsp:wktLiteral",
+              "@value": "POLYGON(( -180.0 -90.0, -180.0 90.0, 180.0 90.0, 180.0 -90.0, -180.0 -90.0 ))"
+            }
+          },
+          {
+            "@id": "https://www.geonames.org/6295630/",
+            "@type": "dct:Location",
+            "skos:prefLabel": "Earth"
+          }
+        ],
+        "adms:status": {
+          "@id": "urn:eodag:status:ONGOING",
+          "@type": "skos:Concept",
+          "skos:prefLabel": "ONGOING"
+        },
+        "dcat:distribution": [
+          {
+            "@id": "urn:stac:collection:ARCTIC_ANALYSISFORECAST_PHY_002_001:items",
+            "@type": "dcat:Distribution",
+            "dcat:accessURL": {
+              "@id": "https://eodag.development.eodc.eu/collections/ARCTIC_ANALYSISFORECAST_PHY_002_001/items"
+            },
+            "dcat:mediaType": "http://www.iana.org/assignments/media-types/application/geo+json",
+            "dct:license": "Copernicus_Marine_Service_Product_License",
+            "dct:description": "STAC Items endpoint for the collection",
+            "dcat:accessService": {
+              "@id": "urn:stac:service:ARCTIC_ANALYSISFORECAST_PHY_002_001",
+              "@type": "dcat:DataService",
+              "dcat:endpointURL": {
+                "@id": "https://eodag.development.eodc.eu/collections/ARCTIC_ANALYSISFORECAST_PHY_002_001/items"
+              },
+              "dct:conformsTo": {
+                "@id": "https://api.stacspec.org/v1.0.0/ogcapi-features/"
+              }
+            }
+          },
+          {
+            "@id": "urn:stac:collection:ARCTIC_ANALYSISFORECAST_PHY_002_001:preview",
+            "@type": "dcat:Distribution",
+            "dcat:downloadURL": {
+              "@id": "https://data.eodc.eu/collections/PUBLIC_ASSETS/thumbnails/thumbnail_arctic_analysisforecast_phy_002_001.png"
+            },
+            "dcat:mediaType": "image/png",
+            "dct:description": "Thumbnail"
+          }
+        ]
+      },
+      "edc:proxyQueryParams": "true",
+      "edc:id": "ARCTIC_ANALYSISFORECAST_PHY_002_001_EODC",
+      "edc:contenttype": "json",
+      "edc:baseUrl": "https://eodag.development.eodc.eu/collections/ARCTIC_ANALYSISFORECAST_PHY_002_001",
+      "edc:baseUrlDownloadable": "true"
+    }
+  ]
+}

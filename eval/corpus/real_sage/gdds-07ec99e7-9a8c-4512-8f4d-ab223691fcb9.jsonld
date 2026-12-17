@@ -1,0 +1,245 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "gdds-07ec99e7-9a8c-4512-8f4d-ab223691fcb9",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "dWMxMC1vcGVuLXBvbGljeS1nZGRzLTA3ZWM5OWU3LTlhOGMtNDUxMi04ZjRkLWFiMjIzNjkxZmNiOQ==:Z2Rkcy0wN2VjOTllNy05YThjLTQ1MTItOGY0ZC1hYjIyMzY5MWZjYjk=:YjlhZWE2ZDAtNzg1MS00MjRjLWIwMTYtYWE1ODA4ZDE3MGI4",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PULL"
+          },
+          "dcat:accessService": {
+            "@id": "f775279a-003a-4077-a415-8938cc651e40",
+            "@type": "dcat:DataService"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PUSH"
+          },
+          "dcat:accessService": {
+            "@id": "65f1aff4-28bc-4363-807e-84e984251504",
+            "@type": "dcat:DataService"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "1.0",
+      "edc:name": "GMOS in-situ: Station Nord (Greenland)",
+      "edc:metadata": {
+        "dct:issued": "2023-10-10",
+        "dcat:landingPage": {
+          "@id": "http://gs-service-production.geodab.eu/gs-service/services/essi/view/sage/geodcat/dataset/07ec99e7-9a8c-4512-8f4d-ab223691fcb9"
+        },
+        "dcat:keyword": "GMOS in-situ ACT",
+        "dct:spatial": {
+          "@type": "dct:Location",
+          "dcat:bbox": {
+            "@value": "POLYGON ((-16.60971 81.58023, -16.60951 81.58023, -16.60951 81.58043, -16.60971 81.58043, -16.60971 81.58023))",
+            "@type": "gsp:wktLiteral"
+          }
+        },
+        "dct:accessRights": "intellectualPropertyRights",
+        "@type": "dcat:Dataset",
+        "dct:identifier": "gdds-07ec99e7-9a8c-4512-8f4d-ab223691fcb9",
+        "dcat:distribution": [
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "OGC:WMS-1.3.0-http-get-capabilities",
+            "dct:title": "GMOS:STN"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "OGC:WFS",
+            "dct:title": "GMOS:STN"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=text/xml; subtype=gml/3.1.1"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "text/xml; subtype=gml/3.1.1",
+            "dct:title": "GMOS:STN (text/xml; subtype=gml/3.1.1)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=GML2"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "GML2",
+            "dct:title": "GMOS:STN (GML2)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=KML"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "KML",
+            "dct:title": "GMOS:STN (KML)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=SHAPE-ZIP"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "SHAPE-ZIP",
+            "dct:title": "GMOS:STN (SHAPE-ZIP)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=application/gml+xml; version=3.2"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "application/gml+xml; version=3.2",
+            "dct:title": "GMOS:STN (application/gml+xml; version=3.2)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=application/json"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "application/json",
+            "dct:title": "GMOS:STN (application/json)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=application/vnd.google-earth.kml xml"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "application/vnd.google-earth.kml xml",
+            "dct:title": "GMOS:STN (application/vnd.google-earth.kml xml)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=application/vnd.google-earth.kml+xml"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "application/vnd.google-earth.kml+xml",
+            "dct:title": "GMOS:STN (application/vnd.google-earth.kml+xml)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=csv"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "csv",
+            "dct:title": "GMOS:STN (csv)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=gml3"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "gml3",
+            "dct:title": "GMOS:STN (gml3)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=gml32"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "gml32",
+            "dct:title": "GMOS:STN (gml32)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=json"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "json",
+            "dct:title": "GMOS:STN (json)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=text/csv"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "text/csv",
+            "dct:title": "GMOS:STN (text/csv)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=text/xml; subtype=gml/2.1.2"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "text/xml; subtype=gml/2.1.2",
+            "dct:title": "GMOS:STN (text/xml; subtype=gml/2.1.2)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=text/xml; subtype=gml/3.2"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "text/xml; subtype=gml/3.2",
+            "dct:title": "GMOS:STN (text/xml; subtype=gml/3.2)"
+          }
+        ],
+        "dct:creator": {
+          "foaf:name": "Aarhus University (AU)",
+          "@type": "foaf:Agent"
+        },
+        "dct:description": "Mercury measurements at Station Nord. Data are archived inside an indipendent data mart, which include the following fields:\n\nDATASOURCE (text): Identification of the data source (station, campaign, etc.)\nELEV (numeric): Elevation of the measurement [m]\nVALUE (numeric): Value of the variable (see TARGET)\nUOM (text): Unit of measure of the measurement\nTSTAMP WITHOUT TIME ZONE (timestamp): Time Stamp of the measurement [yyyy-mm-dd hh:mm]\nLAT (numeric): Latitude [decimal degrees North, EPSG 4326]\nLON (numeric): Longitude [decimal degrees East, EPSG 4326]\nGMOSORIGIN (text): Name of the GMOS database\nTARGET (text): Observed variable (tgm, rgm, temp, etc.)\nGEOM (Geometry): Geometric characteristics of the point (coordinates and EPSG)\nID (integer): Sequential universally unique identifier \nGMOS_DATASET (text): Name of the downloaded file",
+        "dcat:theme": [
+          "environment",
+          "atmospheric mercury monitoring stations",
+          "total gaseous mercury"
+        ],
+        "@id": "http://gs-service-production.geodab.eu/gs-service/services/essi/view/sage/geodcat/dataset/07ec99e7-9a8c-4512-8f4d-ab223691fcb9",
+        "dct:conformsTo": {
+          "@id": "http://data.europa.eu/930/"
+        },
+        "dct:title": "GMOS in-situ: Station Nord (Greenland)"
+      },
+      "edc:proxyQueryParams": "true",
+      "edc:id": "gdds-07ec99e7-9a8c-4512-8f4d-ab223691fcb9",
+      "edc:contenttype": "application/octet-stream",
+      "edc:baseUrl": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:STN&outputFormat=text/csv",
+      "edc:baseUrlDownloadable": "true"
+    }
+  ]
+}

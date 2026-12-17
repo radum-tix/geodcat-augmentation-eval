@@ -1,18 +1,116 @@
-The data artefacts in this repository — the corpus under `eval/corpus/`,
-the experiment results under `eval/results/`, the JSON-LD / COCO sample
-fixtures under `tests/fixtures/` (except the vendored SHACL shapes, see
-NOTICE) — are licensed under the Creative Commons Attribution 4.0
-International License (CC-BY 4.0).
+Licences for the data in this repository
+========================================
 
-You are free to:
-  * Share — copy and redistribute the material in any medium or format
-  * Adapt — remix, transform, and build upon the material for any purpose
+Code is Apache-2.0; see LICENSE. This file covers everything that is not
+code. There is no single licence for "the data", because this repository
+holds four different kinds of material, and one of them is not ours to
+licence at all.
 
-Under the following terms:
-  * Attribution — You must give appropriate credit, provide a link to
-    the license, and indicate if changes were made.
+The rule applied here is one licence per artefact, stated beside that
+artefact. Each section below names an SPDX identifier and the paths it
+covers. Where a path appears in no section, it is not licensed by us.
 
-Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
 
-When citing this data in academic work, please cite the accompanying
-paper and reference the DOI of the archived release (see CITATION.cff).
+1. Our measurement outputs and synthetic material
+-------------------------------------------------
+SPDX-License-Identifier: CC-BY-4.0
+
+    eval/results/                 outputs of experiments E1-E4
+    eval/corpus/synthetic/        the ten synthetic stress-test records,
+                                  subject to section 5
+    eval/samples/synthetic/       augmenter outputs over those records,
+                                  subject to section 5
+    tests/fixtures/sample-coco.json
+
+You are free to share and adapt this material, for any purpose including
+commercially, provided you give appropriate credit, link to the licence,
+and indicate if changes were made.
+
+    https://creativecommons.org/licenses/by/4.0/legalcode
+
+
+2. Descriptive metadata we authored
+-----------------------------------
+SPDX-License-Identifier: CC0-1.0
+
+    eval/corpus/manifest.csv
+
+Dedicated to the public domain, with no attribution required. Metadata is
+licensed separately from, and more openly than, the material it describes,
+so that catalogues and aggregators can harvest and republish it without
+having to reason about terms. This mirrors what Horizon Europe requires of
+funded projects.
+
+    https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+
+3. Harvested third-party records, and our derivatives of them
+-------------------------------------------------------------
+No licence asserted. See NOTICE for the per-source position.
+
+    eval/corpus/real/             data.europa.eu
+    eval/corpus/real_ad4gd/       AD4GD / catalogue.grumets.cat
+    eval/corpus/real_agrospai/    AgrospAI / dcat.agrospai.udl.cat
+    eval/corpus/real_ceads/       CEADS federated catalogue (PSNC)
+    eval/corpus/real_sage/        SAGE federated catalogue (PSNC)
+    eval/samples/real*/           augmenter outputs over the above
+
+These records were retrieved from public, unauthenticated endpoints. They
+are reproduced so that the measurements in the accompanying paper can be
+re-run against the same inputs. We assert no licence over them on our own
+behalf or anyone else's, and most of them carry no licence we could rely
+on. The selection and the format conversions are ours and fall under
+section 1; the record content does not.
+
+NOTICE states, per source, who published the records, what redistribution
+consent exists, and who to contact for removal.
+
+
+4. Vendored third-party material
+--------------------------------
+Retains its upstream licence. See NOTICE.
+
+    tests/fixtures/shacl/         SEMICeu SHACL shapes (EUPL-1.2), W3C
+                                  vocabularies, DCMI Terms, FOAF, and the
+                                  Eclipse EDC management context
+
+
+5. Carve-out: the maize worked example
+--------------------------------------
+No licence asserted over the elements described here.
+
+    eval/samples/maize/
+    tests/fixtures/input-geodcat.jsonld
+    tests/fixtures/output-geodcat.jsonld
+    tests/fixtures/skeleton-geodcat.jsonld
+
+These are derived from a real published asset, "Time series of maize
+images (RGB)", published through the AgrospAI node. It was
+`did:op:2222da1779efe727bb2e9ebe6950e905eb5d79148fa0169805acd9bbe6a11fbe`
+when the fixtures were derived and is currently published as
+`did:ope:88a9d7f8554e4cd2f051c178b5406a1ffc52694d831e2378b52c62274aee1f8a`.
+Under both identifiers it has stated `dct:license: CC-BY-NC-4.0`. See NOTICE.
+
+Taken from it: the identifier, the title, the first sentence of the
+description verbatim, and the date range and location, which upstream are
+prose in the description and here are structured into `dct:temporal` and
+`dct:spatial`. Ours: the GeoDCAT-AP structuring around them, the themes,
+the typed nodes and the distribution block.
+
+CC-BY-NC-4.0 forbids commercial use. Section 1's CC-BY-4.0 permits it.
+Those terms are incompatible, so the upstream-derived elements are carved
+out of section 1 rather than relicensed, and the ten synthetic records in
+`eval/corpus/synthetic/` carry the same carve-out to the extent they
+inherit those elements. Everything else in those files is section 1.
+
+If you intend commercial reuse, treat the title, description, identifier,
+temporal extent and spatial extent of the maize record as CC-BY-NC-4.0
+material belonging to its publisher.
+
+
+Citing this data
+----------------
+Cite the accompanying paper and the DOI of the archived release. For a
+reported result, cite the version DOI of the release that produced it, not
+the concept DOI, because the latest version may no longer produce that
+number. CITATION.cff carries both.

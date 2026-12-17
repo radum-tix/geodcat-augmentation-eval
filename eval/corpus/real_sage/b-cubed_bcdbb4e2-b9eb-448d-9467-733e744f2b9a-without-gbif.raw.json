@@ -1,0 +1,48 @@
+{
+  "@id": "B-Cubed_bcdbb4e2-b9eb-448d-9467-733e744f2b9a-without-GBIF",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "dGVzdC1jb250cmFjdC1kZWZpbml0aW9uLTAwMQ==:Qi1DdWJlZF9iY2RiYjRlMi1iOWViLTQ0OGQtOTQ2Ny03MzNlNzQ0ZjJiOWEtd2l0aG91dC1HQklG:Yzg4NjQyYmEtZDVjZS00NGY5LTkzOGUtOWRlZjE1YzQ0YjMy",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "e63e0bde-d04f-4b0f-ad49-95ae37d85bc1",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "b03af151-60af-4130-b31a-67b74f5e575b",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "false",
+  "edc:name": "B-Cubed_bcdbb4e2-b9eb-448d-9467-733e744f2b9a-without-GBIF",
+  "dct:title": "B-Cubed_bcdbb4e2-b9eb-448d-9467-733e744f2b9a-without-GBIF",
+  "edc:proxyQueryParams": "false",
+  "edc:id": "B-Cubed_bcdbb4e2-b9eb-448d-9467-733e744f2b9a-without-GBIF",
+  "edc:contenttype": "application/json",
+  "edc:baseUrlDownloadable": "true"
+}

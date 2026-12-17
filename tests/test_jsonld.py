@@ -51,3 +51,32 @@ def test_ensure_context_prefixes_preserves_existing() -> None:
     doc = {"@context": {"prov": "http://existing/"}}
     jsonld.ensure_context_prefixes(doc, {"prov": "http://other/"})
     assert doc["@context"]["prov"] == "http://existing/"
+
+
+def test_vendored_contexts_resolve_without_the_network(monkeypatch):
+    """A record whose `@context` is the EDC Management URL parses from the
+    vendored copy. Any attempt to open a URL fails the test."""
+    import json
+
+    import rdflib
+    import rdflib.parser
+
+    from tests.shacl_helpers import install_offline_context_loader
+
+    def _no_network(*args, **kwargs):
+        raise AssertionError("JSON-LD parsing reached the network")
+
+    monkeypatch.setattr(rdflib.parser, "_urlopen", _no_network)
+    install_offline_context_loader()
+
+    doc = {
+        "@context": [
+            "https://w3id.org/edc/connector/management/v2",
+            {"dct": "http://purl.org/dc/terms/"},
+        ],
+        "@id": "https://example.org/dataset/1",
+        "dct:title": "offline",
+    }
+    graph = rdflib.Graph()
+    graph.parse(data=json.dumps(doc), format="json-ld")
+    assert len(graph) == 1

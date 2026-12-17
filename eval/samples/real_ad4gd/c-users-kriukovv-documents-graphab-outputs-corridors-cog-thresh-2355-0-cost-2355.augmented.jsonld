@@ -1,0 +1,113 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "org": "http://www.w3.org/ns/org#"
+  },
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/ad4gd_c-users-kriukovv-documents-graphab-outputs-corridors-cog-thresh-2355-0-cost-2355",
+      "@type": "dcat:Dataset",
+      "dcat:dataQuality": "Habitat corridors",
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/ad4gd_c-users-kriukovv-documents-graphab-outputs-corridors-cog-thresh-2355-0-cost-2355#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/ad4gd_c-users-kriukovv-documents-graphab-outputs-corridors-cog-thresh-2355-0-cost-2355.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ],
+      "dcat:theme": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/AD4GD%20project%20category/Pilot 2"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/MiraMon%20Thesaurus/Habitat (Ecology)"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20-%20INSPIRE%20themes%2C%20version%201.0/Habitats and biotopes"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/wildlife habitat"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/habitat"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/biota"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment"
+        }
+      ],
+      "dct:abstract": "Raster GeoTIFF data with one band reflecting the number of forest habitat corridors intersecting each pixel derived from computations in Graphab software (maximum distance = 250 m) with additional processing steps (cropping raster data by buffer of 30 km from Catalonia border and compression to Cloud Optimised Geotiff, LZW)",
+      "dct:identifier": "ad4gd_c-users-kriukovv-documents-graphab-outputs-corridors-cog-thresh-2355-0-cost-2355",
+      "dct:issued": "2024-02-22",
+      "dct:language": "eng",
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dct:spatial": {
+        "@id": "_:N401ec9c5b0b345b58fdd35387f462dae"
+      },
+      "dct:title": "Habitat corridors — Instance Segmentation",
+      "foaf:thumbnail": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/606f403e-7f45-4b34-8a5a-6ff456b990b5_thresh_2355.0_cost_2355-corridor-250.0_1992/attachments/corridors_geonetwork.jpg"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/srv/api/records/606f403e-7f45-4b34-8a5a-6ff456b990b5_thresh_2355.0_cost_2355-corridor-250.0_1992/attachments/corridors_1992.png"
+        }
+      ],
+      "dct:description": "Instance segmentation annotations produced by Timeworx.io from client-provided source data.",
+      "dcat:keyword": [
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "prov:wasDerivedFrom": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/C:/Users/kriukovv/Documents/Graphab/outputs/corridors_cog/thresh_2355.0_cost_2355-corridor-250.0_1992F",
+        "dct:title": "Habitat corridors"
+      }
+    },
+    {
+      "@id": "_:N401ec9c5b0b345b58fdd35387f462dae",
+      "@type": "http://www.opengis.net/rdf#Polygon",
+      "http://www.opengis.net/rdf#asWKT": {
+        "@type": "http://www.opengis.net/rdf#WKTLiteral",
+        "@value": "<http://www.opengis.net/def/crs/OGC/1.3/CRS84>\n            Polygon((-0.315323638737999 40.2445267070589, -0.315323638737999 43.1483480968295, 3.69464972199707 43.1483480968295, 3.69464972199707 40.2445267070589, -0.315323638737999 40.2445267070589))"
+      }
+    }
+  ]
+}

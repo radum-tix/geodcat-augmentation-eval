@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/radum-tix/geodcat-augmentation-eval/eval/results/schemas/e1_conformance.schema.json",
+  "title": "E1 conformance aggregate row, as reported",
+  "type": "object",
+  "properties": {
+    "output_type": {
+      "enum": [
+        "ai_ready",
+        "legacy"
+      ],
+      "description": "Augmentation path that produced the validated output."
+    },
+    "source": {
+      "enum": [
+        "catalogue.grumets.cat",
+        "ceads-data-space.apps.bst2.paas.psnc.pl",
+        "data.europa.eu",
+        "dcat.agrospai.udl.cat",
+        "sage-data-space.apps.bst2.paas.psnc.pl",
+        "synthetic"
+      ],
+      "description": "Catalogue host, or 'synthetic'. The only aggregation key; results are never pooled across these."
+    },
+    "origin": {
+      "type": "string",
+      "description": "'real' or 'synthetic'. Carries both, '|'-joined, if a source ever spans origins."
+    },
+    "n_records": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The SCORED count: bucket size after unmeasurable records are removed."
+    },
+    "n_excluded_unmeasurable": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Records excluded because the input expands to no RDF."
+    },
+    "n_conforming": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Records whose output validates clean."
+    },
+    "conformance_rate": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "n_conforming / n_records. Unmeasurable records are in neither term."
+    },
+    "n_records_with_warnings": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Records with at least one SHACL warning."
+    },
+    "total_violations": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Violation results across the bucket. Counts findings, not records."
+    },
+    "total_warnings": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Warning results across the bucket."
+    },
+    "n_distinct_warning_shapes": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Distinct shapes that produced a warning."
+    }
+  },
+  "required": [
+    "output_type",
+    "source",
+    "origin",
+    "n_records",
+    "n_excluded_unmeasurable",
+    "n_conforming",
+    "conformance_rate",
+    "n_records_with_warnings",
+    "total_violations",
+    "total_warnings",
+    "n_distinct_warning_shapes"
+  ],
+  "additionalProperties": false
+}

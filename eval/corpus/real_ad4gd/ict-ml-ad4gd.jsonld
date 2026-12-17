@@ -1,0 +1,98 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=5964f34b-90d8-400a-bbc3-d1ca36e7d8a2",
+      "dct:format": {
+        "@id": "_:Nef87d306f53f4d3694a5cb79c87fcd0e"
+      }
+    },
+    {
+      "@id": "_:Nef87d306f53f4d3694a5cb79c87fcd0e",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "application/xml",
+      "rdfs:label": "XML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork?uuid=5964f34b-90d8-400a-bbc3-d1ca36e7d8a2",
+      "dct:format": {
+        "@id": "_:Nb143177921554f1088ae64d82dd84b48"
+      }
+    },
+    {
+      "@id": "_:Nb143177921554f1088ae64d82dd84b48",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "text/html",
+      "rdfs:label": "HTML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/resource/ICT_ML_AD4GD",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@id": "https://minio-ad4gd-console.dashboard-siba.store/"
+      },
+      "dcat:theme": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment"
+      },
+      "dct:abstract": "ICT (Index of Terrestrial Connectivity) consider wildlife habitats as the interrelated landscape units which support frequent migration of terrestrial species. This ICT calculation considers landscape affinity and impedances values between habitat types, and values express the connectivity ( the log10/ha). Greater index values demonstrate higher connectivity for the considered habitat type. This calculation is the result of the conditional generative adversarial network model (image-to-image generation Pix2Pix model), which predicts the Index of Terrestrial Connectivity based on the existing training images.",
+      "dct:identifier": "ICT_ML_AD4GD",
+      "dct:issued": "2025-04-01T10:00:00.000+01:00",
+      "dct:language": "eng",
+      "dct:publisher": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/organization/Grup%20de%20Recerca%20en%20Teledetecci%C3%B3%20i%20Sistemes%20d%27Informaci%C3%B3%20Geogr%C3%A0fica%20%5BGrumets%2C%20CREAF-UAB%5D"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/organization/ATOS"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/organization/Aston%20University"
+        }
+      ],
+      "dct:spatial": {
+        "@id": "_:N71930fa076384f3395a9511377d3cd9e"
+      },
+      "dct:temporal": "1987-01-01\n          /\n          2022-12-31",
+      "dct:title": "Terrestrial Connectivity Index (ICT), ML-generated",
+      "dct:updated": "2025-07-30T10:00:00",
+      "foaf:thumbnail": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/5964f34b-90d8-400a-bbc3-d1ca36e7d8a2/attachments/predicted_forest.png"
+      }
+    },
+    {
+      "@id": "_:N71930fa076384f3395a9511377d3cd9e",
+      "@type": "http://www.opengis.net/rdf#Polygon",
+      "http://www.opengis.net/rdf#asWKT": {
+        "@type": "http://www.opengis.net/rdf#WKTLiteral",
+        "@value": "<http://www.opengis.net/def/crs/OGC/1.3/CRS84>\n            Polygon((0.0639119375078333 40.5143870238267, 0.0639119375078333 42.8845959400033, 3.33828975521333 42.8845959400033, 3.33828975521333 40.5143870238267, 0.0639119375078333 40.5143870238267))"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/metadata/5964f34b-90d8-400a-bbc3-d1ca36e7d8a2",
+      "@type": "dcat:CatalogRecord",
+      "dct:issued": "2025-08-15",
+      "dct:modified": "2025-08-15",
+      "dct:references": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=5964f34b-90d8-400a-bbc3-d1ca36e7d8a2"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork?uuid=5964f34b-90d8-400a-bbc3-d1ca36e7d8a2"
+        }
+      ],
+      "foaf:primaryTopic": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/ICT_ML_AD4GD"
+      }
+    }
+  ]
+}

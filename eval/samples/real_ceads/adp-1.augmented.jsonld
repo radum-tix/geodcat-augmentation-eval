@@ -1,0 +1,120 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "stac": "https://stacspec.org/terms/",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "adms": "http://www.w3.org/ns/adms#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "prov": "http://www.w3.org/ns/prov#",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#",
+      "dct": "http://purl.org/dc/terms/"
+    },
+    {
+      "@base": "https://ceads-public-dashboard-ceads-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/ceads_adp-1",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "YWRwLWNkLTE=:YWRwLTE=:ZWVjNjM4ODMtNzlmOS00NmI0LWIwYTktYzA0NzI5MWNiMmVl",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": [],
+        "odrl:assigner": "did:web:ceads-public-identity-hub-ceads-data-space.apps.bst2.paas.psnc.pl:AgroData-Polska"
+      },
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/ceads_adp-1#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/ceads_adp-1.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "1.0",
+      "edc:name": "Polish Farm Soil Monitoring",
+      "edc:metadata": {
+        "dct:title": "Polish Farm Soil Monitoring",
+        "dct:description": "Soil moisture and temperature observations from agricultural sensors in Poland.",
+        "dct:spatial": [
+          {
+            "@type": "dct:Location",
+            "dcat:bbox": {
+              "@type": "gsp:wktLiteral",
+              "@value": "POLYGON((14.12 49.00, 14.12 54.84, 24.15 54.84, 24.15 49.00, 14.12 49.00))"
+            }
+          },
+          {
+            "@id": "https://www.geonames.org/798544/",
+            "@type": "dct:Location",
+            "skos:prefLabel": "Poland"
+          }
+        ],
+        "dcat:keyword": [
+          "agriculture",
+          "soil moisture",
+          "Poland"
+        ]
+      },
+      "edc:proxyQueryParams": "true",
+      "edc:id": "adp-1",
+      "edc:contenttype": "application/json",
+      "edc:baseUrlDownloadable": "true",
+      "dct:identifier": "ceads_adp-1",
+      "dct:title": "Untitled Dataset — Instance Segmentation",
+      "dct:description": "Instance segmentation annotations produced by Timeworx.io from client-provided source data.",
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dcat:keyword": [
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "prov:wasDerivedFrom": {
+        "@id": "adp-1"
+      }
+    }
+  ]
+}

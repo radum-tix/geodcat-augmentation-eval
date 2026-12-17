@@ -1,0 +1,237 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "gdds-095cd75e-7ee8-4c7a-b0fa-d97ab624e89c",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "dWMxMC1vcGVuLXBvbGljeS1nZGRzLTA5NWNkNzVlLTdlZTgtNGM3YS1iMGZhLWQ5N2FiNjI0ZTg5Yw==:Z2Rkcy0wOTVjZDc1ZS03ZWU4LTRjN2EtYjBmYS1kOTdhYjYyNGU4OWM=:Y2U5YTQ4ZDYtYTMxMi00Y2IzLTgwNjUtODU4ODRmMzc4ZGUw",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PULL"
+          },
+          "dcat:accessService": {
+            "@id": "590ad6e8-6c59-42cb-8a5f-a746ee48ec54",
+            "@type": "dcat:DataService"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PUSH"
+          },
+          "dcat:accessService": {
+            "@id": "7be22fee-f4f4-4ed9-8256-49d321cbbede",
+            "@type": "dcat:DataService"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "1.0",
+      "edc:name": "GMOS in-situ: Kodaikanal (India)",
+      "edc:metadata": {
+        "dcat:landingPage": {
+          "@id": "http://gs-service-production.geodab.eu/gs-service/services/essi/view/sage/geodcat/dataset/095cd75e-7ee8-4c7a-b0fa-d97ab624e89c"
+        },
+        "dcat:keyword": "GMOS in-situ ACT",
+        "dct:accessRights": "intellectualPropertyRights",
+        "@type": "dcat:Dataset",
+        "dct:identifier": "gdds-095cd75e-7ee8-4c7a-b0fa-d97ab624e89c",
+        "dcat:distribution": [
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "OGC:WMS-1.3.0-http-get-capabilities",
+            "dct:title": "GMOS:KOD"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "OGC:WFS",
+            "dct:title": "GMOS:KOD"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=text/xml; subtype=gml/3.1.1"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "text/xml; subtype=gml/3.1.1",
+            "dct:title": "GMOS:KOD (text/xml; subtype=gml/3.1.1)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=GML2"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "GML2",
+            "dct:title": "GMOS:KOD (GML2)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=KML"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "KML",
+            "dct:title": "GMOS:KOD (KML)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=SHAPE-ZIP"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "SHAPE-ZIP",
+            "dct:title": "GMOS:KOD (SHAPE-ZIP)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=application/gml+xml; version=3.2"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "application/gml+xml; version=3.2",
+            "dct:title": "GMOS:KOD (application/gml+xml; version=3.2)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=application/json"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "application/json",
+            "dct:title": "GMOS:KOD (application/json)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=application/vnd.google-earth.kml xml"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "application/vnd.google-earth.kml xml",
+            "dct:title": "GMOS:KOD (application/vnd.google-earth.kml xml)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=application/vnd.google-earth.kml+xml"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "application/vnd.google-earth.kml+xml",
+            "dct:title": "GMOS:KOD (application/vnd.google-earth.kml+xml)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=csv"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "csv",
+            "dct:title": "GMOS:KOD (csv)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=gml3"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "gml3",
+            "dct:title": "GMOS:KOD (gml3)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=gml32"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "gml32",
+            "dct:title": "GMOS:KOD (gml32)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=json"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "json",
+            "dct:title": "GMOS:KOD (json)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=text/csv"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "text/csv",
+            "dct:title": "GMOS:KOD (text/csv)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=text/xml; subtype=gml/2.1.2"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "text/xml; subtype=gml/2.1.2",
+            "dct:title": "GMOS:KOD (text/xml; subtype=gml/2.1.2)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=text/xml; subtype=gml/3.2"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "text/xml; subtype=gml/3.2",
+            "dct:title": "GMOS:KOD (text/xml; subtype=gml/3.2)"
+          }
+        ],
+        "dct:creator": {
+          "foaf:name": "AU-Institute for Ocean Management",
+          "@type": "foaf:Agent"
+        },
+        "dct:description": "Mercury measurements at Kodaikanal (India).//Data are archived inside an indipendent data mart, which include the following fields:\n\nDATASOURCE (text): Identification of the data source (station, campaign, etc.)\nELEV (numeric): Elevation of the measurement [m]\nVALUE (numeric): Value of the variable (see TARGET)\nUOM (text): Unit of measure of the measurement\nTSTAMP WITHOUT TIME ZONE (timestamp): Time Stamp of the measurement [yyyy-mm-dd hh:mm]\nLAT (numeric): Latitude [decimal degrees North, EPSG 4326]\nLON (numeric): Longitude [decimal degrees East, EPSG 4326]\nGMOSORIGIN (text): Name of the GMOS database\nTARGET (text): Observed variable (tgm, rgm, temp, etc.)\nGEOM (Geometry): Geometric characteristics of the point (coordinates and EPSG)\nID (integer): Sequential universally unique identifier \nGMOS_DATASET (text): Name of the downloaded file",
+        "dcat:theme": [
+          "environment",
+          "atmospheric mercury monitoring stations",
+          "total gaseous mercury"
+        ],
+        "@id": "http://gs-service-production.geodab.eu/gs-service/services/essi/view/sage/geodcat/dataset/095cd75e-7ee8-4c7a-b0fa-d97ab624e89c",
+        "dct:conformsTo": {
+          "@id": "http://data.europa.eu/930/"
+        },
+        "dct:title": "GMOS in-situ: Kodaikanal (India)"
+      },
+      "edc:proxyQueryParams": "true",
+      "edc:id": "gdds-095cd75e-7ee8-4c7a-b0fa-d97ab624e89c",
+      "edc:contenttype": "application/octet-stream",
+      "edc:baseUrl": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:KOD&outputFormat=text/csv",
+      "edc:baseUrlDownloadable": "true"
+    }
+  ]
+}

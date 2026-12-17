@@ -1,0 +1,116 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/sage_madrid",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "TWFkcmlk:TWFkcmlk:YjAxYjcyMzktMmJkNS00Y2NiLWFlMTQtODMzNmY4ZjNiY2M5",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": [],
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/sage_madrid#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/sage_madrid.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ],
+      "edc:proxyPath": "false",
+      "edc:version": "1.0",
+      "edc:name": "Madrid",
+      "edc:metadata": {
+        "dct:identifier": "MAD1",
+        "dct:title": "Madrid2026",
+        "dct:description": "Madrid",
+        "dct:temporal": {
+          "@type": "dct:PeriodOfTime",
+          "dcat:startDate": "2026-10-29",
+          "dcat:endDate": "2026-10-29"
+        },
+        "dcat:spatialResolutionInMeters": 10,
+        "dcat:temporalResolution": "PT1M",
+        "dct:spatial": {
+          "@type": "dct:Location",
+          "dcat:bbox": {
+            "@type": "gsp:wktLiteral",
+            "@value": "POLYGON(( -3.8891 40.3120, -3.8891 40.6437, -3.5180 40.6437, -3.5180 40.3120, -3.8891 40.3120 ))"
+          }
+        },
+        "dcat:keyword": [
+          "Maps",
+          "City"
+        ]
+      },
+      "edc:proxyQueryParams": "false",
+      "edc:id": "Madrid",
+      "edc:contenttype": "application/octet-stream",
+      "edc:baseUrl": "https//www.example.com",
+      "edc:baseUrlDownloadable": "true",
+      "dct:identifier": "sage_madrid",
+      "dct:title": "Untitled Dataset — Instance Segmentation",
+      "dct:description": "Instance segmentation annotations produced by Timeworx.io from client-provided source data.",
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dcat:keyword": [
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "prov:wasDerivedFrom": {
+        "@id": "Madrid"
+      }
+    }
+  ]
+}

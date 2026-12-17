@@ -1,0 +1,68 @@
+{
+  "@id": "Madrid",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "TWFkcmlk:TWFkcmlk:YjAxYjcyMzktMmJkNS00Y2NiLWFlMTQtODMzNmY4ZjNiY2M5",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": [],
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "9c4f660c-5b5c-41d9-8117-18568b94a2e8",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "4aad1b39-62d5-4572-920b-1a492dad95b8",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "false",
+  "edc:version": "1.0",
+  "edc:name": "Madrid",
+  "edc:metadata": {
+    "dct:identifier": "MAD1",
+    "dct:title": "Madrid2026",
+    "dct:description": "Madrid",
+    "dct:temporal": {
+      "@type": "dct:PeriodOfTime",
+      "dcat:startDate": "2026-10-29",
+      "dcat:endDate": "2026-10-29"
+    },
+    "dcat:spatialResolutionInMeters": 10,
+    "dcat:temporalResolution": "PT1M",
+    "dct:spatial": {
+      "@type": "dct:Location",
+      "dcat:bbox": {
+        "@type": "gsp:wktLiteral",
+        "@value": "POLYGON(( -3.8891 40.3120, -3.8891 40.6437, -3.5180 40.6437, -3.5180 40.3120, -3.8891 40.3120 ))"
+      }
+    },
+    "dcat:keyword": [
+      "Maps",
+      "City"
+    ]
+  },
+  "edc:proxyQueryParams": "false",
+  "edc:id": "Madrid",
+  "edc:contenttype": "application/octet-stream",
+  "edc:baseUrl": "https//www.example.com",
+  "edc:baseUrlDownloadable": "true"
+}

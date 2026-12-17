@@ -1,0 +1,104 @@
+{
+  "@context": {
+    "bna": "http://data.europa.eu/bna/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "pontus-x": "https://pontus-x/vocab/",
+    "r5r": "http://data.europa.eu/r5r/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "urn:did:ope:5bb777e9838312a9951d43b20bdb90292da836b8ed4240df10c220629b7944a0",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@id": "urn:062f73513ddf257cc4fb294139aa473315b2a8ea5f70c50fcc017841c3e1c0fe",
+        "@type": "dcat:Distribution",
+        "dcat:accessURL": {
+          "@id": "https://ocean-node.agrospai.udl.cat",
+          "@type": "rdfs:Resource"
+        },
+        "dct:title": "GENCAT-LIVESTOCK-FARMS",
+        "foaf:page": {
+          "@id": "https://ocean-node.agrospai.udl.cat",
+          "@type": [
+            "foaf:Document",
+            "rdfs:Resource"
+          ]
+        }
+      },
+      "dcat:keyword": [
+        "livestock",
+        "farm",
+        "registry",
+        "opendata",
+        "gencat",
+        "agrospai"
+      ],
+      "dct:accessRights": {
+        "@type": "dct:RightsStatement",
+        "pontus-x:allow": {
+          "@type": "pontus-x:Address",
+          "pontus-x:values": {
+            "pontus-x:address": "*"
+          }
+        },
+        "pontus-x:match_deny": "any"
+      },
+      "dct:creator": {
+        "@type": "foaf:Agent",
+        "foaf:name": "Generalitat de Catalunya (Department of Agriculture, Livestock, Fisheries and Food)"
+      },
+      "dct:description": {
+        "@language": "en",
+        "@value": "This dataset provides access to the [Registry of Livestock Farms of Catalonia](https://agricultura.gencat.cat/ca/serveis/registres-oficials/ramaderia-sanitat-animal/registre-explotacions-ramaderes/), provided by the Department of Agriculture, Livestock, Fisheries and Food of the Generalitat de Catalunya. It includes beekeepers, poultry, pigs, bovines, sheep and goat, equines, other productive species and centers for the collection of genetic material.\n\nThe Register of Livestock Farms is an administrative register in which all livestock farms located in Catalonia must be registered , and contains data related to the activity or activities carried out on the farm as well as data on maximum capacity broken down by species. Registration in the Register is a prerequisite for starting livestock farming activities, as well as for issuing documents related to the farm, and for obtaining aid .\n\nFarms must have a single registration number  (known as the REGA code) that guarantees their unique identification, which has the following structure:\n\n* ES + two digits of the region + three digits that identify the municipality + seven digits that identify the farm within the municipality\n\nThe information can be retrieved for a particular farm based on its unique identifier based on the REGA codes:\n\n* Parameter: REGA Code\n  * Example: ES250010030750\n\nSample output, which is a JSON object with the farm information:\n\n```json\n[\n  {\n    \"marca_oficial\": \"0010AA\",\n    \"codi_rega\": \"ES250010030750\",\n    \"estat_explotaci_\": \"Activa\",\n    \"data_canvi_estat_explotaci_\": \"1997-01-21T00:00:00.000\",\n    \"nom_explotaci\": \"CASA JULIU - JORDI GASA\",\n    \"adre_a_explotaci\": \"MASIA JULIU\",\n    \"cp\": \"25651\",\n    \"servei_territorial\": \"Alt Pirineu\",\n    \"demarcaci_territorial\": \"Lleida\",\n    \"comarca\": \"Pallars Jussà\",\n    \"municipi\": \"Abella de la Conca\",\n    \"coor_x\": \"34061410\",\n    \"coor_y\": \"466739998\",\n    \"latitud\": \"42.0º 8.0' 33.0498''\",\n    \"longitud\": \"1.0º 4.0' 16.269''\",\n    \"tipus_explotaci\": \"Producció i reproducció\",\n    \"esp_cie\": \"Boví\",\n    \"subesp_cie\": \"Boví\",\n    \"tipus_subexplitaci_\": \"Producció i reproducció\",\n    \"estat_subexplotaci_\": \"Activa\",\n    \"data_canvi_estat_subexplotaci_\": \"2021-04-07T00:00:00.000\",\n    \"classificaci_zoot_cnica\": \"Reproducció per a producció de carn\",\n    \"data_classificaci_zoot_cnica\": \"16/06/2021\",\n    \"autoconsum\": \"No\",\n    \"sistema_productiu\": \"Extensiu\",\n    \"criteri_de_sostenibilitat\": \"Convencional\",\n    \"petita_capacitat\": \"Si\",\n    \"capacitat_productiva\": \"Grup I\",\n    \"cap_ponedores\": \"0\",\n    \"cap_femelles\": \"0\",\n    \"capacitat_altres_femelles\": \"6\",\n    \"cap_mascles\": \"1\",\n    \"cap_cria\": \"0\",\n    \"capacitat_animals_1_any\": \"0\",\n    \"cap_reposici\": \"0\",\n    \"capacitat_braves_24\": \"0\",\n    \"capacitat_animals_1_any_i_2_anys\": \"0\",\n    \"cap_engreix\": \"0\",\n    \"cap_recria\": \"0\",\n    \"capacitat_transici\": \"0\",\n    \"cap_estant\": \"0\",\n    \"cap_transhumant\": \"0\",\n    \"capacitat_an_6m_no_repr\": \"0\",\n    \"caps_ous\": \"0\",\n    \"cap_n_m_total_animals\": \"0\",\n    \"total_cap_ponedores\": \"0\",\n    \"total_ub\": \"580\",\n    \"data_actualitzaci_capacitat\": \"2021-10-04T00:00:00.000\"\n  }\n]\n```\n\n"
+      },
+      "dct:issued": {
+        "@type": "xsd:dateTime",
+        "@value": "2026-11-07T16:18:49Z"
+      },
+      "dct:modified": {
+        "@type": "xsd:dateTime",
+        "@value": "2026-12-11T22:10:29.962Z"
+      },
+      "dct:spatial": {
+        "@type": [
+          "dct:Location",
+          "skos:Concept"
+        ],
+        "dcat:bbox": {
+          "@type": "geo:wktLiteral",
+          "@value": "POLYGON((0.1594133 40.5229822,3.3222508 40.5229822,3.3222508 42.861442,0.1594133 42.861442,0.1594133 40.5229822))"
+        },
+        "skos:prefLabel": "Cataluña, España"
+      },
+      "dct:title": "Catalonia livestock farms registry",
+      "pontus-x:providedBy": "Generalitat de Catalunya (Department of Agriculture, Livestock, Fisheries and Food)",
+      "pontus-x:services": {
+        "@id": "urn:5680597effbb36ceffa24cff3dcb0605f5ac1af9fa1bf8c9c0ab984d2a51e035",
+        "@type": "dcat:DataService",
+        "dcat:contactPoint": {
+          "@type": "vcard:Kind",
+          "vcard:fn": "Generalitat de Catalunya (Department of Agriculture, Livestock, Fisheries and Food)"
+        },
+        "dcat:endpointURL": {
+          "@id": "https://ocean-node.agrospai.udl.cat"
+        },
+        "dct:title": "GENCAT-LIVESTOCK-FARMS",
+        "foaf:page": {
+          "@id": "https://ocean-node.agrospai.udl.cat",
+          "@type": [
+            "foaf:Document",
+            "rdfs:Resource"
+          ]
+        }
+      }
+    }
+  ]
+}

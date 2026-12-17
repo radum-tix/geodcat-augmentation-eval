@@ -1,0 +1,50 @@
+{
+  "@id": "krzysztof-profile-picture-1-test",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "cHJvZmlsZS1waWN0dXJlLTEtZGVm:a3J6eXN6dG9mLXByb2ZpbGUtcGljdHVyZS0xLXRlc3Q=:ZWI0MTcwZDAtYjg4ZC00MTNmLWJhMWYtMDY3OTZmYzBlYWNi",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "9d3a97d1-5aa8-48ae-bf19-58ab4bc9cc0a",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "5fc9ea95-5b2b-467d-ad27-ddfa1fe46339",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "false",
+  "edc:version": "1.0",
+  "edc:name": "Profile Picture for Tests",
+  "dct:title": "Profile Picture for Tests",
+  "edc:proxyQueryParams": "false",
+  "edc:id": "krzysztof-profile-picture-1-test",
+  "edc:test": "test1",
+  "edc:contenttype": "image/png",
+  "edc:baseUrlDownloadable": "true"
+}

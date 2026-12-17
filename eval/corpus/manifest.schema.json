@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/radum-tix/geodcat-augmentation-eval/eval/results/schemas/manifest.schema.json",
+  "title": "Corpus manifest row",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Stable record identifier; the join key for every results CSV."
+    },
+    "path": {
+      "type": "string",
+      "pattern": "^eval/corpus/",
+      "description": "Repo-relative path to the record file."
+    },
+    "origin": {
+      "enum": [
+        "real",
+        "synthetic"
+      ],
+      "description": "Harvested from a live catalogue, or generated here."
+    },
+    "source": {
+      "enum": [
+        "catalogue.grumets.cat",
+        "ceads-data-space.apps.bst2.paas.psnc.pl",
+        "data.europa.eu",
+        "dcat.agrospai.udl.cat",
+        "sage-data-space.apps.bst2.paas.psnc.pl",
+        "synthetic"
+      ],
+      "description": "Catalogue host, or 'synthetic'. The only aggregation key; results are never pooled across these."
+    },
+    "richness_tier": {
+      "enum": [
+        "minimal",
+        "partial",
+        "rich"
+      ],
+      "description": "How much metadata the input carries. Not a quality filter."
+    },
+    "expected_path": {
+      "enum": [
+        "ai_ready",
+        "legacy"
+      ],
+      "description": "Which augmentation path the record exercises."
+    },
+    "known_input_issues": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Defects observed at harvest, ';'-separated. Carries four machine-read markers. 'none observed' where nothing was detected. Absence tokens: none observed, none stated, not applicable, not found.",
+      "$comment": "An empty string is invalid here; absence is written as a token."
+    },
+    "source_url": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Retrieval URL, or a repo-relative path for synthetic records derived from a fixture. 'not applicable' for generated records with no retrieval source. Absence tokens: none observed, none stated, not applicable, not found.",
+      "$comment": "An empty string is invalid here; absence is written as a token."
+    },
+    "retrieved_at": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Retrieval time, ISO 8601 with UTC offset. 'not applicable' for generated records, which were never retrieved. Absence tokens: none observed, none stated, not applicable, not found.",
+      "$comment": "An empty string is invalid here; absence is written as a token."
+    }
+  },
+  "required": [
+    "id",
+    "path",
+    "origin",
+    "source",
+    "richness_tier",
+    "expected_path",
+    "known_input_issues",
+    "source_url",
+    "retrieved_at"
+  ],
+  "additionalProperties": false,
+  "description": "One harvested or generated record. See eval/corpus/manifest.dictionary.md."
+}

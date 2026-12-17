@@ -1,0 +1,74 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xslUtils="java:org.fao.geonet.util.XslUtil" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:void="http://www.w3.org/TR/void/" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dct="http://purl.org/dc/terms/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+      <dcat:CatalogRecord rdf:about="https://catalogue.grumets.cat/geonetwork/metadata/7cd1ddb0-80d2-4632-bac3-ecc635bd2209">
+        <foaf:primaryTopic rdf:resource="https://catalogue.grumets.cat/geonetwork/resource/7cd1ddb0-80d2-4632-bac3-ecc635bd2209" />
+        <dct:issued>2026-01-16</dct:issued>
+        <dct:modified>2026-01-16</dct:modified>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=7cd1ddb0-80d2-4632-bac3-ecc635bd2209">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>application/xml</rdf:value>
+                <rdfs:label>XML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork?uuid=7cd1ddb0-80d2-4632-bac3-ecc635bd2209">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>text/html</rdf:value>
+                <rdfs:label>HTML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+      </dcat:CatalogRecord>
+      <dcat:Dataset rdf:about="https://catalogue.grumets.cat/geonetwork/resource/7cd1ddb0-80d2-4632-bac3-ecc635bd2209">
+        <dct:identifier>7cd1ddb0-80d2-4632-bac3-ecc635bd2209</dct:identifier>
+        <dct:title>Sensor.Community Air Quality Data</dct:title>
+        <dct:abstract>Sensor.Community is an open source citizen science project collecting various types of environment information.
+
+Useful links
+Main landing page: https://sensor.community/
+User community forum: https://forum.sensor.community/ 
+Sensor.Community Data License: https://opendatacommons.org/licenses/dbcl/1-0/
+Official API documentation: https://github.com/opendata-stuttgart/meta/wiki/EN-APIs
+Unofficial documentation: https://api-sensor-community.bessarabov.com/ 
+
+
+Measurement Types
+Meteorological data:
+Air temperature (in °C), 
+Air pressure (in Pa),
+Relative humidity (in %), 
+Air quality data: 
+Particulate matter:  PM1, PM2.5, PM10 (in µg/m3), 
+nitrogen oxides: NO, NO2 (tbd),
+Noise measurements.
+
+
+
+Data Sources:
+Daily CSV files broken down by sensor can be downloaded from https://archive.sensor.community.
+Monthly bundled csv files are also available from https://archive.sensor.community/csv_per_month/
+Grafana API - InfluxDB, query real-time data:
+https://api-rrd.madavi.de:3000/grafana/api/datasources/proxy/uid/hoUeJn4Gz/query 
+Location data stored as 9-character precision geohash</dct:abstract>
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/climatologyMeteorologyAtmosphere" />
+        <foaf:thumbnail rdf:resource="https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/7cd1ddb0-80d2-4632-bac3-ecc635bd2209/attachments/Screenshot%202023-10-26%20at%2010.21.23.png" />
+        <dct:spatial>
+          <ogc:Polygon xmlns:ogc="http://www.opengis.net/rdf#">
+            <ogc:asWKT rdf:datatype="http://www.opengis.net/rdf#WKTLiteral">&lt;http://www.opengis.net/def/crs/OGC/1.3/CRS84&gt;
+            Polygon((-180.00 -90.00, -180.00 90.00, 180.00 90.00, 180.00 -90.00, -180.00 -90.00))</ogc:asWKT>
+          </ogc:Polygon>
+        </dct:spatial>
+        <dct:issued>2015-09-25</dct:issued>
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/Sensor.Community" />
+        <dct:accrualPeriodicity>daily</dct:accrualPeriodicity>
+        <dct:language>eng</dct:language>
+        <dcat:distribution rdf:resource="https://sensor.community/en/" />
+        <dcat:dataQuality />
+      </dcat:Dataset>
+    </rdf:RDF>

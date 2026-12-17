@@ -1,0 +1,113 @@
+{
+  "@id": "gdds-10d894e9-4c1b-4552-87ce-2cae9fe9c683",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "dWMxMC1vcGVuLXBvbGljeS1nZGRzLTEwZDg5NGU5LTRjMWItNDU1Mi04N2NlLTJjYWU5ZmU5YzY4Mw==:Z2Rkcy0xMGQ4OTRlOS00YzFiLTQ1NTItODdjZS0yY2FlOWZlOWM2ODM=:MGM5NDM3NzMtZTQ3Yy00YTlhLWEzYTktN2VlYWFkNDBkN2Iy",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "b2a7481c-5056-4eae-bd0e-530cf4b9f2d7",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "92c72e05-31b9-4925-82e0-3c05a5282118",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "1.0",
+  "edc:name": "GMOS in-situ: Dome-Concordia (Antarctica)",
+  "edc:metadata": {
+    "dct:issued": "2023-10-10",
+    "dcat:landingPage": {
+      "@id": "http://gs-service-production.geodab.eu/gs-service/services/essi/view/sage/geodcat/dataset/10d894e9-4c1b-4552-87ce-2cae9fe9c683"
+    },
+    "dcat:keyword": "GMOS in-situ ACT",
+    "dct:spatial": {
+      "@type": "dct:Location",
+      "dcat:bbox": {
+        "@value": "POLYGON ((123.34885299999999 -75.101802, 123.349053 -75.101802, 123.349053 -75.101602, 123.34885299999999 -75.101602, 123.34885299999999 -75.101802))",
+        "@type": "gsp:wktLiteral"
+      }
+    },
+    "dct:accessRights": "intellectualPropertyRights",
+    "@type": "dcat:Dataset",
+    "dct:identifier": "gdds-10d894e9-4c1b-4552-87ce-2cae9fe9c683",
+    "dcat:distribution": [
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "OGC:WMS-1.3.0-http-get-capabilities",
+        "dct:title": "GMOS:DOC"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://gmos.aeris-data.fr/"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "WWW:LINK-1.0-http--link",
+        "dct:title": "Atmospheric Mercury Data Repository in France"
+      },
+      {
+        "dcat:downloadURL": {
+          "@id": "https://sdi.iia.cnr.it/gos4mcat/srv/api/records/10d894e9-4c1b-4552-87ce-2cae9fe9c683/attachments/data.zip"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "WWW:DOWNLOAD-1.0-http--download",
+        "dct:title": "data.zip"
+      }
+    ],
+    "dct:creator": [
+      {
+        "foaf:name": "Univ Grenoble Alpes - Institute of environmental geosciences (UGA-IGE)",
+        "@type": "foaf:Agent"
+      },
+      {
+        "foaf:name": "CNR-Institute of Atmospheric Pollution Research",
+        "@type": "foaf:Agent"
+      }
+    ],
+    "dct:description": "L2 time series of Tekran ambient mercury vapor analyzer (model 2537A/B) from 2012 to now, performed at the French/Italian Concordia district station (Antarctica) located on the Antarctic plateau, 1100 km away from the nearest coast of East Antarctica. Instrumentation dedicated to the study of atmospheric mercury is now located in Concordia ATMOS shelter dedicated to atmospheric measurements. Instrumentation configuration and parameters were different from 2012 to 2015 (see details in associated paper).//Data are archived inside an indipendent data mart, which include the following fields:\n\nDATASOURCE (text): Identification of the data source (station, campaign, etc.)\nELEV (numeric): Elevation of the measurement [m]\nVALUE (numeric): Value of the variable (see TARGET)\nUOM (text): Unit of measure of the measurement\nTSTAMP WITHOUT TIME ZONE (timestamp): Time Stamp of the measurement [yyyy-mm-dd hh:mm]\nLAT (numeric): Latitude [decimal degrees North, EPSG 4326]\nLON (numeric): Longitude [decimal degrees East, EPSG 4326]\nGMOSORIGIN (text): Name of the GMOS database\nTARGET (text): Observed variable (tgm, rgm, temp, etc.)\nGEOM (Geometry): Geometric characteristics of the point (coordinates and EPSG)\nID (integer): Sequential universally unique identifier \nGMOS_DATASET (text): Name of the downloaded file",
+    "dcat:theme": [
+      "environment",
+      "atmospheric mercury monitoring stations",
+      "total gaseous mercury"
+    ],
+    "@id": "http://gs-service-production.geodab.eu/gs-service/services/essi/view/sage/geodcat/dataset/10d894e9-4c1b-4552-87ce-2cae9fe9c683",
+    "dct:conformsTo": {
+      "@id": "http://data.europa.eu/930/"
+    },
+    "dct:title": "GMOS in-situ: Dome-Concordia (Antarctica)"
+  },
+  "edc:proxyQueryParams": "true",
+  "edc:id": "gdds-10d894e9-4c1b-4552-87ce-2cae9fe9c683",
+  "edc:contenttype": "application/octet-stream",
+  "edc:baseUrl": "https://sdi.iia.cnr.it/gos4mcat/srv/api/records/10d894e9-4c1b-4552-87ce-2cae9fe9c683/attachments/data.zip",
+  "edc:baseUrlDownloadable": "true"
+}

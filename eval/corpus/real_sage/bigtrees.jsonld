@@ -1,0 +1,111 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "BigTrees",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "Y2RfQmlnVHJlZXM=:QmlnVHJlZXM=:NWQ0NjY4NDctMDlhOC00MjIzLTg0Y2EtNDA3MjFmNWVhMDJi",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PULL"
+          },
+          "dcat:accessService": {
+            "@id": "f304ac04-48ae-459b-924c-e0053f00a752",
+            "@type": "dcat:DataService"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PUSH"
+          },
+          "dcat:accessService": {
+            "@id": "cdc8d5f2-182d-4ee4-ac7f-d2dcab265358",
+            "@type": "dcat:DataService"
+          }
+        }
+      ],
+      "dct:license": "https://creativecommons.org/licenses/by/4.0/",
+      "dcat:temporalResolution": "P1Y",
+      "edc:proxyPath": "false",
+      "dcat:keyword": [
+        "tree",
+        "interest"
+      ],
+      "edc:version": "1.0",
+      "prov:wasGeneratedBy": {
+        "@type": "prov:Activity",
+        "http://www.w3.org/2000/01/rdf-schema#label": "Transformation from CSV"
+      },
+      "dct:identifier": "arbmon",
+      "edc:name": "Trees consodered",
+      "prov:wasDerivedFrom": {
+        "@id": "https://mediambient.gencat.cat/ca/05_ambits_dactuacio/patrimoni_natural/arbres-monumentals/"
+      },
+      "dct:description": "Tres of local, county or monumental interes",
+      "dct:spatial": {
+        "@type": "dct:Location",
+        "dcat:bbox": {
+          "@type": "gsp:wktLiteral",
+          "@value": "POLYGON(( -3 40, -3 45, 10 45, 10 40, -3 40 ))"
+        }
+      },
+      "edc:baseUrlDownloadable": "true",
+      "dct:provenance": {
+        "@type": "dct:ProvenanceStatement",
+        "http://www.w3.org/2000/01/rdf-schema#label": "Transformation from a CSV table"
+      },
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "http://www.w3.org/2000/01/rdf-schema#label": "GenCat"
+      },
+      "dct:title": "Trees consodered",
+      "edc:proxyQueryParams": "false",
+      "edc:id": "BigTrees",
+      "dcat:spatialResolutionInMeters": 2000.0,
+      "edc:contenttype": "application/octet-stream",
+      "dct:temporal": {
+        "@type": "dct:PeriodOfTime",
+        "dcat:startDate": "2000-01-01",
+        "dcat:endDate": "2001-01-01"
+      }
+    }
+  ]
+}

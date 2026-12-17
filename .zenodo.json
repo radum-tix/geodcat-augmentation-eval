@@ -1,0 +1,103 @@
+{
+  "upload_type": "software",
+  "title": "GeoDCAT-AP augmentation evaluation framework and corpus",
+  "description": "<p>Reproducible evaluation framework and corpus for measuring\nGeoDCAT-AP 3.0 / SHACL conformance, zero-loss metadata augmentation, MS\nCOCO toolchain compatibility and sidecar overhead in a Data Space\nmetadata augmentation pipeline. This is the artifact for the paper\n&ldquo;Preserving Catalog Semantics and Provenance across Computer Vision Pipelines in Agricultural Data Spaces&rdquo;.</p>\n\n<p><strong>Licensing is not uniform across this deposit, and Zenodo&rsquo;s\nsingle licence field cannot express that.</strong> The field below states\n<code>Apache-2.0</code>, which is correct for the code and for nothing\nelse. Per artefact:</p>\n<ul>\n  <li><code>Apache-2.0</code> &mdash; the code.</li>\n  <li><code>CC-BY-4.0</code> &mdash; our own data contributions: the\n      selection, the conversions, the result tables and the synthetic\n      fixtures.</li>\n  <li><code>CC0-1.0</code> &mdash; the descriptive metadata we authored,\n      which is the corpus manifest. Metadata is licensed separately\n      from, and more openly than, the material it describes, so a\n      catalogue can harvest it without reasoning about terms.</li>\n  <li><strong>No licence is asserted</strong> over the harvested\n      third-party records under <code>eval/corpus/</code>. They are\n      redistributed with the consent of their operators where consent\n      was sought, and they are not ours to license. The per-source\n      position, and a contact for removal, is in <code>NOTICE</code>.</li>\n  <li>Vendored third-party material keeps its upstream licence,\n      including <code>EUPL-1.2</code>.</li>\n</ul>\n<p>Read <code>LICENSE-DATA</code> and <code>NOTICE</code> before reusing\nany of the data. One further carve-out: the maize worked example derives\nfrom a <code>CC-BY-NC-4.0</code> asset, so parts of it are outside the\nCC-BY-4.0 grant.</p>\n\n<p><strong>Corpus: 171 metadata records</strong> across\n6 sources.</p>\n<ul>\n    <li><strong>50</strong> &mdash; the EU Open Data Portal</li>\n    <li><strong>50</strong> &mdash; the SAGE federated catalogue (Eclipse Dataspace Connector, PSNC)</li>\n    <li><strong>40</strong> &mdash; the AD4GD catalogue (GeoNetwork, CREAF)</li>\n    <li><strong>12</strong> &mdash; the CEADS federated catalogue (Eclipse Dataspace Connector, PSNC)</li>\n    <li><strong>10</strong> &mdash; synthetic stress-test variants authored for this evaluation</li>\n    <li><strong>9</strong> &mdash; the AgrospAI DCAT proxy (Universitat de Lleida)</li>\n</ul>\n\n<p>Each source is an <strong>observation of a catalogue rather than a\nsample of it</strong>, so no conformance figure here generalises to the\ncatalogue it came from, let alone beyond it. Conformance is reported\nper source and <strong>never pooled</strong>.\n<code>eval/README.md</code> states the limits of what the CEADS and SAGE\nfigures can support.</p>\n\n<p><strong>Also included:</strong> vendored GeoDCAT-AP 3.0 SHACL shapes,\npinned by upstream URL and SHA-256; four experiment runners (E1&ndash;E4);\na corpus-hygiene gate; per-run provenance records giving the command,\ncommit, environment and input and output hashes for every committed\ntable; a data dictionary for every result CSV and a JSON Schema for the\n12 of the 24 that declare one; and the pre-computed tables behind the\npaper&rsquo;s evaluation section.</p>\n\n<p><strong>Reproducing it:</strong> <code>make verify</code> runs six\ngates, one of which re-runs the deterministic experiments and\nbyte-compares the result against what is committed.\n<code>REPRODUCIBILITY.md</code> states what each gate proves, what\n&ldquo;the same&rdquo; means for each experiment, and what cannot be\nreproduced from this deposit at all. The committed results were produced under Python 3.11.7 (CPython) on macOS-26.7.3-arm64-arm-64bit.</p>\n\n<p><strong>Self-assessment:</strong> <code>FAIR-ASSESSMENT.md</code>\nassesses this artifact against all fifteen FAIR sub-principles and\nagainst FAIR4RS, with evidence for each verdict, and reports no\nscore. <code>DECISIONS.md</code> records the decisions taken\nand what else was defensible at each.</p>\n\n<p><strong>If this record is ever withdrawn</strong>, Zenodo replaces it\nwith a tombstone page stating the reason, and the metadata and files are\npreserved rather than deleted. We will not request deletion of a\npublished version; a correction is published as a new version under the\nsame concept DOI, and <code>CHANGELOG.md</code> states whether the\nnumbers remain comparable.</p>",
+  "creators": [
+    {
+      "name": "Marin, Radu-Corneliu",
+      "affiliation": "University POLITEHNICA of Bucharest (UPB)",
+      "orcid": "0009-0003-1918-3791"
+    },
+    {
+      "name": "Gherghina-Pestrea, Alexandru",
+      "affiliation": "University POLITEHNICA of Bucharest (UPB)"
+    },
+    {
+      "name": "Soares, Filipi Miranda",
+      "affiliation": "Mathématiques, Informatique et STatistique pour l’Environnement et l’Agronomie (MISTEA), University of Montpellier, INRAE & Institut Agro",
+      "orcid": "0000-0002-0674-7960"
+    },
+    {
+      "name": "Jonquet, Clément",
+      "affiliation": "Mathématiques, Informatique et STatistique pour l’Environnement et l’Agronomie (MISTEA), University of Montpellier, INRAE & Institut Agro",
+      "orcid": "0000-0002-2404-1582"
+    },
+    {
+      "name": "García, Roberto",
+      "affiliation": "Universitat de Lleida",
+      "orcid": "0000-0003-2207-9605"
+    },
+    {
+      "name": "Palma, Raul",
+      "affiliation": "Poznań Supercomputing and Networking Center (PSNC)",
+      "orcid": "0000-0003-4289-4922"
+    },
+    {
+      "name": "Parkhanovich, Daniel",
+      "affiliation": "Poznań Supercomputing and Networking Center (PSNC)",
+      "orcid": "0009-0006-3434-273X"
+    },
+    {
+      "name": "Świercz, Mateusz",
+      "affiliation": "Poznań Supercomputing and Networking Center (PSNC)",
+      "orcid": "0009-0000-9302-4447"
+    },
+    {
+      "name": "Ciobanu, Radu-Ioan",
+      "affiliation": "University POLITEHNICA of Bucharest (UPB)",
+      "orcid": "0000-0002-4114-1139"
+    }
+  ],
+  "keywords": [
+    "GeoDCAT-AP",
+    "SHACL",
+    "Data Space",
+    "JSON-LD",
+    "COCO",
+    "reproducibility",
+    "evaluation framework"
+  ],
+  "license": "apache-2.0",
+  "access_right": "open",
+  "version": "v2.0.0",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/radum-tix/geodcat-augmentation-eval/tree/v2.0.0",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://data.europa.eu",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://catalogue.grumets.cat",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://ceads-public-dashboard-ceads-data-space.apps.bst2.paas.psnc.pl",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://dcat.agrospai.udl.cat",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    }
+  ],
+  "notes": "The licence field states Apache-2.0, which is correct for the code and not for the harvested corpus. See the description, LICENSE-DATA and NOTICE for the per-artefact position. The relation to the paper is stated in the description rather than as a related identifier, because the paper has no DOI yet; it is added here on acceptance."
+}

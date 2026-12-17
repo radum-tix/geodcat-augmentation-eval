@@ -30,6 +30,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable, Optional
 
+from eval import manifest_sentinels as sentinels
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 BASE_FIXTURE = REPO_ROOT / "tests" / "fixtures" / "input-geodcat.jsonld"
 SYN_DIR = REPO_ROOT / "eval" / "corpus" / "synthetic"
@@ -42,6 +44,10 @@ MANIFEST_COLUMNS = [
     "id",
     "path",
     "origin",
+    # Which catalogue the record came from. `origin` says synthetic-vs-real;
+    # `source` says *which* real catalogue, so E1 can report conformance per
+    # source instead of pooling two harvesters' quirks into one number.
+    "source",
     "richness_tier",
     "expected_path",
     "known_input_issues",
@@ -172,7 +178,7 @@ SYNTHETIC: list[SyntheticEntry] = [
         transform=_identity,
         richness_tier="rich",
         expected_path="ai_ready",
-        known_input_issues="",
+        known_input_issues=sentinels.NONE_OBSERVED,
     ),
     SyntheticEntry(
         id="minimal",
@@ -266,17 +272,20 @@ def build() -> list[dict]:
                 "id": entry.id,
                 "path": str(path.relative_to(REPO_ROOT)),
                 "origin": "synthetic",
+                "source": "synthetic",
                 "richness_tier": entry.richness_tier,
                 "expected_path": entry.expected_path,
                 "known_input_issues": entry.known_input_issues,
                 # Synthetic provenance: GeoDCAT variants derive from the maize
                 # fixture; Legacy raws are invented descriptors, no source.
+                # Absence is written down rather than left blank, so a reader
+                # can tell "does not apply" from "nobody looked".
                 "source_url": (
                     "tests/fixtures/input-geodcat.jsonld"
                     if entry.expected_path == "ai_ready"
-                    else ""
+                    else sentinels.NOT_APPLICABLE
                 ),
-                "retrieved_at": "",
+                "retrieved_at": sentinels.NOT_APPLICABLE,
             }
         )
     return rows

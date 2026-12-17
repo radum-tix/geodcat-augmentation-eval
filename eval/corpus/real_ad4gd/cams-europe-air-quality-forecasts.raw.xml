@@ -1,0 +1,56 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xslUtils="java:org.fao.geonet.util.XslUtil" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:void="http://www.w3.org/TR/void/" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dct="http://purl.org/dc/terms/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+      <dcat:CatalogRecord rdf:about="https://catalogue.grumets.cat/geonetwork/metadata/cams-europe-air-quality-forecasts">
+        <foaf:primaryTopic rdf:resource="https://catalogue.grumets.cat/geonetwork/resource/cams-europe-air-quality-forecasts" />
+        <dct:issued>2025-05-22</dct:issued>
+        <dct:modified>2025-05-22</dct:modified>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=cams-europe-air-quality-forecasts">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>application/xml</rdf:value>
+                <rdfs:label>XML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork?uuid=cams-europe-air-quality-forecasts">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>text/html</rdf:value>
+                <rdfs:label>HTML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+      </dcat:CatalogRecord>
+      <dcat:Dataset rdf:about="https://catalogue.grumets.cat/geonetwork/resource/cams-europe-air-quality-forecasts">
+        <dct:identifier>cams-europe-air-quality-forecasts</dct:identifier>
+        <dct:title>CAMS European air quality forecasts</dct:title>
+        <dct:abstract>This dataset provides daily air quality analyses and forecasts for Europe. 
+CAMS produces specific daily air quality analyses and forecasts for the European
+domain at significantly higher spatial resolution (0.1 degrees, approx. 10km)
+than is available from the global analyses and forecasts. The production is
+based on an ensemble of eleven air quality forecasting systems across Europe. A
+median ensemble is calculated from individual outputs, since ensemble products
+yield on average better performance than the individual model products. The
+spread between the eleven models are used to provide an estimate of the forecast
+uncertainty. The analysis combines model data with observations provided by the
+European Environment Agency (EEA) into a complete and consistent dataset using
+various data assimilation techniques depending upon the air-quality forecasting
+system used. In parallel, air quality forecasts are produced once a day for the
+next four days. Both the analysis and the forecast are available at hourly time
+steps and multiple height levels.
+Note that only nitrogen monoxide, nitrogen dioxide, sulphur dioxide, ozone,
+PM2.5, PM10 and dust are regularly validated against in situ observations, and
+therefore forecasts of all other variables are unvalidated and should be
+considered experimental.</dct:abstract>
+        <dcat:keyword>alder pollen: units: grains m&lt;sup&gt;-3&lt;/sup&gt; ammonia: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" birch pollen: units: grains m&lt;sup&gt;-3&lt;/sup&gt; carbon monoxide: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" formaldehyde: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" glyoxal: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" grass pollen: units: grains m&lt;sup&gt;-3&lt;/sup&gt; mugwort pollen: units: grains m&lt;sup&gt;-3&lt;/sup&gt; nitrogen dioxide: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" nitrogen monoxide: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" non-methane volatile organic compounds vocs : units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" olive pollen: units: grains m&lt;sup&gt;-3&lt;/sup&gt; ozone: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm10 dust: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm10 sea salt dry : units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm10 wildfires: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm2 5 ammonium: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm2 5 nitrate: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm2 5 residential elementary carbon: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm2 5 secondary inorganic aerosol: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm2 5 sulphate: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm2 5 total elementary carbon: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" pm2 5 total organic matter: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" "particulate matter &lt; 10 \xb5m pm10 ": units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" "particulate matter &lt; 2 5 \xb5m pm2 5 ": units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" peroxyacyl nitrates: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;" ragweed pollen: units: grains m&lt;sup&gt;-3&lt;/sup&gt; sulphur dioxide: units: "grib: kg m&lt;sup&gt;-3&lt;/sup&gt; netcdf: \xb5g m&lt;sup&gt;-3&lt;/sup&gt;"</dcat:keyword>
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/climatologyMeteorologyAtmosphere" />
+        <foaf:thumbnail rdf:resource="https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/cams-europe-air-quality-forecasts/attachments/overview_4e21f3b83980b68134ee3b2b792f5f0fdb3132d8c545becbba8cd3d801f66411.webp" />
+        <dct:issued>2020-02-06</dct:issued>
+        <dct:updated>2020-02-06</dct:updated>
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/ECMWF" />
+        <dct:accrualPeriodicity>asNeeded</dct:accrualPeriodicity>
+      </dcat:Dataset>
+    </rdf:RDF>

@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/radum-tix/geodcat-augmentation-eval/eval/results/schemas/e1_violation_delta_by_source.schema.json",
+  "title": "E1 violation delta row (the contribution claim)",
+  "type": "object",
+  "properties": {
+    "source": {
+      "enum": [
+        "catalogue.grumets.cat",
+        "ceads-data-space.apps.bst2.paas.psnc.pl",
+        "data.europa.eu",
+        "dcat.agrospai.udl.cat",
+        "sage-data-space.apps.bst2.paas.psnc.pl",
+        "synthetic"
+      ],
+      "description": "Catalogue host, or 'synthetic'. The only aggregation key; results are never pooled across these."
+    },
+    "n_records_checked": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Rows where both input and output were validated."
+    },
+    "n_records_input_already_violating": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Of those, how many arrived non-conformant."
+    },
+    "n_records_augmenter_added_a_path": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "THE CLAIM UNDER TEST. Expected 0."
+    },
+    "total_paths_added": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Sum of added path occurrences. Expected 0."
+    },
+    "total_paths_removed": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Sum of removed path occurrences. Do NOT read as repair; mixes improvement with intentional distribution replacement."
+    },
+    "paths_added": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "'<IRI> (<n>); ...', descending count then IRI."
+    },
+    "paths_removed": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Same format. Stable ordering, so the file is byte-reproducible."
+    }
+  },
+  "required": [
+    "source",
+    "n_records_checked",
+    "n_records_input_already_violating",
+    "n_records_augmenter_added_a_path",
+    "total_paths_added",
+    "total_paths_removed"
+  ],
+  "additionalProperties": false
+}

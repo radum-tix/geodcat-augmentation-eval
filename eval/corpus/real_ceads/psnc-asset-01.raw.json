@@ -1,0 +1,49 @@
+{
+  "@id": "psnc-asset-01",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "cHNuYy1wb2wtY2QtMDE=:cHNuYy1hc3NldC0wMQ==:MjU3M2VmMzItZjM4MS00NmVmLWE4NGUtMjFlN2U3Yzk0NGZl",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "57d44b32-2a62-4d30-8567-e37f03b543ff",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "4fd980d3-91d5-46f8-8fa2-d37313383b65",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "",
+  "edc:name": "psnc-asset-01",
+  "dct:title": "psnc-asset-01",
+  "edc:proxyQueryParams": "true",
+  "edc:id": "psnc-asset-01",
+  "edc:contenttype": "application/json",
+  "edc:baseUrlDownloadable": "true"
+}

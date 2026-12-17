@@ -1,0 +1,84 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xslUtils="java:org.fao.geonet.util.XslUtil" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:void="http://www.w3.org/TR/void/" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dct="http://purl.org/dc/terms/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+      <dcat:CatalogRecord rdf:about="https://catalogue.grumets.cat/geonetwork/metadata/63ae32b2-2f5c-418a-bd72-439d17b3131c">
+        <foaf:primaryTopic rdf:resource="https://catalogue.grumets.cat/geonetwork/resource/63ae32b2-2f5c-418a-bd72-439d17b3131c" />
+        <dct:issued>2025-06-09</dct:issued>
+        <dct:modified>2025-06-09</dct:modified>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=63ae32b2-2f5c-418a-bd72-439d17b3131c">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>application/xml</rdf:value>
+                <rdfs:label>XML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork?uuid=63ae32b2-2f5c-418a-bd72-439d17b3131c">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>text/html</rdf:value>
+                <rdfs:label>HTML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+      </dcat:CatalogRecord>
+      <dcat:Dataset rdf:about="https://catalogue.grumets.cat/geonetwork/resource/63ae32b2-2f5c-418a-bd72-439d17b3131c">
+        <dct:identifier>63ae32b2-2f5c-418a-bd72-439d17b3131c</dct:identifier>
+        <dct:title>Hundekehlesee lake (Station ID: 5800308) - Water temperature and water level data</dct:title>
+        <dct:abstract>This data consists on water temperature and water level measurements for Hundekehlesee Lake at hourly basis (15 minute intervals) and on a daily basis, filtered for selected time periods, in both raw (CSV) and harmonized (JSON-LD) formats. The data originates from an in-situ monitoring station and is considered representative of the entire lake. It is made available through the Berlin Wasserportal (https://wasserportal.berlin.de). It is stored in a MinIO server and a FROST server managed by the AD4GD project.
+
+Measuring point information
+-Station ID: 5800308
+-Location (UTM Zone 33N, EPSG:32633):
+--Easting: 381653
+--Northing: 5816331
+
+Measured parameters
+-Water Temperature (°C)
+-Water Level (cm)
+
+Generic paths
+-MinIO Console: https://minio-ad4gd-console.dashboard-siba.store/browser/
+-MinIO API: https://minio-ad4gd-api.dashboard-siba.store/
+-FROST server: https://frost.iotlab.com/sensorthings3/v1.1/Things</dct:abstract>
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/inlandWaters" />
+        <foaf:thumbnail rdf:resource="https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/63ae32b2-2f5c-418a-bd72-439d17b3131c/attachments/Hundekehlesee_lake_from_CrowdwaterApp.jpg" />
+        <dct:spatial>
+          <ogc:Polygon xmlns:ogc="http://www.opengis.net/rdf#">
+            <ogc:asWKT rdf:datatype="http://www.opengis.net/rdf#WKTLiteral">&lt;http://www.opengis.net/def/crs/OGC/1.3/CRS84&gt;
+            Polygon((13.2568 52.4802, 13.2568 52.4843, 13.2606 52.4843, 13.2606 52.4802, 13.2568 52.4802))</ogc:asWKT>
+          </ogc:Polygon>
+        </dct:spatial>
+        <dct:issued>2024-05-20</dct:issued>
+        <dct:updated>2025-04-10</dct:updated>
+        <dct:updated>2025-05-23</dct:updated>
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/Senatsverwaltung%20f%C3%BCr%20Mobilit%C3%A4t%2C%20Verkehr%2C%20Klimaschutz%20und%20Umwelt" />
+        <dct:accrualPeriodicity>irregular</dct:accrualPeriodicity>
+        <dcat:granularity>100</dcat:granularity>
+        <dct:language>eng</dct:language>
+        <dct:license>otherRestictions</dct:license>
+        <dct:license />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1/hourlyData/watertemperature/5800308_wassertemperatur_ew_19_01_2025.csv" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1/hourlyData/watertemperature/5800308_wassertemperatur_ew_27_01_2025.csv" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1/hourlyData/waterlevel/5800308_wasserstand_ew_19_01_2025.csv" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1/hourlyData/waterlevel/5800308_wasserstand_ew_27_01_2025.csv" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1/dailyData/watertemperature/5800308_wassertemperatur_tw_01_01_2025.csv" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1/dailyData/watertemperature/5800308_wassertemperatur_tw_26_03_2025.csv" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1/dailyData/watertemperature/5800308_wassertemperatur_tw_30_03_2025.csv" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1/dailyData/waterlevel/5800308_wasserstand_tw_01_01_2025.csv" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1/dailyData/waterlevel/5800308_wasserstand_tw_26_03_2025.csv" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1/dailyData/watertemperature/5800308_wasserstand_tw_30_03_2025.csv" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1.harmonized/watertemperature/5800308_wassertemperatur_tw_01_01_2025.jsonld" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1.harmonized/watertemperature/5800308_wassertemperatur_tw_26_03_2025.jsonld" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1.harmonized/watertemperature/5800308_wassertemperatur_tw_30_03_2025.jsonld" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1.harmonized/waterlevel/5800308_wasserstand_tw_01_01_2025.jsonld" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1.harmonized/waterlevel/5800308_wasserstand_tw_26_03_2025.jsonld" />
+        <dcat:distribution rdf:resource="https://minio-ad4gd-api.dashboard-siba.store/pilot.1.harmonized/waterlevel/5800308_wasserstand_tw_30_03_2025.jsonld" />
+        <dcat:distribution rdf:resource="https://frost.iotlab.com/sensorthings3/v1.1/Things?$filter=substringof(%27Station%20number:%205800308%27,description)%20and%20substringof(%27Wasserportal%20Berlin%20-%20Water%20Level%27,name)" />
+        <dcat:distribution rdf:resource="https://frost.iotlab.com/sensorthings3/v1.1/Things?$filter=substringof(%27Station%20number:%205800308%27,description)%20and%20substringof(%27Wasserportal%20Berlin%20-%20Water%20Temperature%27,name)" />
+        <dcat:dataQuality>All data is gathered from Berlin water portal in CSV format and then transformed to JSON-LD by the AD4GD project. The overview image used to illustrate this metadata record is gathered from CrowdWater (https://crowdwater.ch/).</dcat:dataQuality>
+      </dcat:Dataset>
+    </rdf:RDF>

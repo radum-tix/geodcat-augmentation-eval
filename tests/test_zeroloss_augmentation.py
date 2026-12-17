@@ -83,20 +83,67 @@ _ROWS = _ai_ready_rows()
 
 
 def _ids(row: dict) -> str:
-    return f"{row['origin']}::{row['id']}"
+    """Keyed on `source` so a failure names the catalogue the record came
+    from — the corpus spans two, plus the synthetic variants."""
+    return f"{row.get('source') or row['origin']}::{row['id']}"
 
 
 # --- The gate --------------------------------------------------------------
 
 
+# Rows whose *input* makes the (predicate, object) diff report a loss that
+# is not one. The harvesters annotate `known_input_issues` with this token
+# and say why; the gate reads it rather than hardcoding record ids, which
+# would pin CI to one harvest snapshot. Currently this covers client
+# `@context` files that omit a prefix the augmenter re-declares: the
+# predicate IRI changes between input and output while every client
+# assertion survives. See `eval/harvest_agrospai.ZERO_LOSS_EXEMPT_MARKER`.
+_ZERO_LOSS_EXEMPT_MARKER = "zero-loss-exempt:"
+
+# A record whose input expands to no RDF has no client assertion to lose,
+# so the diff has no root to walk and preservation is vacuously perfect.
+# Skipped rather than xfailed: there is nothing to measure, not a known
+# failure. See `eval/harvest_dataspace.UNMEASURABLE_INPUT_MARKER`.
+_UNMEASURABLE_INPUT_MARKER = "unmeasurable-input:"
+
+
+def _declared_unmeasurable(row: dict) -> str:
+    clauses = [
+        c.strip()
+        for c in (row.get("known_input_issues") or "").split(";")
+        if _UNMEASURABLE_INPUT_MARKER in c
+    ]
+    return "; ".join(clauses)
+
+
+def _declared_exemption(row: dict) -> str:
+    clauses = [
+        c.strip()
+        for c in (row.get("known_input_issues") or "").split(";")
+        if _ZERO_LOSS_EXEMPT_MARKER in c
+    ]
+    return "; ".join(clauses)
+
+
 @pytest.mark.skipif(_SKIP_REASON is not None, reason=str(_SKIP_REASON))
 @pytest.mark.parametrize("row", _ROWS, ids=[_ids(r) for r in _ROWS])
-def test_no_unintended_loss(row: dict) -> None:
+def test_no_unintended_loss(row: dict, request) -> None:
     """The augmenter must not silently drop client predicates outside the
     explicit-replacement set. dct:identifier / dct:publisher /
     dcat:distribution may disappear (they describe Timeworx's new
     dataset); anything else lost is a regression.
     """
+    unmeasurable = _declared_unmeasurable(row)
+    if unmeasurable:
+        pytest.skip(unmeasurable)
+
+    exemption = _declared_exemption(row)
+    if exemption:
+        # strict=True: if the client fixes its @context upstream, or the
+        # augmenter stops re-declaring the prefix, this XPASSes and someone
+        # re-derives the manifest instead of carrying a stale exemption.
+        request.node.add_marker(pytest.mark.xfail(reason=exemption, strict=True))
+
     from eval.run_e2_zeroloss import _diff, _run_augment
 
     input_doc = json.loads((REPO_ROOT / row["path"]).read_text(encoding="utf-8"))

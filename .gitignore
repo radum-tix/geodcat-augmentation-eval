@@ -8,3 +8,18 @@ venv/
 .DS_Store
 .idea/
 .vscode/
+
+# Make stamp files. They record that a gate ran, against which inputs,
+# and are meaningless on another machine or another checkout: a stamp
+# newer than its prerequisites would tell a fresh clone that a gate had
+# already passed there when it never ran.
+.make/
+
+# Probe scratch: 6 MB of raw endpoint traces, including an unredacted
+# presigned URL. Never commit.
+eval/_probe/
+
+# Deposit archives: build outputs, rebuilt by `make deposit` on demand.
+# They are byte-reproducible, so there is nothing to preserve by
+# committing them, and 1.5 MB of zip per release is not history.
+dist/

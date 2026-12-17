@@ -1,0 +1,146 @@
+{
+  "@context": {
+    "bna": "http://data.europa.eu/bna/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "pontus-x": "https://pontus-x/vocab/",
+    "r5r": "http://data.europa.eu/r5r/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "org": "http://www.w3.org/ns/org#"
+  },
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/agrospai_9483a8a387821e85",
+      "@type": "dcat:Dataset",
+      "dcat:keyword": [
+        "sensor",
+        "humidity",
+        "temperature",
+        "fiware",
+        "uco",
+        "agrospai",
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "dct:accessRights": {
+        "@type": "dct:RightsStatement",
+        "pontus-x:allow": {
+          "@type": "pontus-x:Address",
+          "pontus-x:values": {
+            "pontus-x:address": "*"
+          }
+        },
+        "pontus-x:match_deny": "any"
+      },
+      "dct:creator": {
+        "@type": "foaf:Agent",
+        "foaf:name": "Universidad de Córdoba (UCO)"
+      },
+      "dct:description": {
+        "@language": "en",
+        "@value": "Temperature and humidity sensor dataset produced by the [FIWARE Digital Transformation Classroom](https://www.uco.es/atdfiware/), Universidad de Córdoba, Spain. The data is updated every 15 minutes and is available in CSV format. The dataset contains the following columns:\n\n* **entity_id**: Unique identifier for the entity (e.g., urn:ngsi-ld:atd.id1).\n* **entity_ts**: Timestamp of the data point in ISO 8601 format (e.g., 2025-04-27T15:37:51.856Z).\n* **temperature**: Temperature value in degrees Celsius (e.g., 13).\n* **humidity**: Humidity value in percentage (e.g., 79.5).\n\nAnd example of the data is as follows:\n\n```csv\n\"entity_id\",\"entity_ts\",\"temperature\",\"humidity\"\n\"urn:ngsi-ld:atd.id1\",\"2025-04-27T15:37:51.856Z\",13,79.5\n```\n\n"
+      },
+      "dct:issued": {
+        "@type": "xsd:dateTime",
+        "@value": "2026-11-06T23:15:30Z"
+      },
+      "dct:license": {
+        "@id": "unlicensed",
+        "@type": "dct:LicenseDocument"
+      },
+      "dct:modified": {
+        "@type": "xsd:dateTime",
+        "@value": "2026-11-07T15:12:49.211Z"
+      },
+      "dct:spatial": {
+        "@type": [
+          "dct:Location",
+          "skos:Concept"
+        ],
+        "dcat:bbox": {
+          "@type": "geo:wktLiteral",
+          "@value": "POLYGON((-4.9985994 37.6658228,-4.3514283 37.6658228,-4.3514283 38.0315171,-4.9985994 38.0315171,-4.9985994 37.6658228))"
+        },
+        "skos:prefLabel": "Córdoba, Andalucía, España"
+      },
+      "dct:title": "Temperature and humidity sensor dataset — Instance Segmentation",
+      "pontus-x:services": {
+        "@id": "urn:bcc1044028352b4d1790279986d483c59d41b39c83e4e0d10045a78b78f9e1e2",
+        "@type": "dcat:DataService",
+        "dcat:contactPoint": {
+          "@type": "vcard:Kind",
+          "vcard:fn": "Universidad de Córdoba (UCO)"
+        },
+        "dcat:endpointURL": {
+          "@id": "https://ocean-node.agrospai.udl.cat",
+          "@type": "rdfs:Resource"
+        },
+        "dct:description": {
+          "@direction": "ltr",
+          "@language": "en",
+          "@value": "Exploratory Data Analysis Service of the sensor data provided by the FIWARE broker."
+        },
+        "dct:title": "Exploratory Data Analysis Service",
+        "foaf:page": {
+          "@id": "https://ocean-node.agrospai.udl.cat",
+          "@type": [
+            "foaf:Document",
+            "rdfs:Resource"
+          ]
+        }
+      },
+      "dct:identifier": "agrospai_9483a8a387821e85",
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "urn:did:ope:9483a8a387821e85bb8263177dad2cef804b85f289e813afbad5dec6d15369d2",
+        "dct:title": "Temperature and humidity sensor dataset",
+        "dct:type": {
+          "@language": "en",
+          "@value": "Temperature and humidity sensor dataset produced by the [FIWARE Digital Transformation Classroom](https://www.uco.es/atdfiware/), Universidad de Córdoba, Spain. The data is updated every 15 minutes and is available in CSV format. The dataset contains the following columns:\n\n* **entity_id**: Unique identifier for the entity (e.g., urn:ngsi-ld:atd.id1).\n* **entity_ts**: Timestamp of the data point in ISO 8601 format (e.g., 2025-04-27T15:37:51.856Z).\n* **temperature**: Temperature value in degrees Celsius (e.g., 13).\n* **humidity**: Humidity value in percentage (e.g., 79.5).\n\nAnd example of the data is as follows:\n\n```csv\n\"entity_id\",\"entity_ts\",\"temperature\",\"humidity\"\n\"urn:ngsi-ld:atd.id1\",\"2025-04-27T15:37:51.856Z\",13,79.5\n```\n\n"
+        }
+      },
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/agrospai_9483a8a387821e85#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/agrospai_9483a8a387821e85.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ]
+    }
+  ]
+}

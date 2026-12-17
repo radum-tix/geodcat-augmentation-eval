@@ -1,0 +1,133 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/sage_edwin-forecast-location",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "ZWR3aW4tZm9yZWNhc3QtbG9jYXRpb24=:ZWR3aW4tZm9yZWNhc3QtbG9jYXRpb24=:YjY1Y2Q3YTgtMWRhNS00NDkwLWFkMDctOTgxODk5ZWM4ZDEw",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": [],
+        "odrl:assigner": "did:web:edwin-identity-hub-sage-data-space.apps.bst2.paas.psnc.pl:edwin"
+      },
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/sage_edwin-forecast-location#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/sage_edwin-forecast-location.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ],
+      "edc:proxyPath": "false",
+      "edc:version": "",
+      "edc:exampleCall": "/51.1/18.1?stationsCount=2&page=0&size=100",
+      "edc:queryParameters": {
+        "edc:stationsCount": {
+          "edc:type": "integer",
+          "edc:example": 2,
+          "edc:description": "Number of nearest stations to include in the forecast"
+        },
+        "edc:page": {
+          "edc:type": "integer",
+          "edc:example": 0,
+          "edc:description": "Result page index (0-based)"
+        },
+        "edc:size": {
+          "edc:type": "integer",
+          "edc:example": 100,
+          "edc:description": "Number of records returned per page"
+        }
+      },
+      "edc:pathParameters": {
+        "edc:latitude": {
+          "edc:type": "number",
+          "edc:example": 51.1,
+          "edc:description": "Geographic latitude in decimal degrees (WGS84)"
+        },
+        "edc:longitude": {
+          "edc:type": "number",
+          "edc:example": 18.1,
+          "edc:description": "Geographic longitude in decimal degrees (WGS84)"
+        }
+      },
+      "edc:name": "eDWIN weather forecast by location",
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dct:spatial": "WGS84",
+      "edc:baseUrlDownloadable": "true",
+      "dct:format": "application/json",
+      "dcat:endpointURL": "https://ingest.edwin.pcss.pl/dataspace2/forecast/location/",
+      "edc:endpointTemplate": "/forecast/location/{latitude}/{longitude}?stationsCount={stationsCount}&page={page}&size={size}",
+      "dct:title": "eDWIN weather forecast by location — Instance Segmentation",
+      "dcat:theme": "http://publications.europa.eu/resource/authority/data-theme/ENVI",
+      "edc:proxyQueryParams": "true",
+      "edc:id": "edwin-forecast-location",
+      "edc:contenttype": "application/json",
+      "dct:identifier": "sage_edwin-forecast-location",
+      "dct:description": "Instance segmentation annotations produced by Timeworx.io from client-provided source data.",
+      "dcat:keyword": [
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "prov:wasDerivedFrom": {
+        "@id": "edwin-forecast-location",
+        "dct:title": "eDWIN weather forecast by location"
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "cbc46ef5-d972-4a5d-87df-73471d78ba1f",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "MWY5YjJjNzEtMmZmNC00ZGYzLThjMjktNDNhOTliNTYxZGVi:Y2JjNDZlZjUtZDk3Mi00YTVkLTg3ZGYtNzM0NzFkNzhiYTFm:ODQ4NDcwZGYtYmIxZi00N2FkLTkwNzctZmYxMDIyODE1ODA4",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          },
+          "odrl:constraint": {
+            "odrl:leftOperand": {
+              "@id": "https://w3id.org/psnc/policy/v1/participant"
+            },
+            "odrl:operator": {
+              "@id": "odrl:isAnyOf"
+            },
+            "odrl:rightOperand": "did:web:sage-public-identity-hub-sage-data-space.apps.bst2.paas.psnc.pl:sage-virtual-participant-1"
+          }
+        },
+        "odrl:prohibition": [],
+        "odrl:obligation": [],
+        "odrl:assigner": "did:web:sage-public-identity-hub-sage-data-space.apps.bst2.paas.psnc.pl:sage-virtual-participant-1"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PULL"
+          },
+          "dcat:accessService": {
+            "@id": "b22a7040-037b-4e99-9cb4-a325ff827ed6",
+            "@type": "dcat:DataService"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PUSH"
+          },
+          "dcat:accessService": {
+            "@id": "d12b7e35-6e97-4b04-a380-de7a3851be68",
+            "@type": "dcat:DataService"
+          }
+        }
+      ],
+      "edc:proxyPath": "false",
+      "edc:version": "1.0",
+      "edc:exampleCall": "/sante/pesticides/active-substances-download?format=json&api-version=v3.0",
+      "edc:queryParameters": {
+        "edc:format": {
+          "edc:type": "string",
+          "edc:example": "json",
+          "edc:description": "Optional output format: json or csv. Defaults to json when omitted; the parameter must be lowercase. The json download is returned as newline-delimited JSON."
+        },
+        "edc:api-version": {
+          "edc:type": "string",
+          "edc:example": "v3.0",
+          "edc:description": "Required API version; use v3.0 for the documented version."
+        }
+      },
+      "edc:pathParameters": {},
+      "edc:name": "DG Sante active substances",
+      "dct:publisher": "European Commission, Directorate-General for Health and Food Safety (DG SANTE)",
+      "dct:spatial": "European Union",
+      "edc:baseUrlDownloadable": "true",
+      "dct:format": "application/x-ndjson",
+      "dcat:endpointURL": "https://api.datalake.sante.service.ec.europa.eu",
+      "edc:endpointTemplate": "/sante/pesticides/active-substances-download?format={format}&api-version={api-version}",
+      "dct:title": "EU pesticide active substances download",
+      "dcat:theme": "http://publications.europa.eu/resource/authority/data-theme/AGRI",
+      "edc:proxyQueryParams": "true",
+      "edc:id": "cbc46ef5-d972-4a5d-87df-73471d78ba1f",
+      "edc:contenttype": "application/json"
+    }
+  ]
+}

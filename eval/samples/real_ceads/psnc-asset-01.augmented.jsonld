@@ -1,0 +1,97 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "stac": "https://stacspec.org/terms/",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "adms": "http://www.w3.org/ns/adms#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "prov": "http://www.w3.org/ns/prov#",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#",
+      "dct": "http://purl.org/dc/terms/"
+    },
+    {
+      "@base": "https://ceads-public-dashboard-ceads-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/ceads_psnc-asset-01",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "cHNuYy1wb2wtY2QtMDE=:cHNuYy1hc3NldC0wMQ==:MjU3M2VmMzItZjM4MS00NmVmLWE4NGUtMjFlN2U3Yzk0NGZl",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/ceads_psnc-asset-01#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/ceads_psnc-asset-01.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "",
+      "edc:name": "psnc-asset-01",
+      "dct:title": "psnc-asset-01 — Instance Segmentation",
+      "edc:proxyQueryParams": "true",
+      "edc:id": "psnc-asset-01",
+      "edc:contenttype": "application/json",
+      "edc:baseUrlDownloadable": "true",
+      "dct:identifier": "ceads_psnc-asset-01",
+      "dct:description": "Instance segmentation annotations produced by Timeworx.io from client-provided source data.",
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dcat:keyword": [
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "prov:wasDerivedFrom": {
+        "@id": "psnc-asset-01",
+        "dct:title": "psnc-asset-01"
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xslUtils="java:org.fao.geonet.util.XslUtil" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:void="http://www.w3.org/TR/void/" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dct="http://purl.org/dc/terms/" xmlns:dcat="http://www.w3.org/ns/dcat#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+      <dcat:CatalogRecord rdf:about="https://catalogue.grumets.cat/geonetwork/metadata/7e034902-1a99-4ff9-823e-84dd5c452d85">
+        <foaf:primaryTopic rdf:resource="https://catalogue.grumets.cat/geonetwork/resource/MUCSC-OSM_YYYY_30_m" />
+        <dct:issued>2024-09-04</dct:issued>
+        <dct:modified>2024-09-04</dct:modified>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=7e034902-1a99-4ff9-823e-84dd5c452d85">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>application/xml</rdf:value>
+                <rdfs:label>XML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+        <dct:references>
+          <rdf:Description rdf:about="https://catalogue.grumets.cat/geonetwork?uuid=7e034902-1a99-4ff9-823e-84dd5c452d85">
+            <dct:format>
+              <dct:IMT>
+                <rdf:value>text/html</rdf:value>
+                <rdfs:label>HTML</rdfs:label>
+              </dct:IMT>
+            </dct:format>
+          </rdf:Description>
+        </dct:references>
+      </dcat:CatalogRecord>
+      <dcat:Dataset rdf:about="https://catalogue.grumets.cat/geonetwork/resource/MUCSC-OSM_YYYY_30_m">
+        <dct:identifier>MUCSC-OSM_YYYY_30_m</dct:identifier>
+        <dct:title>Land Use Land Cover Map of Catalonia, enriched with OSM</dct:title>
+        <dct:abstract>Additional preprocessing of The Land Use Land Cover Map of Catalonia carried out using Open Street Map data. The Land Use Land Cover Map of Catalonia is obtained through automatic classification of Landsat and Sentinel-2 images with a spatial resolution of 30 m and 10 m, with auxiliary information provided by the Generalitat de Catalunya. A specific methodology has been applied to improve the temporal consistency of the entire MUCSC series.</dct:abstract>
+        <dcat:keyword>Remote Sensing</dcat:keyword>
+        <dcat:keyword>cartography (maps)</dcat:keyword>
+        <dcat:keyword>land cover</dcat:keyword>
+        <dcat:keyword>Land Use</dcat:keyword>
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/AD4GD%20project%20category/Pilot 2" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/Tesaurus%20del%20MiraMon%20-%20Lloc/Catalunya" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/Continents%2C%20countries%2C%20sea%20regions%20of%20the%20world./" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/farming" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/biota" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/imageryBaseMapsEarthCover" />
+        <dcat:theme rdf:resource="https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/inlandWaters" />
+        <foaf:thumbnail rdf:resource="https://catalogue.grumets.cat/geonetwork/srv/api/records/7e034902-1a99-4ff9-823e-84dd5c452d85/attachments/lulc_upd.png" />
+        <dct:spatial>
+          <ogc:Polygon xmlns:ogc="http://www.opengis.net/rdf#">
+            <ogc:asWKT rdf:datatype="http://www.opengis.net/rdf#WKTLiteral">&lt;http://www.opengis.net/def/crs/OGC/1.3/CRS84&gt;
+            Polygon((0.0646708505295 40.512244854855, 0.0646708505295 42.88398258755, 3.362165420945 42.88398258755, 3.362165420945 40.512244854855, 0.0646708505295 40.512244854855))</ogc:asWKT>
+          </ogc:Polygon>
+        </dct:spatial>
+        <dct:issued>2024-06-04</dct:issued>
+        <dct:updated>2024-07-05</dct:updated>
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/Aston%20University" />
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/Aston%20University" />
+        <dct:publisher rdf:resource="https://catalogue.grumets.cat/geonetwork/organization/Aston%20University" />
+        <dcat:granularity>70000</dcat:granularity>
+        <dct:language>eng</dct:language>
+        <dct:license>otherRestrictions</dct:license>
+        <dct:license>otherRestrictions</dct:license>
+        <dcat:dataQuality>Vidal-Macua JJ, Zabala A, Ninyerola M, Pons X (2017) Developing spatially and thematically detailed backdated maps for land cover studies. International Journal of Digital Earth 10 (2): 175-206. https://dx.doi.org/10.1080/17538947.2016.1213320 &lt;&lt;*&gt;&gt; Padial-Iglesias M, Serra P, Ninyerola M, Pons X. A Framework of Filtering Rules over Ground Truth Samples to Achieve Higher Accuracy in Land Cover Maps. Remote Sensing. 2021; 13(14):2662. https://doi.org/10.3390/rs13142662</dcat:dataQuality>
+      </dcat:Dataset>
+    </rdf:RDF>

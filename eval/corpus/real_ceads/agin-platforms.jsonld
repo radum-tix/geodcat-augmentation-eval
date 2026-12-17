@@ -1,0 +1,77 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "stac": "https://stacspec.org/terms/",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "adms": "http://www.w3.org/ns/adms#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "prov": "http://www.w3.org/ns/prov#",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#",
+      "dct": "http://purl.org/dc/terms/"
+    },
+    {
+      "@base": "https://ceads-public-dashboard-ceads-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "agin-platforms",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "cHVibGljLWNvbnRyYWN0:YWdpbi1wbGF0Zm9ybXM=:YWYwYWU3OWQtNjkzNC00MjAxLWFhYjEtZjYzYTA0ZWU4NThm",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": [],
+        "odrl:assigner": "did:web:ceads-public-identity-hub-ceads-data-space.apps.bst2.paas.psnc.pl:788f174a-5cb3-4989-bf12-94af325800e3"
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PULL"
+          },
+          "dcat:accessService": {
+            "@id": "e7fc04ff-3519-493f-b05a-64117228c333",
+            "@type": "dcat:DataService"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PUSH"
+          },
+          "dcat:accessService": {
+            "@id": "8e82a250-a6ed-435a-876e-239df8c70ec1",
+            "@type": "dcat:DataService"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "1.0.0",
+      "edc:name": "Available AgIN platforms information",
+      "edc:metadata": {},
+      "edc:proxyQueryParams": "true",
+      "edc:id": "agin-platforms",
+      "edc:contenttype": "application/json",
+      "edc:baseUrl": "https://api.aef-isobus-database.org/ref/platforms",
+      "edc:baseUrlDownloadable": "true"
+    }
+  ]
+}

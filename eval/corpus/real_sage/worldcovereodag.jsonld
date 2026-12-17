@@ -1,0 +1,116 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "WorldcoverEODAG",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "Y2RfV29ybGRjb3ZlckVPREFH:V29ybGRjb3ZlckVPREFH:NTJjOWY1NTQtN2Q0NS00NWFiLWJmZmItNjk5MjY4Y2VhMDEy",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PULL"
+          },
+          "dcat:accessService": {
+            "@id": "94766bdd-eeb3-4cca-8e7d-c14c80ecb9d9",
+            "@type": "dcat:DataService"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PUSH"
+          },
+          "dcat:accessService": {
+            "@id": "d6b7cce4-83c6-435d-89a0-df2e5122a38d",
+            "@type": "dcat:DataService"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "1.0",
+      "edc:name": "Worldcover EODAG STAC",
+      "edc:metadata": {
+        "dct:identifier": "esa-worldcover-map-10m-2020-v1",
+        "dct:title": "ESA WorldCover 10m 2020 v1",
+        "dct:description": "ESA WorldCover Global Land Cover Map for 2020, at 10 meter resolution,\\nfrom the [ESA WorldCover project](https://eodag.grumets.cat/external/esa-worldcover.org/en). It\\nclassifies each pixel into one of 11 land cover classes (e.g. tree\\ncover, cropland, built-up, water, wetland) aligned with the UN-FAO Land\\nCover Classification System, derived from a machine-learning\\nclassification of Sentinel-1 (SAR) and Sentinel-2 (optical) imagery\\nusing algorithm version v100. Only the Map asset (the land cover\\nclassification layer) is served in this collection; other assets such\\nas input quality layers are not included here.\\n\\nCoverage is global across land areas (Antarctica excluded), for the\\ncalendar year 2020. Independently validated overall accuracy is\\napproximately 74%. The 2021 map (v200) uses an improved algorithm, so\\napparent changes between the 2020 and 2021 maps reflect both real\\nland-cover change and algorithm differences.",
+        "dct:provenance": {
+          "@type": "dct:ProvenanceStatement",
+          "http://www.w3.org/2000/01/rdf-schema#label": "From the EODAG catalogue: https://eodag.development.eodc.eu/"
+        },
+        "prov:wasAttributedTo": {
+          "@type": "prov:Agent",
+          "http://www.w3.org/2000/01/rdf-schema#label": "Vito"
+        },
+        "prov:wasDerivedFrom": {
+          "@id": "https://eodag.development.eodc.eu/collections/esa-worldcover-map-10m-2020-v1"
+        },
+        "dct:license": "https://creativecommons.org/licenses/by/4.0/",
+        "dct:temporal": {
+          "@type": "dct:PeriodOfTime",
+          "dcat:startDate": "2020-01-01",
+          "dcat:endDate": "2020-12-31"
+        },
+        "dct:spatial": {
+          "@type": "dct:Location",
+          "dcat:bbox": {
+            "@type": "gsp:wktLiteral",
+            "@value": "POLYGON(( -180 -60, -180 83, 180 83, 180 -60, -180 -60 ))"
+          }
+        },
+        "dcat:keyword": [
+          "vito",
+          "copernicus",
+          "ESA",
+          "land cover",
+          "environment",
+          "worldcover",
+          "sentinel-1",
+          "sentinel-2",
+          "STAC",
+          "collection"
+        ]
+      },
+      "edc:proxyQueryParams": "true",
+      "edc:id": "WorldcoverEODAG",
+      "edc:contenttype": "application/octet-stream",
+      "edc:baseUrl": "https://eodag.grumets.cat",
+      "edc:baseUrlDownloadable": "true"
+    }
+  ]
+}

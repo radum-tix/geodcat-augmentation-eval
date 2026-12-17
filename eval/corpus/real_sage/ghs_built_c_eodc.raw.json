@@ -1,0 +1,155 @@
+{
+  "@id": "GHS_BUILT_C_EODC",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "Y2RfR0hTX0JVSUxUX0NfRU9EQw==:R0hTX0JVSUxUX0NfRU9EQw==:MGVhOGI0NDQtZTNhYi00NTVmLTg2OGUtODBmMjllM2UyOTk1",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "9f3ddf35-08ac-4b8c-84a5-eaf6a572407a",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "c9eaf773-ae64-48ff-ba04-fa460aff9ef1",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "1.0",
+  "edc:name": "GHS-BUILT-C R2023A - Settlement Characteristics (2018)",
+  "edc:metadata": {
+    "@type": "dcat:Dataset",
+    "dct:description": "GHS-BUILT-C classifies the built environment by function (residential\nvs. non-residential) and height class, plus open space, at 10 m\nresolution, derived from the 2018 Sentinel-2 composite together with\nother GHSL R2023A layers. Produced by the JRC as part of the\n[Global Human Settlement Layer](https://human-settlement.emergency.copernicus.eu/)\nprogramme.\n\nCoverage is global for a single epoch (2018) - not a multitemporal\nproduct like GHS-POP or GHS-BUILT-S. Useful for characterizing\nsettlement morphology and land use within the built domain,\ncomplementing the surface/volume/height layers with what kind of\nbuilt-up area each pixel represents. \n",
+    "dcat:keyword": [
+      "jrc",
+      "ghsl",
+      "settlement characteristics",
+      "ghs_built_c"
+    ],
+    "dcat:landingPage": {
+      "@id": "https://browser.moregeo.it/external/eodag.development.eodc.eu/collections/GHS_BUILT_C"
+    },
+    "dcat:qualifiedRelation": [
+      {
+        "@type": "dcat:Relationship",
+        "dct:relation": "https://eodag.development.eodc.eu/collections/GHS_BUILT_C/queryables",
+        "dcat:hadRole": "http://www.opengis.net/def/rel/ogc/1.0/queryables"
+      },
+      {
+        "@type": "dcat:Relationship",
+        "dct:relation": "https://eodag.development.eodc.eu/collections/GHS_BUILT_C/items",
+        "dcat:hadRole": "http://www.opengis.net/def/rel/ogc/1.0/items"
+      },
+      {
+        "@type": "dcat:Relationship",
+        "dct:relation": "https://eodag.development.eodc.eu/collections/GHS_BUILT_C",
+        "dcat:hadRole": "http://www.opengis.net/def/rel/iana/1.0/self"
+      },
+      {
+        "@type": "dcat:Relationship",
+        "dct:relation": {
+          "@id": "urn:eodag:sensor-type:OTHER",
+          "@type": "skos:Concept",
+          "skos:prefLabel": "OTHER"
+        },
+        "dcat:hadRole": "urn:eodag:relation-role:sensor-type"
+      },
+      {
+        "@type": "dcat:Relationship",
+        "dct:relation": {
+          "@id": "urn:eodag:item-format:OTHER",
+          "@type": "skos:Concept",
+          "skos:prefLabel": "OTHER"
+        },
+        "dcat:hadRole": "urn:eodag:relation-role:item-format"
+      },
+      {
+        "@type": "dcat:Relationship",
+        "dct:relation": {
+          "@id": "urn:eodag:backend:cop_ghsl",
+          "skos:prefLabel": "cop_ghsl"
+        },
+        "dcat:hadRole": "urn:eodag:relation-role:federation-backend"
+      }
+    ],
+    "dct:temporal": {
+      "@type": "dct:PeriodOfTime",
+      "dcat:startDate": {
+        "@value": "2018-01-01T00:00:00.000Z",
+        "@type": "xsd:dateTime"
+      },
+      "dcat:endDate": {
+        "@value": "2018-12-31T23:59:59.000Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    "dct:spatial": [
+      {
+        "@type": "dct:Location",
+        "dcat:bbox": {
+          "@type": "gsp:wktLiteral",
+          "@value": "POLYGON(( -180 -90, -180 90, 180 90, 180 -90, -180 -90 ))"
+        }
+      },
+      {
+        "@id": "https://www.geonames.org/6295630/",
+        "@type": "dct:Location",
+        "skos:prefLabel": "Earth"
+      }
+    ],
+    "stac:constellation": "cop_ghsl",
+    "adms:status": {
+      "@id": "urn:eodag:status:ARCHIVED",
+      "@type": "skos:Concept",
+      "skos:prefLabel": "ARCHIVED"
+    },
+    "dcat:distribution": {
+      "@id": "urn:stac:collection:GHS_BUILT_C:items",
+      "@type": "dcat:Distribution",
+      "dcat:accessURL": {
+        "@id": "https://eodag.development.eodc.eu/collections/GHS_BUILT_C/items"
+      },
+      "dcat:mediaType": "http://www.iana.org/assignments/media-types/application/geo+json",
+      "dct:license": "other",
+      "dct:description": "STAC Items endpoint for the collection",
+      "dcat:accessService": {
+        "@id": "urn:stac:service:GHS_BUILT_C",
+        "@type": "dcat:DataService",
+        "dcat:endpointURL": {
+          "@id": "https://eodag.development.eodc.eu/collections/GHS_BUILT_C/items"
+        },
+        "dct:conformsTo": {
+          "@id": "https://api.stacspec.org/v1.0.0/ogcapi-features/"
+        }
+      }
+    }
+  },
+  "edc:proxyQueryParams": "true",
+  "edc:id": "GHS_BUILT_C_EODC",
+  "edc:contenttype": "json",
+  "edc:baseUrlDownloadable": "true"
+}

@@ -1,0 +1,122 @@
+{
+  "@context": {
+    "bna": "http://data.europa.eu/bna/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "pontus-x": "https://pontus-x/vocab/",
+    "r5r": "http://data.europa.eu/r5r/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "org": "http://www.w3.org/ns/org#"
+  },
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/agrospai_88a9d7f8554e4cd2",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/agrospai_88a9d7f8554e4cd2#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/agrospai_88a9d7f8554e4cd2.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ],
+      "dcat:keyword": [
+        "agrifoodtef",
+        "image",
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "dct:accessRights": {
+        "@type": "dct:RightsStatement",
+        "pontus-x:allow": {
+          "@type": "pontus-x:Address",
+          "pontus-x:values": {
+            "pontus-x:address": "*"
+          }
+        },
+        "pontus-x:match_deny": "any"
+      },
+      "dct:creator": {
+        "@type": "foaf:Agent",
+        "foaf:name": "Josephinum Research"
+      },
+      "dct:description": {
+        "@language": "en",
+        "@value": "Time series images of maize plants from one field\nCapture Device: DJI Mavic 3T Zoom Lens\nLocation: Wieselburg (AT)\nImage resolution: 4000x3000\nNumber of images: 3194\nNumber of time series: 69\nBBCH scale: 13 - 16\nTime series range: 2025-07-28 until 2025-08-22\n\nAdditional metadata as exif data in the image files\n\n"
+      },
+      "dct:issued": {
+        "@type": "xsd:dateTime",
+        "@value": "2026-11-06T22:25:26Z"
+      },
+      "dct:license": {
+        "@id": "4.0",
+        "@type": "dct:LicenseDocument"
+      },
+      "dct:modified": {
+        "@type": "xsd:dateTime",
+        "@value": "2026-12-13T18:10:20.851Z"
+      },
+      "dct:rightsHolder": {
+        "@type": "foaf:Agent",
+        "foaf:name": "Josephinum Research"
+      },
+      "dct:spatial": {
+        "@type": [
+          "dct:Location",
+          "skos:Concept"
+        ],
+        "dcat:bbox": {
+          "@type": "geo:wktLiteral",
+          "@value": "POLYGON((15.1254343 48.1127005,15.1626808 48.1127005,15.1626808 48.1460335,15.1254343 48.1460335,15.1254343 48.1127005))"
+        },
+        "skos:prefLabel": "Wieselburg, Bezirk Scheibbs, Baja Austria, Austria"
+      },
+      "dct:title": "Time series of maize images (RGB) — Instance Segmentation",
+      "pontus-x:termsAndConditions": true,
+      "dct:identifier": "agrospai_88a9d7f8554e4cd2",
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "urn:did:ope:88a9d7f8554e4cd2f051c178b5406a1ffc52694d831e2378b52c62274aee1f8a",
+        "dct:title": "Time series of maize images (RGB)",
+        "dct:type": {
+          "@language": "en",
+          "@value": "Time series images of maize plants from one field\nCapture Device: DJI Mavic 3T Zoom Lens\nLocation: Wieselburg (AT)\nImage resolution: 4000x3000\nNumber of images: 3194\nNumber of time series: 69\nBBCH scale: 13 - 16\nTime series range: 2025-07-28 until 2025-08-22\n\nAdditional metadata as exif data in the image files\n\n"
+        }
+      }
+    }
+  ]
+}

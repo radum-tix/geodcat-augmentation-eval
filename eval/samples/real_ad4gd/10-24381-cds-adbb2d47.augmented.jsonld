@@ -1,0 +1,116 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "org": "http://www.w3.org/ns/org#"
+  },
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/ad4gd_10-24381-cds-adbb2d47",
+      "@type": "dcat:Dataset",
+      "dcat:dataQuality": "EC Copernicus program",
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/ad4gd_10-24381-cds-adbb2d47#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/ad4gd_10-24381-cds-adbb2d47.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ],
+      "dcat:theme": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20-%20INSPIRE%20themes%2C%20version%201.0/Meteorological geographical features"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/Product%20type/Reanalysis"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/Temporal%20coverage/Past"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/Spatial%20coverage/Global"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/Variable%20domain/Atmosphere (surface)"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/Variable%20domain/Atmosphere (upper air)"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/Provider/Copernicus C3S"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/climatologyMeteorologyAtmosphere"
+        }
+      ],
+      "dct:abstract": "ERA5 is the fifth generation ECMWF reanalysis for the global climate and weather for the past 8 decades.\nData is available from 1940 onwards.\nERA5 replaces the ERA-Interim reanalysis.\nReanalysis combines model data with observations from across the world into a globally complete and consistent dataset using the laws of physics. This principle, called data assimilation, is based on the method used by numerical weather prediction centres, where every so many hours (12 hours at ECMWF) a previous forecast is combined with newly available observations in an optimal way to produce a new best estimate of the state of the atmosphere, called analysis, from which an updated, improved forecast is issued. Reanalysis works in the same way, but at reduced resolution to allow for the provision of a dataset spanning back several decades. Reanalysis does not have the constraint of issuing timely forecasts, so there is more time to collect observations, and when going further back in time, to allow for the ingestion of improved versions of the original observations, which all benefit the quality of the reanalysis product.\nERA5 provides hourly estimates for a large number of atmospheric, ocean-wave and land-surface quantities.\nAn uncertainty estimate is sampled by an underlying 10-member ensemble\nat three-hourly intervals. Ensemble mean and spread have been pre-computed for convenience.\nSuch uncertainty estimates are closely related to the information content of the available observing system which\nhas evolved considerably over time. They also indicate flow-dependent sensitive areas.\nTo facilitate many climate applications, monthly-mean averages have been pre-calculated too,\nthough monthly means are not available for the ensemble mean and spread.\nERA5 is updated daily with a latency of about 5 days. In case that serious flaws are detected in this early release (called ERA5T), this data could be different from the final release 2 to 3 months later. In case that this occurs users are notified.\nThe data set presented here is a regridded subset of the full ERA5 data set on native resolution.\nIt is online on spinning disk, which should ensure fast and easy access.\nIt should satisfy the requirements for most common applications.\nAn overview of all ERA5 datasets can be found in this article.\nInformation on access to ERA5 data on native resolution is provided in these guidelines.\nData has been regridded to a regular lat-lon grid of 0.25 degrees for the reanalysis and 0.5 degrees for\nthe uncertainty estimate (0.5 and 1 degree respectively for ocean waves).\nThere are four main sub sets: hourly and monthly products, both on pressure levels (upper air fields) and single levels (atmospheric, ocean-wave and land surface quantities).\nThe present entry is \"ERA5 hourly data on single levels from 1940 to present\".",
+      "dct:accrualPeriodicity": "asNeeded",
+      "dct:identifier": "ad4gd_10-24381-cds-adbb2d47",
+      "dct:language": "eng",
+      "dct:license": [
+        "licence",
+        "https://cds.climate.copernicus.eu/api/v2/terms/static/20180314_Copernicus_License_V1.1.pdf"
+      ],
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dct:spatial": {
+        "@id": "_:N8a5dbadf9ee3406593ea5746dd0f4230"
+      },
+      "dct:temporal": "1940-01-01\n          /\n          2025-05-10",
+      "dct:title": "ERA5 hourly data on single levels from 1940 to present — Instance Segmentation",
+      "foaf:thumbnail": {
+        "@id": "https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-catalogue/resources/reanalysis-era5-single-levels/overview_c37c9fd3b18a36a2c656bb4541d37c3bb8a08d2d9ef6708227b87cb47e90a873.png"
+      },
+      "dct:description": "Instance segmentation annotations produced by Timeworx.io from client-provided source data.",
+      "dcat:keyword": [
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "prov:wasDerivedFrom": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/10.24381/cds.adbb2d47",
+        "dct:title": "ERA5 hourly data on single levels from 1940 to present"
+      }
+    },
+    {
+      "@id": "_:N8a5dbadf9ee3406593ea5746dd0f4230",
+      "@type": "http://www.opengis.net/rdf#Polygon",
+      "http://www.opengis.net/rdf#asWKT": {
+        "@type": "http://www.opengis.net/rdf#WKTLiteral",
+        "@value": "<http://www.opengis.net/def/crs/OGC/1.3/CRS84>\n            Polygon((0.00 -89.00, 0.00 89.00, 360.00 89.00, 360.00 -89.00, 0.00 -89.00))"
+      }
+    }
+  ]
+}

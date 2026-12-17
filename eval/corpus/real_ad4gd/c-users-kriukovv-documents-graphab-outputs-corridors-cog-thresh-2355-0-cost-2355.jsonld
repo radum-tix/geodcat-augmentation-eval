@@ -1,0 +1,114 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork?uuid=606f403e-7f45-4b34-8a5a-6ff456b990b5_thresh_2355.0_cost_2355-corridor-250.0_1992",
+      "dct:format": {
+        "@id": "_:N9087347b99af481689cebc1abe656efd"
+      }
+    },
+    {
+      "@id": "_:N9087347b99af481689cebc1abe656efd",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "text/html",
+      "rdfs:label": "HTML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=606f403e-7f45-4b34-8a5a-6ff456b990b5_thresh_2355.0_cost_2355-corridor-250.0_1992",
+      "dct:format": {
+        "@id": "_:Ncc29bfffa1d442e6bacaec2a07c04161"
+      }
+    },
+    {
+      "@id": "_:Ncc29bfffa1d442e6bacaec2a07c04161",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "application/xml",
+      "rdfs:label": "XML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/resource/C:/Users/kriukovv/Documents/Graphab/outputs/corridors_cog/thresh_2355.0_cost_2355-corridor-250.0_1992F",
+      "@type": "dcat:Dataset",
+      "dcat:dataQuality": "Habitat corridors",
+      "dcat:distribution": {
+        "@id": "https://sourcesup.renater.fr/www/graphab/en/home.html"
+      },
+      "dcat:theme": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/AD4GD%20project%20category/Pilot 2"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/MiraMon%20Thesaurus/Habitat (Ecology)"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20-%20INSPIRE%20themes%2C%20version%201.0/Habitats and biotopes"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/wildlife habitat"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/habitat"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/biota"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment"
+        }
+      ],
+      "dct:abstract": "Raster GeoTIFF data with one band reflecting the number of forest habitat corridors intersecting each pixel derived from computations in Graphab software (maximum distance = 250 m) with additional processing steps (cropping raster data by buffer of 30 km from Catalonia border and compression to Cloud Optimised Geotiff, LZW)",
+      "dct:identifier": "C:/Users/kriukovv/Documents/Graphab/outputs/corridors_cog/thresh_2355.0_cost_2355-corridor-250.0_1992F",
+      "dct:issued": "2024-02-22",
+      "dct:language": "eng",
+      "dct:publisher": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/organization/Aston%20University"
+      },
+      "dct:spatial": {
+        "@id": "_:N401ec9c5b0b345b58fdd35387f462dae"
+      },
+      "dct:title": "Habitat corridors",
+      "foaf:thumbnail": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/606f403e-7f45-4b34-8a5a-6ff456b990b5_thresh_2355.0_cost_2355-corridor-250.0_1992/attachments/corridors_geonetwork.jpg"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/srv/api/records/606f403e-7f45-4b34-8a5a-6ff456b990b5_thresh_2355.0_cost_2355-corridor-250.0_1992/attachments/corridors_1992.png"
+        }
+      ]
+    },
+    {
+      "@id": "_:N401ec9c5b0b345b58fdd35387f462dae",
+      "@type": "http://www.opengis.net/rdf#Polygon",
+      "http://www.opengis.net/rdf#asWKT": {
+        "@type": "http://www.opengis.net/rdf#WKTLiteral",
+        "@value": "<http://www.opengis.net/def/crs/OGC/1.3/CRS84>\n            Polygon((-0.315323638737999 40.2445267070589, -0.315323638737999 43.1483480968295, 3.69464972199707 43.1483480968295, 3.69464972199707 40.2445267070589, -0.315323638737999 40.2445267070589))"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/metadata/606f403e-7f45-4b34-8a5a-6ff456b990b5_thresh_2355.0_cost_2355-corridor-250.0_1992",
+      "@type": "dcat:CatalogRecord",
+      "dct:issued": "2025-05-28",
+      "dct:modified": "2025-05-28",
+      "dct:references": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=606f403e-7f45-4b34-8a5a-6ff456b990b5_thresh_2355.0_cost_2355-corridor-250.0_1992"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork?uuid=606f403e-7f45-4b34-8a5a-6ff456b990b5_thresh_2355.0_cost_2355-corridor-250.0_1992"
+        }
+      ],
+      "foaf:primaryTopic": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/C:/Users/kriukovv/Documents/Graphab/outputs/corridors_cog/thresh_2355.0_cost_2355-corridor-250.0_1992F"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/radum-tix/geodcat-augmentation-eval/eval/results/schemas/e1_warning_taxonomy_by_source.schema.json",
+  "title": "E1 warning taxonomy row, per source",
+  "type": "object",
+  "properties": {
+    "source": {
+      "enum": [
+        "catalogue.grumets.cat",
+        "ceads-data-space.apps.bst2.paas.psnc.pl",
+        "data.europa.eu",
+        "dcat.agrospai.udl.cat",
+        "sage-data-space.apps.bst2.paas.psnc.pl",
+        "synthetic"
+      ],
+      "description": "Catalogue host, or 'synthetic'. The only aggregation key; results are never pooled across these."
+    },
+    "shape_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "SHACL shape node IRI."
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Warning results."
+    },
+    "n_records_affected": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Distinct records affected."
+    },
+    "representative_message": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "One validator message."
+    }
+  },
+  "required": [
+    "source",
+    "shape_id",
+    "count",
+    "n_records_affected"
+  ],
+  "additionalProperties": false,
+  "description": "Intentionally empty in this corpus: zero SHACL warnings."
+}

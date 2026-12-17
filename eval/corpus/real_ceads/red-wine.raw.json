@@ -1,0 +1,75 @@
+{
+  "@id": "red-wine",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": [
+    {
+      "@id": "bm9uLWNvbW1lcmNpYWw=:cmVkLXdpbmU=:M2VhYjc4NzAtMjBiYS00NTc5LWIzYzMtNzgwZTUwYThmNTVl",
+      "@type": "odrl:Offer",
+      "odrl:permission": {
+        "odrl:action": {
+          "@id": "odrl:use"
+        },
+        "odrl:constraint": {
+          "odrl:leftOperand": {
+            "@id": "edc:purpose"
+          },
+          "odrl:operator": {
+            "@id": "odrl:eq"
+          },
+          "odrl:rightOperand": "non-commercial"
+        }
+      },
+      "odrl:prohibition": {
+        "odrl:action": {
+          "@id": "odrl:use"
+        }
+      },
+      "odrl:obligation": []
+    },
+    {
+      "@id": "cHVibGlj:cmVkLXdpbmU=:ZTExMGViN2UtZjk4My00NDk0LTlmMDktY2ViZTE1N2FjZWY0",
+      "@type": "odrl:Offer",
+      "odrl:permission": {
+        "odrl:action": {
+          "@id": "odrl:use"
+        }
+      },
+      "odrl:prohibition": {
+        "odrl:action": {
+          "@id": "odrl:use"
+        }
+      },
+      "odrl:obligation": []
+    }
+  ],
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "e1d22f31-0900-466e-9ab1-505d6d4ffab1",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "628f56ca-1fa8-408a-aa3e-84f430da70ce",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "1.0",
+  "edc:name": "Red Wine",
+  "dct:title": "Red Wine",
+  "edc:proxyQueryParams": "true",
+  "edc:id": "red-wine",
+  "edc:contenttype": "text/csv",
+  "edc:baseUrlDownloadable": "true"
+}

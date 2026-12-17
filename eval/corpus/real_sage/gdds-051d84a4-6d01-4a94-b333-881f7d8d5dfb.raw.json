@@ -1,0 +1,635 @@
+{
+  "@id": "gdds-051d84a4-6d01-4a94-b333-881f7d8d5dfb",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "dWMxMC1vcGVuLXBvbGljeS1nZGRzLTA1MWQ4NGE0LTZkMDEtNGE5NC1iMzMzLTg4MWY3ZDhkNWRmYg==:Z2Rkcy0wNTFkODRhNC02ZDAxLTRhOTQtYjMzMy04ODFmN2Q4ZDVkZmI=:NTY0YmE0MmUtZWU2My00ODE0LTgwYzgtYTRhZTk2MzdmNzkx",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "5f766c0f-edb8-417a-8906-e5aa722de6ec",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "e92c022b-4f7a-495c-8338-dbdda818676a",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "1.0",
+  "edc:name": "GMOS MED-OCEANOR: Deep water profiles for mercury in 2004 over the Mediterranean Basin (Jožef Stefan Institute)",
+  "edc:metadata": {
+    "dct:issued": "2023-10-10",
+    "dcat:landingPage": {
+      "@id": "http://gs-service-production.geodab.eu/gs-service/services/essi/view/sage/geodcat/dataset/051d84a4-6d01-4a94-b333-881f7d8d5dfb"
+    },
+    "dcat:keyword": [
+      "Dissolved Gaseous Mercury",
+      "GMOS ocean MED-OCEANOR"
+    ],
+    "dct:spatial": {
+      "@type": "dct:Location",
+      "dcat:bbox": {
+        "@value": "POLYGON ((5.350278 35.749722, 19.00 35.749722, 19.00 41.4175, 5.350278 41.4175, 5.350278 35.749722))",
+        "@type": "gsp:wktLiteral"
+      }
+    },
+    "@type": "dcat:Dataset",
+    "dct:identifier": "gdds-051d84a4-6d01-4a94-b333-881f7d8d5dfb",
+    "dcat:distribution": [
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "OGC:WMS",
+        "dct:title": "GMOS:urn_dgm_200403_jsi"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "OGC:WMS",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "OGC:WMS",
+        "dct:title": "GMOS:urn_hgr_200403_jsi"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "OGC:WMS",
+        "dct:title": "GMOS:urn_hgt_200403_jsi"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "OGC:WFS",
+        "dct:title": "GMOS:urn_dgm_200403_jsi"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "OGC:WFS",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "OGC:WFS",
+        "dct:title": "GMOS:urn_hgr_200403_jsi"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "OGC:WFS",
+        "dct:title": "GMOS:urn_hgt_200403_jsi"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=text/xml; subtype=gml/3.1.1"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/xml; subtype=gml/3.1.1",
+        "dct:title": "GMOS:urn_dgm_200403_jsi (text/xml; subtype=gml/3.1.1)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=GML2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "GML2",
+        "dct:title": "GMOS:urn_dgm_200403_jsi (GML2)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=KML"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "KML",
+        "dct:title": "GMOS:urn_dgm_200403_jsi (KML)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=SHAPE-ZIP"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "SHAPE-ZIP",
+        "dct:title": "GMOS:urn_dgm_200403_jsi (SHAPE-ZIP)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=application/gml+xml; version=3.2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/gml+xml; version=3.2",
+        "dct:title": "GMOS:urn_dgm_200403_jsi (application/gml+xml; version=3.2)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=application/json"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/json",
+        "dct:title": "GMOS:urn_dgm_200403_jsi (application/json)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=application/vnd.google-earth.kml xml"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/vnd.google-earth.kml xml",
+        "dct:title": "GMOS:urn_dgm_200403_jsi (application/vnd.google-earth.kml xml)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=application/vnd.google-earth.kml+xml"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/vnd.google-earth.kml+xml",
+        "dct:title": "GMOS:urn_dgm_200403_jsi (application/vnd.google-earth.kml+xml)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=csv"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "csv",
+        "dct:title": "GMOS:urn_dgm_200403_jsi (csv)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=gml3"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "gml3",
+        "dct:title": "GMOS:urn_dgm_200403_jsi (gml3)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=gml32"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "gml32",
+        "dct:title": "GMOS:urn_dgm_200403_jsi (gml32)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=json"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "json",
+        "dct:title": "GMOS:urn_dgm_200403_jsi (json)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=text/csv"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/csv",
+        "dct:title": "GMOS:urn_dgm_200403_jsi (text/csv)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=text/xml; subtype=gml/2.1.2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/xml; subtype=gml/2.1.2",
+        "dct:title": "GMOS:urn_dgm_200403_jsi (text/xml; subtype=gml/2.1.2)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=text/xml; subtype=gml/3.2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/xml; subtype=gml/3.2",
+        "dct:title": "GMOS:urn_dgm_200403_jsi (text/xml; subtype=gml/3.2)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dmehg_200403_jsi&outputFormat=text/xml; subtype=gml/3.1.1"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/xml; subtype=gml/3.1.1",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi (text/xml; subtype=gml/3.1.1)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dmehg_200403_jsi&outputFormat=GML2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "GML2",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi (GML2)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dmehg_200403_jsi&outputFormat=KML"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "KML",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi (KML)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dmehg_200403_jsi&outputFormat=SHAPE-ZIP"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "SHAPE-ZIP",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi (SHAPE-ZIP)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dmehg_200403_jsi&outputFormat=application/gml+xml; version=3.2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/gml+xml; version=3.2",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi (application/gml+xml; version=3.2)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dmehg_200403_jsi&outputFormat=application/json"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/json",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi (application/json)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dmehg_200403_jsi&outputFormat=application/vnd.google-earth.kml xml"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/vnd.google-earth.kml xml",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi (application/vnd.google-earth.kml xml)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dmehg_200403_jsi&outputFormat=application/vnd.google-earth.kml+xml"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/vnd.google-earth.kml+xml",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi (application/vnd.google-earth.kml+xml)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dmehg_200403_jsi&outputFormat=csv"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "csv",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi (csv)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dmehg_200403_jsi&outputFormat=gml3"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "gml3",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi (gml3)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dmehg_200403_jsi&outputFormat=gml32"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "gml32",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi (gml32)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dmehg_200403_jsi&outputFormat=json"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "json",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi (json)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dmehg_200403_jsi&outputFormat=text/csv"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/csv",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi (text/csv)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dmehg_200403_jsi&outputFormat=text/xml; subtype=gml/2.1.2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/xml; subtype=gml/2.1.2",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi (text/xml; subtype=gml/2.1.2)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dmehg_200403_jsi&outputFormat=text/xml; subtype=gml/3.2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/xml; subtype=gml/3.2",
+        "dct:title": "GMOS:urn_dmehg_200403_jsi (text/xml; subtype=gml/3.2)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgr_200403_jsi&outputFormat=text/xml; subtype=gml/3.1.1"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/xml; subtype=gml/3.1.1",
+        "dct:title": "GMOS:urn_hgr_200403_jsi (text/xml; subtype=gml/3.1.1)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgr_200403_jsi&outputFormat=GML2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "GML2",
+        "dct:title": "GMOS:urn_hgr_200403_jsi (GML2)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgr_200403_jsi&outputFormat=KML"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "KML",
+        "dct:title": "GMOS:urn_hgr_200403_jsi (KML)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgr_200403_jsi&outputFormat=SHAPE-ZIP"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "SHAPE-ZIP",
+        "dct:title": "GMOS:urn_hgr_200403_jsi (SHAPE-ZIP)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgr_200403_jsi&outputFormat=application/gml+xml; version=3.2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/gml+xml; version=3.2",
+        "dct:title": "GMOS:urn_hgr_200403_jsi (application/gml+xml; version=3.2)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgr_200403_jsi&outputFormat=application/json"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/json",
+        "dct:title": "GMOS:urn_hgr_200403_jsi (application/json)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgr_200403_jsi&outputFormat=application/vnd.google-earth.kml xml"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/vnd.google-earth.kml xml",
+        "dct:title": "GMOS:urn_hgr_200403_jsi (application/vnd.google-earth.kml xml)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgr_200403_jsi&outputFormat=application/vnd.google-earth.kml+xml"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/vnd.google-earth.kml+xml",
+        "dct:title": "GMOS:urn_hgr_200403_jsi (application/vnd.google-earth.kml+xml)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgr_200403_jsi&outputFormat=csv"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "csv",
+        "dct:title": "GMOS:urn_hgr_200403_jsi (csv)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgr_200403_jsi&outputFormat=gml3"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "gml3",
+        "dct:title": "GMOS:urn_hgr_200403_jsi (gml3)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgr_200403_jsi&outputFormat=gml32"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "gml32",
+        "dct:title": "GMOS:urn_hgr_200403_jsi (gml32)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgr_200403_jsi&outputFormat=json"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "json",
+        "dct:title": "GMOS:urn_hgr_200403_jsi (json)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgr_200403_jsi&outputFormat=text/csv"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/csv",
+        "dct:title": "GMOS:urn_hgr_200403_jsi (text/csv)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgr_200403_jsi&outputFormat=text/xml; subtype=gml/2.1.2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/xml; subtype=gml/2.1.2",
+        "dct:title": "GMOS:urn_hgr_200403_jsi (text/xml; subtype=gml/2.1.2)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgr_200403_jsi&outputFormat=text/xml; subtype=gml/3.2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/xml; subtype=gml/3.2",
+        "dct:title": "GMOS:urn_hgr_200403_jsi (text/xml; subtype=gml/3.2)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgt_200403_jsi&outputFormat=text/xml; subtype=gml/3.1.1"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/xml; subtype=gml/3.1.1",
+        "dct:title": "GMOS:urn_hgt_200403_jsi (text/xml; subtype=gml/3.1.1)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgt_200403_jsi&outputFormat=GML2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "GML2",
+        "dct:title": "GMOS:urn_hgt_200403_jsi (GML2)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgt_200403_jsi&outputFormat=KML"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "KML",
+        "dct:title": "GMOS:urn_hgt_200403_jsi (KML)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgt_200403_jsi&outputFormat=SHAPE-ZIP"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "SHAPE-ZIP",
+        "dct:title": "GMOS:urn_hgt_200403_jsi (SHAPE-ZIP)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgt_200403_jsi&outputFormat=application/gml+xml; version=3.2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/gml+xml; version=3.2",
+        "dct:title": "GMOS:urn_hgt_200403_jsi (application/gml+xml; version=3.2)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgt_200403_jsi&outputFormat=application/json"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/json",
+        "dct:title": "GMOS:urn_hgt_200403_jsi (application/json)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgt_200403_jsi&outputFormat=application/vnd.google-earth.kml xml"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/vnd.google-earth.kml xml",
+        "dct:title": "GMOS:urn_hgt_200403_jsi (application/vnd.google-earth.kml xml)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgt_200403_jsi&outputFormat=application/vnd.google-earth.kml+xml"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "application/vnd.google-earth.kml+xml",
+        "dct:title": "GMOS:urn_hgt_200403_jsi (application/vnd.google-earth.kml+xml)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgt_200403_jsi&outputFormat=csv"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "csv",
+        "dct:title": "GMOS:urn_hgt_200403_jsi (csv)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgt_200403_jsi&outputFormat=gml3"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "gml3",
+        "dct:title": "GMOS:urn_hgt_200403_jsi (gml3)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgt_200403_jsi&outputFormat=gml32"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "gml32",
+        "dct:title": "GMOS:urn_hgt_200403_jsi (gml32)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgt_200403_jsi&outputFormat=json"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "json",
+        "dct:title": "GMOS:urn_hgt_200403_jsi (json)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgt_200403_jsi&outputFormat=text/csv"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/csv",
+        "dct:title": "GMOS:urn_hgt_200403_jsi (text/csv)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgt_200403_jsi&outputFormat=text/xml; subtype=gml/2.1.2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/xml; subtype=gml/2.1.2",
+        "dct:title": "GMOS:urn_hgt_200403_jsi (text/xml; subtype=gml/2.1.2)"
+      },
+      {
+        "dcat:accessURL": {
+          "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_hgt_200403_jsi&outputFormat=text/xml; subtype=gml/3.2"
+        },
+        "@type": "dcat:Distribution",
+        "dct:conformsTo": "text/xml; subtype=gml/3.2",
+        "dct:title": "GMOS:urn_hgt_200403_jsi (text/xml; subtype=gml/3.2)"
+      }
+    ],
+    "dct:creator": {
+      "foaf:name": "Jožef Stefan Institute, Department of Environmental Sciences",
+      "@type": "foaf:Agent"
+    },
+    "dct:description": "The work program of the MED-OCEANOR 2004 was part of the MERCYMS project \"An Integrated Approach to Assess the Mercury Cycle into the Mediterranean Basin\", funded by the European Commission -DG Research (EVK3-2002-00070). The measurement campaign took place in spring, from March 17th to April 5th, 2004 aboard the Italian National Research Council (CNR) Research Vessel, the R/V Urania. Water samples for Hg speciation were collected at six locations (Thyrrhenian Sea, north and south Western Mediterranean, Strait of Sicily, Ionian Sea and Strait of Otranto). //Data are archived inside an indipendent data mart, which include the following fields:\n\nDATASOURCE (text): Identification of the data source (station, campaign, etc.)\nELEV (numeric): Elevation of the measurement [m]\nVALUE (numeric): Value of the variable (see TARGET)\nUOM (text): Unit of measure of the measurement\nTSTAMP WITHOUT TIME ZONE (timestamp): Time Stamp of the measurement [yyyy-mm-dd hh:mm]\nLAT (numeric): Latitude [decimal degrees North, EPSG 4326]\nLON (numeric): Longitude [decimal degrees East, EPSG 4326]\nGMOSORIGIN (text): Name of the GMOS database\nTARGET (text): Observed variable (tgm, rgm, temp, etc.)\nGEOM (Geometry): Geometric characteristics of the point (coordinates and EPSG)\nID (integer): Sequential universally unique identifier \nGMOS_DATASET (text): Name of the downloaded file",
+    "dcat:theme": [
+      "environment",
+      "oceans",
+      "reactive mercury",
+      "total mercury",
+      "dimethylmercury"
+    ],
+    "@id": "http://gs-service-production.geodab.eu/gs-service/services/essi/view/sage/geodcat/dataset/051d84a4-6d01-4a94-b333-881f7d8d5dfb",
+    "dct:conformsTo": {
+      "@id": "http://data.europa.eu/930/"
+    },
+    "dct:title": "GMOS MED-OCEANOR: Deep water profiles for mercury in 2004 over the Mediterranean Basin (Jožef Stefan Institute)",
+    "dct:publisher": {
+      "foaf:name": "CNR-Institute of Atmospheric Pollution Research",
+      "@type": "foaf:Agent"
+    }
+  },
+  "edc:proxyQueryParams": "true",
+  "edc:id": "gdds-051d84a4-6d01-4a94-b333-881f7d8d5dfb",
+  "edc:contenttype": "application/octet-stream",
+  "edc:baseUrl": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:urn_dgm_200403_jsi&outputFormat=text/csv",
+  "edc:baseUrlDownloadable": "true"
+}

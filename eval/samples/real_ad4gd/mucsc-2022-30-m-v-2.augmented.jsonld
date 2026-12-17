@@ -1,0 +1,105 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "org": "http://www.w3.org/ns/org#"
+  },
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/ad4gd_mucsc-2022-30-m-v-2",
+      "@type": "dcat:Dataset",
+      "dcat:dataQuality": "Vidal-Macua JJ, Zabala A, Ninyerola M, Pons X (2017) Developing spatially and thematically detailed backdated maps for land cover studies. International Journal of Digital Earth 10 (2): 175-206. https://dx.doi.org/10.1080/17538947.2016.1213320 <<*>> González-Guerrero O, Pons X (2020) The 2017 Land Use/Land Cover Map of Catalonia based on Sentinel-2 images and auxiliary data. Revista de Teledetección 55: 81-92. DOI: 10.4995/raet.2020.13112. https://doi.org/10.4995/raet.2020.13112. <<*>> Padial-Iglesias M, Serra P, Ninyerola M, Pons X. A Framework of Filtering Rules over Ground Truth Samples to Achieve Higher Accuracy in Land Cover Maps. Remote Sensing. 2021; 13(14):2662. https://doi.org/10.3390/rs13142662",
+      "dcat:granularity": "25000",
+      "dcat:theme": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/coberta terrestre"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/teledetecció"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/cartografia (mapes)"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/GEMET%20Thesaurus%20version%201.0/ús del sòl"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/Tesaurus%20del%20MiraMon%20-%20Lloc/Catalunya"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/farming"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/biota"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/imageryBaseMapsEarthCover"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/inlandWaters"
+        }
+      ],
+      "dct:abstract": "Cartografia d'usos i cobertes del sòl de Catalunya de l'any 2022 obtinguda mitjançant classificació automàtica d'imatges Sentinel-2A i Sentinel-2B de resolució espacial 10 m i informació auxiliar proporcionada per la Generalitat de Catalunya provinent del Mapa urbanístic de Catalunya (https://territori.gencat.cat/ca/06_territori_i_urbanisme/observatori_territori/mapa_urbanistic_de_catalunya/) i  el Graf de carreteres (https://territori.gencat.cat/ca/01_departament/12_cartografia_i_toponimia/bases_cartografiques/infraestructures_mobilitat/infraestructures_terrestres/graf_infraestructures_terrestres) del Departament de Territori, així com de la  Base cartogràfica d'incendis forestals (https://agricultura.gencat.cat/ca/serveis/cartografia-sig/bases-cartografiques/boscos/incendis-forestals) del Departament d'Acció Climàtica, Alimentació i Agenda Rural i les dades del lidar del Institut Cartogràfic i Geològic de Catalunya (ICGC) (https://www.icgc.cat/Administracio-i-empresa/Descarregues/Elevacions/Dades-lidar).",
+      "dct:identifier": "ad4gd_mucsc-2022-30-m-v-2",
+      "dct:issued": "2022-12-21",
+      "dct:language": "cat",
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dct:relation": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/metadata/a110782b-b213-4922-988a-8778a66f8d9d"
+      },
+      "dct:title": "Land Use Land Cover Map of Catalonia - 2022 — Instance Segmentation",
+      "dct:updated": "2023-12-21",
+      "dct:description": "Instance segmentation annotations produced by Timeworx.io from client-provided source data.",
+      "dcat:keyword": [
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "prov:wasDerivedFrom": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/MUCSC_2022_30_m_v_2",
+        "dct:title": "Land Use Land Cover Map of Catalonia - 2022"
+      },
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/ad4gd_mucsc-2022-30-m-v-2#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/ad4gd_mucsc-2022-30-m-v-2.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/resource/63a296c5-f132-4174-bac5-babe5ad94f2a",
+      "@type": "dcat:Dataset",
+      "dcat:dataQuality": "Extracció de dades del GBIF",
+      "dcat:distribution": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/63a296c5-f132-4174-bac5-babe5ad94f2a/attachments/GBIF_Mammals_ANSI.csv"
+      },
+      "dcat:keyword": [
+        "Mammals",
+        "GBIF",
+        "Occurrence"
+      ],
+      "dcat:theme": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/biota"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/thesaurus/iso/topicCategory/environment"
+        }
+      ],
+      "dct:abstract": "Subset query performed on 23/10/2023 on GBIF mammals occurrences data on the overall 2017 year.",
+      "dct:accrualPeriodicity": "notPlanned",
+      "dct:identifier": "63a296c5-f132-4174-bac5-babe5ad94f2a",
+      "dct:issued": "2023-10-23",
+      "dct:language": "eng",
+      "dct:license": [
+        "copyright",
+        "otherRestictions",
+        ""
+      ],
+      "dct:publisher": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/organization/CREAF"
+      },
+      "dct:spatial": {
+        "@id": "_:N8cf725131ffd468ea6c02d3fe1dea377"
+      },
+      "dct:temporal": "2017-01-01\n          /\n          2017-12-31",
+      "dct:title": "Mammals occurrences GBIF",
+      "foaf:thumbnail": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/ad4gd/api/records/63a296c5-f132-4174-bac5-babe5ad94f2a/attachments/GBIF_Mammals_overview.png"
+      }
+    },
+    {
+      "@id": "_:N8cf725131ffd468ea6c02d3fe1dea377",
+      "@type": "http://www.opengis.net/rdf#Polygon",
+      "http://www.opengis.net/rdf#asWKT": {
+        "@type": "http://www.opengis.net/rdf#WKTLiteral",
+        "@value": "<http://www.opengis.net/def/crs/OGC/1.3/CRS84>\n            Polygon((0.40 40.36, 0.40 43.00, 3.62 43.00, 3.62 40.36, 0.40 40.36))"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=63a296c5-f132-4174-bac5-babe5ad94f2a",
+      "dct:format": {
+        "@id": "_:Nfab0c94b62764bb78f419370de9abc87"
+      }
+    },
+    {
+      "@id": "_:Nfab0c94b62764bb78f419370de9abc87",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "application/xml",
+      "rdfs:label": "XML"
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork/metadata/63a296c5-f132-4174-bac5-babe5ad94f2a",
+      "@type": "dcat:CatalogRecord",
+      "dct:issued": "2025-04-08",
+      "dct:modified": "2025-04-08",
+      "dct:references": [
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork/srv/eng/xml.metadata.get?uuid=63a296c5-f132-4174-bac5-babe5ad94f2a"
+        },
+        {
+          "@id": "https://catalogue.grumets.cat/geonetwork?uuid=63a296c5-f132-4174-bac5-babe5ad94f2a"
+        }
+      ],
+      "foaf:primaryTopic": {
+        "@id": "https://catalogue.grumets.cat/geonetwork/resource/63a296c5-f132-4174-bac5-babe5ad94f2a"
+      }
+    },
+    {
+      "@id": "https://catalogue.grumets.cat/geonetwork?uuid=63a296c5-f132-4174-bac5-babe5ad94f2a",
+      "dct:format": {
+        "@id": "_:N5a812e801da44d41a7472fca9ea26659"
+      }
+    },
+    {
+      "@id": "_:N5a812e801da44d41a7472fca9ea26659",
+      "@type": "dct:IMT",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#value": "text/html",
+      "rdfs:label": "HTML"
+    }
+  ]
+}

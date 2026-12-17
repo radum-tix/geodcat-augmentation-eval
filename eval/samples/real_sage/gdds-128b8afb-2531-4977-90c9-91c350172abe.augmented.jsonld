@@ -1,0 +1,267 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/sage_gdds-128b8afb-2531-4977-90c9-91c350172abe",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "dWMxMC1vcGVuLXBvbGljeS1nZGRzLTEyOGI4YWZiLTI1MzEtNDk3Ny05MGM5LTkxYzM1MDE3MmFiZQ==:Z2Rkcy0xMjhiOGFmYi0yNTMxLTQ5NzctOTBjOS05MWMzNTAxNzJhYmU=:ODIyYTkxZDAtYjY1ZS00NjljLWI1NmItM2FkYjNjYmViZGZm",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/sage_gdds-128b8afb-2531-4977-90c9-91c350172abe#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/sage_gdds-128b8afb-2531-4977-90c9-91c350172abe.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "1.0",
+      "edc:name": "GMOS in-situ: Celestún (Mexico)",
+      "edc:metadata": {
+        "dct:issued": "2023-10-10",
+        "dcat:landingPage": {
+          "@id": "http://gs-service-production.geodab.eu/gs-service/services/essi/view/sage/geodcat/dataset/128b8afb-2531-4977-90c9-91c350172abe"
+        },
+        "dcat:keyword": "GMOS in-situ ACT",
+        "dct:spatial": {
+          "@type": "dct:Location",
+          "dcat:bbox": {
+            "@value": "POLYGON ((-90.38319 20.85828, -90.38298999999999 20.85828, -90.38298999999999 20.85848, -90.38319 20.85848, -90.38319 20.85828))",
+            "@type": "gsp:wktLiteral"
+          }
+        },
+        "dct:accessRights": "intellectualPropertyRights",
+        "@type": "dcat:Dataset",
+        "dct:identifier": "gdds-128b8afb-2531-4977-90c9-91c350172abe",
+        "dcat:distribution": [
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "OGC:WMS-1.3.0-http-get-capabilities",
+            "dct:title": "GMOS:CST"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "OGC:WFS",
+            "dct:title": "GMOS:CST"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=text/xml; subtype=gml/3.1.1"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "text/xml; subtype=gml/3.1.1",
+            "dct:title": "GMOS:CST (text/xml; subtype=gml/3.1.1)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=GML2"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "GML2",
+            "dct:title": "GMOS:CST (GML2)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=KML"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "KML",
+            "dct:title": "GMOS:CST (KML)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=SHAPE-ZIP"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "SHAPE-ZIP",
+            "dct:title": "GMOS:CST (SHAPE-ZIP)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=application/gml+xml; version=3.2"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "application/gml+xml; version=3.2",
+            "dct:title": "GMOS:CST (application/gml+xml; version=3.2)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=application/json"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "application/json",
+            "dct:title": "GMOS:CST (application/json)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=application/vnd.google-earth.kml xml"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "application/vnd.google-earth.kml xml",
+            "dct:title": "GMOS:CST (application/vnd.google-earth.kml xml)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=application/vnd.google-earth.kml+xml"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "application/vnd.google-earth.kml+xml",
+            "dct:title": "GMOS:CST (application/vnd.google-earth.kml+xml)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=csv"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "csv",
+            "dct:title": "GMOS:CST (csv)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=gml3"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "gml3",
+            "dct:title": "GMOS:CST (gml3)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=gml32"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "gml32",
+            "dct:title": "GMOS:CST (gml32)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=json"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "json",
+            "dct:title": "GMOS:CST (json)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=text/csv"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "text/csv",
+            "dct:title": "GMOS:CST (text/csv)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=text/xml; subtype=gml/2.1.2"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "text/xml; subtype=gml/2.1.2",
+            "dct:title": "GMOS:CST (text/xml; subtype=gml/2.1.2)"
+          },
+          {
+            "dcat:accessURL": {
+              "@id": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=text/xml; subtype=gml/3.2"
+            },
+            "@type": "dcat:Distribution",
+            "dct:conformsTo": "text/xml; subtype=gml/3.2",
+            "dct:title": "GMOS:CST (text/xml; subtype=gml/3.2)"
+          }
+        ],
+        "dct:creator": {
+          "foaf:name": "UJF-LGGE (Universitè Joseph Fourier-Laboratory of Glaciology)",
+          "@type": "foaf:Agent"
+        },
+        "dct:description": "Total Mercury (THg) in wet deposition was collected at Celestun site using an automated wet-only precipitation collection system.//Data are archived inside an indipendent data mart, which include the following fields:\n\nDATASOURCE (text): Identification of the data source (station, campaign, etc.)\nELEV (numeric): Elevation of the measurement [m]\nVALUE (numeric): Value of the variable (see TARGET)\nUOM (text): Unit of measure of the measurement\nTSTAMP WITHOUT TIME ZONE (timestamp): Time Stamp of the measurement [yyyy-mm-dd hh:mm]\nLAT (numeric): Latitude [decimal degrees North, EPSG 4326]\nLON (numeric): Longitude [decimal degrees East, EPSG 4326]\nGMOSORIGIN (text): Name of the GMOS database\nTARGET (text): Observed variable (tgm, rgm, temp, etc.)\nGEOM (Geometry): Geometric characteristics of the point (coordinates and EPSG)\nID (integer): Sequential universally unique identifier \nGMOS_DATASET (text): Name of the downloaded file",
+        "dcat:theme": [
+          "environment",
+          "atmospheric mercury monitoring stations",
+          "total gaseous mercury"
+        ],
+        "@id": "http://gs-service-production.geodab.eu/gs-service/services/essi/view/sage/geodcat/dataset/128b8afb-2531-4977-90c9-91c350172abe",
+        "dct:conformsTo": {
+          "@id": "http://data.europa.eu/930/"
+        },
+        "dct:title": "GMOS in-situ: Celestún (Mexico)"
+      },
+      "edc:proxyQueryParams": "true",
+      "edc:id": "gdds-128b8afb-2531-4977-90c9-91c350172abe",
+      "edc:contenttype": "application/octet-stream",
+      "edc:baseUrl": "https://sdi.iia.cnr.it/gmosgeoserver/ows?request=GetFeature&service=WFS&version=1.1.0&typeName=GMOS:CST&outputFormat=text/csv",
+      "edc:baseUrlDownloadable": "true",
+      "dct:identifier": "sage_gdds-128b8afb-2531-4977-90c9-91c350172abe",
+      "dct:title": "Untitled Dataset — Instance Segmentation",
+      "dct:description": "Instance segmentation annotations produced by Timeworx.io from client-provided source data.",
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dcat:keyword": [
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "prov:wasDerivedFrom": {
+        "@id": "gdds-128b8afb-2531-4977-90c9-91c350172abe"
+      }
+    }
+  ]
+}

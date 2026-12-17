@@ -1,0 +1,74 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "B-Cubed_bcdbb4e2-b9eb-448d-9467-733e744f2b9a-without-GBIF",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "dGVzdC1jb250cmFjdC1kZWZpbml0aW9uLTAwMQ==:Qi1DdWJlZF9iY2RiYjRlMi1iOWViLTQ0OGQtOTQ2Ny03MzNlNzQ0ZjJiOWEtd2l0aG91dC1HQklG:Yzg4NjQyYmEtZDVjZS00NGY5LTkzOGUtOWRlZjE1YzQ0YjMy",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PULL"
+          },
+          "dcat:accessService": {
+            "@id": "e63e0bde-d04f-4b0f-ad49-95ae37d85bc1",
+            "@type": "dcat:DataService"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PUSH"
+          },
+          "dcat:accessService": {
+            "@id": "b03af151-60af-4130-b31a-67b74f5e575b",
+            "@type": "dcat:DataService"
+          }
+        }
+      ],
+      "edc:proxyPath": "false",
+      "edc:name": "B-Cubed_bcdbb4e2-b9eb-448d-9467-733e744f2b9a-without-GBIF",
+      "dct:title": "B-Cubed_bcdbb4e2-b9eb-448d-9467-733e744f2b9a-without-GBIF",
+      "edc:proxyQueryParams": "false",
+      "edc:id": "B-Cubed_bcdbb4e2-b9eb-448d-9467-733e744f2b9a-without-GBIF",
+      "edc:contenttype": "application/json",
+      "edc:baseUrlDownloadable": "true"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/radum-tix/geodcat-augmentation-eval/eval/results/schemas/e4_latency.schema.json",
+  "title": "E4 end-to-end latency row",
+  "type": "object",
+  "properties": {
+    "concurrency": {
+      "enum": [
+        "c1",
+        "c10",
+        "c50"
+      ],
+      "description": "Concurrent clients."
+    },
+    "n_requests": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Requests issued."
+    },
+    "p50_ms": {
+      "type": "number",
+      "minimum": 0.0,
+      "description": "Median response time."
+    },
+    "p95_ms": {
+      "type": "number",
+      "minimum": 0.0,
+      "description": "95th percentile."
+    },
+    "p99_ms": {
+      "type": "number",
+      "minimum": 0.0,
+      "description": "99th percentile."
+    },
+    "failures": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Failed requests."
+    }
+  },
+  "required": [
+    "concurrency",
+    "n_requests",
+    "p50_ms",
+    "p95_ms",
+    "p99_ms",
+    "failures"
+  ],
+  "additionalProperties": false,
+  "description": "NOT reproducible from this repository: measured against a running HTTP service that is deliberately not published here."
+}

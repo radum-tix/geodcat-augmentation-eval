@@ -1,0 +1,157 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "https://timeworx.io/datasets/sage_gdds-130d85f5-adf7-434e-8ac7-d43c13d543d1",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "dWMxMC1vcGVuLXBvbGljeS1nZGRzLTEzMGQ4NWY1LWFkZjctNDM0ZS04YWM3LWQ0M2MxM2Q1NDNkMQ==:Z2Rkcy0xMzBkODVmNS1hZGY3LTQzNGUtOGFjNy1kNDNjMTNkNTQzZDE=:M2IxOTViNzQtODYzZC00NTJjLWE1OTMtNDc0OWE2NTczNjZh",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@id": "https://timeworx.io/datasets/sage_gdds-130d85f5-adf7-434e-8ac7-d43c13d543d1#dist-coco",
+          "@type": "dcat:Distribution",
+          "dct:title": "Instance Annotations (COCO Format)",
+          "dcat:accessURL": {
+            "@id": "https://example.org/coco/sage_gdds-130d85f5-adf7-434e-8ac7-d43c13d543d1.json",
+            "@type": "rdfs:Resource"
+          },
+          "dct:format": {
+            "@id": "https://www.iana.org/assignments/media-types/application/json",
+            "@type": "dct:MediaTypeOrExtent"
+          },
+          "dct:conformsTo": {
+            "@type": "dct:Standard",
+            "dct:title": "MS COCO Object Detection Format"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "1.0",
+      "edc:name": "GOS4M Hermes Decision Support System (HDSS)",
+      "edc:metadata": {
+        "dct:issued": "2023-10-10",
+        "dcat:landingPage": {
+          "@id": "http://gs-service-production.geodab.eu/gs-service/services/essi/view/sage/geodcat/dataset/130d85f5-adf7-434e-8ac7-d43c13d543d1"
+        },
+        "dcat:keyword": [
+          "DECISION SUPPORT SYSTEM",
+          "E-SHAPE",
+          "AMAP"
+        ],
+        "dct:spatial": {
+          "@type": "dct:Location",
+          "dcat:bbox": {
+            "@value": "POLYGON ((-180.00 -89.00, 180.00 -89.00, 180.00 89.00, -180.00 89.00, -180.00 -89.00))",
+            "@type": "gsp:wktLiteral"
+          }
+        },
+        "@type": "dcat:Dataset",
+        "dct:identifier": "gdds-130d85f5-adf7-434e-8ac7-d43c13d543d1",
+        "dcat:distribution": {
+          "dcat:accessURL": {
+            "@id": "https://sdi.iia.cnr.it/hermes/"
+          },
+          "@type": "dcat:Distribution",
+          "dct:conformsTo": "WWW:LINK-1.0-http--link",
+          "dct:title": "HERMES Web Adress"
+        },
+        "dcat:contactPoint": {
+          "foaf:name": "CNR-Institute of Atmospheric Pollution Research",
+          "@type": "foaf:Agent"
+        },
+        "dct:creator": [
+          {
+            "foaf:name": "CNR-Institute of Atmospheric Pollution Research",
+            "@type": "foaf:Agent"
+          },
+          {
+            "foaf:name": "CNR-Institute of Atmospheric Pollution Research",
+            "@type": "foaf:Agent"
+          }
+        ],
+        "dct:description": "The Hermes Decision Support System (HDSS) is a web-based downstream service to evaluate in real-time the effects of anthropogenic Hg emission reduction, from different regions and industrial activities/sectors on land and oceans. The service developed under E-SHAPE project (GA n. 820852), was designed to assist policy makers in defining reduction strategies and to assess the impact of emission scenarios on Hg deposition over both the short (1 year) and long term (up to 30 years), as well as the effect on Hg bio-accumulation in food-chains. Hermes is the core of the service, being a statistical emulator built on numerous runs of a state of art Hg Chemical Transport Model, Echmerit, developed and maintained at CNR-IIA, in a source-receptor framework.\n\n\nThe web portal is available on https://sdi.iia.cnr.it/hermes/\nIn this web portal dashboard is provided to final user in order to export HERMES process and services by mean of different widgets",
+        "dcat:theme": [
+          "environment",
+          "atmospheric modeling",
+          "biogeochemical model",
+          "trophic level",
+          "emission reduction strategies",
+          "emission sources",
+          "annual deposition",
+          "anthropogenic emissions",
+          "annual emissions",
+          "decision-makers"
+        ],
+        "@id": "http://gs-service-production.geodab.eu/gs-service/services/essi/view/sage/geodcat/dataset/130d85f5-adf7-434e-8ac7-d43c13d543d1",
+        "dct:conformsTo": {
+          "@id": "http://data.europa.eu/930/"
+        },
+        "dct:title": "GOS4M Hermes Decision Support System (HDSS)"
+      },
+      "edc:proxyQueryParams": "true",
+      "edc:id": "gdds-130d85f5-adf7-434e-8ac7-d43c13d543d1",
+      "edc:contenttype": "application/octet-stream",
+      "edc:baseUrl": "http://gs-service-production.geodab.eu/gs-service/services/essi/view/sage/geodcat/dataset/130d85f5-adf7-434e-8ac7-d43c13d543d1",
+      "edc:baseUrlDownloadable": "true",
+      "dct:identifier": "sage_gdds-130d85f5-adf7-434e-8ac7-d43c13d543d1",
+      "dct:title": "Untitled Dataset — Instance Segmentation",
+      "dct:description": "Instance segmentation annotations produced by Timeworx.io from client-provided source data.",
+      "dct:publisher": {
+        "@id": "https://timeworx.io/organization",
+        "@type": [
+          "org:Organization",
+          "foaf:Organization",
+          "foaf:Agent"
+        ],
+        "foaf:name": "Timeworx.io"
+      },
+      "dcat:keyword": [
+        {
+          "@language": "en",
+          "@value": "Instance Segmentation"
+        },
+        {
+          "@language": "en",
+          "@value": "Plant Counting"
+        }
+      ],
+      "prov:wasDerivedFrom": {
+        "@id": "gdds-130d85f5-adf7-434e-8ac7-d43c13d543d1"
+      }
+    }
+  ]
+}

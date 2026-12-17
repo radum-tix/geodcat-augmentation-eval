@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/radum-tix/geodcat-augmentation-eval/eval/results/schemas/e2_zeroloss.schema.json",
+  "title": "E2 zero-loss aggregate row, as reported",
+  "type": "object",
+  "properties": {
+    "source": {
+      "enum": [
+        "catalogue.grumets.cat",
+        "ceads-data-space.apps.bst2.paas.psnc.pl",
+        "data.europa.eu",
+        "dcat.agrospai.udl.cat",
+        "sage-data-space.apps.bst2.paas.psnc.pl",
+        "synthetic"
+      ],
+      "description": "Catalogue host, or 'synthetic'. The only aggregation key; results are never pooled across these."
+    },
+    "origin": {
+      "type": "string",
+      "description": "'real' or 'synthetic'. Carries both, '|'-joined, if a source ever spans origins."
+    },
+    "strategy": {
+      "enum": [
+        "augment",
+        "regenerate_from_scratch"
+      ],
+      "description": "'augment' is the contribution; 'regenerate_from_scratch' is the baseline."
+    },
+    "n_records": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Records in the bucket."
+    },
+    "client_triples_in_total": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Client triples presented."
+    },
+    "preserved_total": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Client triples surviving in the output."
+    },
+    "lost_total": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Client triples absent, INCLUDING intentional replacements."
+    },
+    "mean_preservation_rate": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "Mean of per-record rates, NOT preserved_total/client_triples_in_total. Records weighted equally."
+    },
+    "min_preservation_rate": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "Minimum per-record rate in the bucket."
+    },
+    "max_preservation_rate": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "Maximum per-record rate in the bucket."
+    }
+  },
+  "required": [
+    "source",
+    "origin",
+    "strategy",
+    "n_records",
+    "client_triples_in_total",
+    "preserved_total",
+    "lost_total",
+    "mean_preservation_rate",
+    "min_preservation_rate",
+    "max_preservation_rate"
+  ],
+  "additionalProperties": false
+}

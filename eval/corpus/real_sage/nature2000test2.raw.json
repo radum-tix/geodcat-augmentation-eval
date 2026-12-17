@@ -1,0 +1,77 @@
+{
+  "@id": "Nature2000test2",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "Y2RfTmF0dXJlMjAwMHRlc3Qy:TmF0dXJlMjAwMHRlc3Qy:ZmU3OTY1ZDMtMTAxYi00Y2FhLWE5MGMtZmFhODhhMmEwMjA0",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "f43e07d2-f507-49c6-ab32-6d50a59808de",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "22f26940-0224-40ef-86b7-af1e1fe1943b",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "dct:license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "dcat:temporalResolution": "P1Y",
+  "edc:proxyPath": "false",
+  "dcat:keyword": "nature conservation",
+  "edc:version": "1.0",
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "http://www.w3.org/2000/01/rdf-schema#label": "Aggregation from MS"
+  },
+  "dct:identifier": "Nat2000",
+  "edc:name": "Natura 2000",
+  "prov:wasDerivedFrom": {
+    "@id": "https://www.eea.europa.eu/en/datahub/datahubitem-view/6fc8ad2d-195d-40f4-bdec-576e7d1268e4"
+  },
+  "dct:description": "Natura 2000 is an ecological network of protected areas, set up to ensure the survival of Europe's most valuable species and habitats. Natura 2000 is based on the 1979 Birds Directive and the 1992 Habitats Directive. Natura 2000 is the key instrument to protect biodiversity in the European Union.",
+  "dct:spatial": {
+    "@type": "dct:Location",
+    "dcat:bbox": {
+      "@type": "gsp:wktLiteral",
+      "@value": "POLYGON(( -3 34, -3 55, 33 55, 33 34, -3 34 ))"
+    }
+  },
+  "edc:baseUrlDownloadable": "true",
+  "dct:provenance": {
+    "@type": "dct:ProvenanceStatement",
+    "http://www.w3.org/2000/01/rdf-schema#label": "From Datahub EEA"
+  },
+  "prov:wasAttributedTo": {
+    "@type": "prov:Agent",
+    "http://www.w3.org/2000/01/rdf-schema#label": "EEA"
+  },
+  "dct:title": "Natura 2000",
+  "edc:proxyQueryParams": "false",
+  "edc:id": "Nature2000test2",
+  "dcat:spatialResolutionInMeters": 2000.0,
+  "edc:contenttype": "application/octet-stream"
+}

@@ -1,0 +1,63 @@
+{
+  "runner": "e3_coco",
+  "command": "python -m eval.run_e3_coco",
+  "generated_at": "2026-12-17T09:25:57+00:00",
+  "reproducibility": "deterministic",
+  "code": {
+    "commit": "7edd89e5ef4075149909f4f408583c7e6bbe7b86",
+    "commit_short": "7edd89e5ef40",
+    "dirty": false,
+    "dirty_paths": null,
+    "branch": "main",
+    "note": null
+  },
+  "environment": {
+    "python": "3.11.7",
+    "python_implementation": "CPython",
+    "platform": "macOS-26.7.3-arm64-arm-64bit",
+    "machine": "arm64",
+    "packages": {
+      "pyshacl": "0.29.1",
+      "rdflib": "7.1.4",
+      "PyLD": "2.0.4",
+      "httpx": "0.28.1",
+      "pytest": "8.3.4",
+      "pycocotools": "2.0.8",
+      "torchvision": "0.20.1",
+      "locust": "2.31.5",
+      "matplotlib": "3.9.2"
+    },
+    "randomness": "No RNG is used in anything that produces a reported number, so there is no seed to fix: determinism follows from the absence of randomness rather than from seeding. The one exception is eval/locustfile.py, which mints a uuid4 per request so the service under test cannot deduplicate them; it affects only E4 panel (a), which is already recorded as not reproducible here. See REPRODUCIBILITY.md."
+  },
+  "inputs": [
+    {
+      "path": "eval/corpus/manifest.csv",
+      "exists": true,
+      "sha256": "bea4f8671efef0d73ebc9fc95280d64fd8af3b38321cc80e1ca36991aab6c7ca",
+      "bytes": 117349
+    }
+  ],
+  "input_set": {
+    "n_files": 335,
+    "sha256": "a95654ee641b62b6d1ad8afa0b03cd3fbdfcd6f2b3005c243dd67e3ac85021e1"
+  },
+  "outputs": [
+    {
+      "path": "eval/results/e3_coco_compat.csv",
+      "exists": true,
+      "sha256": "aa7b78b8dfd71dd807ad57cba2d86653060fe8efae4be917f03c5240d234af9d",
+      "bytes": 2090
+    },
+    {
+      "path": "eval/results/e3_semantic_roundtrip.csv",
+      "exists": true,
+      "sha256": "f7be29344215c33c2fc86101101df16462cf77e4a0b038ffe7830973b9facbf1",
+      "bytes": 444
+    }
+  ],
+  "notes": "Loaders are unmodified third-party libraries; nothing is patched or monkeypatched. Loader versions are in environment.packages, and a different pycocotools or torchvision version is the first thing to check if these results move.",
+  "schema": {
+    "about": "A = T(I) in E. See eval/provenance.py.",
+    "verify": "python -m eval.provenance --verify"
+  }
+}

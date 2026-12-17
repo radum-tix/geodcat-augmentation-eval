@@ -1,0 +1,89 @@
+# Environment and identity declaration for geodcat-augmentation-eval.
+#
+# This file exists to state, in a machine-readable place, which Python
+# this artifact runs on and who produced it. It is deliberately NOT a
+# build configuration: there is no [build-system] table, and the
+# repository is not installable as a package.
+#
+# Why not installable: every module here is imported by its path from
+# the repository root — `src.metadata.augmenter`, `eval.run_e1_conformance`,
+# `tests.shacl_helpers`. That is what `eval/README.md`'s per-table
+# commands assume, what the Makefile runs, and what the manuscript
+# cites. Turning `src/` into an installed distribution would rename
+# every one of those import paths and invalidate commands a reviewer is
+# about to run. The cost of leaving it uninstallable is that you must
+# run the commands from the repository root; the Makefile and the CI
+# workflow both do. See DECISIONS.md.
+#
+# Nothing reads this file at runtime. `requires-python` below is read by
+# pip, uv, tox and GitHub's setup-python action; the rest is metadata
+# for a human or a crawler.
+
+[project]
+name = "geodcat-augmentation-eval"
+version = "2.0.0"
+description = """\
+Reproducible evaluation framework and corpus for GeoDCAT-AP 3.0 SHACL \
+conformance, zero-loss metadata augmentation, COCO toolchain \
+compatibility, and sidecar overhead in a Data Space augmentation \
+pipeline."""
+readme = "README.md"
+requires-python = "==3.11.*"
+keywords = [
+    "GeoDCAT-AP",
+    "SHACL",
+    "Data Space",
+    "JSON-LD",
+    "COCO",
+    "reproducibility",
+    "evaluation framework",
+]
+
+# Code only. The data in this repository is not uniformly licensed and
+# this field cannot express that: our data contributions are CC-BY-4.0,
+# the metadata we authored is CC0-1.0, and no licence is asserted over
+# the harvested third-party records. Read LICENSE-DATA and NOTICE
+# before reusing anything under eval/corpus/ or eval/samples/.
+license = { text = "Apache-2.0" }
+
+# Order and spelling follow CITATION.cff, which is the authoritative
+# author list. ORCIDs live there; this table carries names only,
+# because `[project.authors]` has no field for them.
+authors = [
+    { name = "Radu-Corneliu Marin" },
+    { name = "Alexandru Gherghina-Pestrea" },
+    { name = "Filipi Miranda Soares" },
+    { name = "Clément Jonquet" },
+    { name = "Roberto García" },
+    { name = "Raul Palma" },
+    { name = "Daniel Parkhanovich" },
+    { name = "Mateusz Świercz" },
+    { name = "Radu-Ioan Ciobanu" },
+]
+
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[project.urls]
+Repository = "https://github.com/radum-tix/geodcat-augmentation-eval"
+# Concept DOI: always resolves to the latest version. The version DOI
+# for v2.0.0 is minted at release and recorded in CITATION.cff.
+Archive = "https://doi.org/10.5281/zenodo.20598936"
+Changelog = "https://github.com/radum-tix/geodcat-augmentation-eval/blob/main/CHANGELOG.md"
+
+# Dependencies are not declared here. They live in requirements.txt
+# (runtime), requirements-dev.txt (experiments and gates) and
+# requirements.lock (the fully resolved closure of both, which is what
+# the committed results were produced in). Duplicating them into a
+# [project.dependencies] table that nothing installs from would create
+# a second list to keep in step with the first.
+#
+# pytest configuration stays in pytest.ini rather than moving to a
+# [tool.pytest.ini_options] table here: the manuscript and eval/README.md
+# both name `pytest` invocations, and moving the config is a change with
+# no benefit this close to submission.

@@ -1,0 +1,96 @@
+{
+  "@context": [
+    "https://w3id.org/edc/connector/management/v2",
+    {
+      "dspace": "https://w3id.org/dspace/2025/1/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "prov": "http://www.w3.org/ns/prov#",
+      "edc": "https://w3id.org/edc/v0.0.1/ns/",
+      "adms": "http://www.w3.org/ns/adms#",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "gsp": "http://www.opengis.net/ont/geosparql#",
+      "locn": "http://www.w3.org/ns/locn#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "odrl": "http://www.w3.org/ns/odrl/2/",
+      "stac": "https://stacspec.org/terms/",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "dct": "http://purl.org/dc/terms/",
+      "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+    {
+      "@base": "https://sage-public-dashboard-sage-data-space.apps.bst2.paas.psnc.pl/api/catalog-proxy/catalog/request"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "Test",
+      "@type": "dcat:Dataset",
+      "odrl:hasPolicy": {
+        "@id": "Y29sb3Vyc19jb250cmFjdA==:VGVzdA==:YzUzYjdhZmQtNWUwNC00NzgzLTgxMjMtMjdlMWVjN2MzNzE5",
+        "@type": "odrl:Offer",
+        "odrl:permission": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          },
+          "odrl:constraint": [
+            {
+              "odrl:leftOperand": {
+                "@id": "edc:timeInterval"
+              },
+              "odrl:operator": {
+                "@id": "odrl:gteq"
+              },
+              "odrl:rightOperand": "2026-10-16T11:19:21.000Z"
+            },
+            {
+              "odrl:leftOperand": {
+                "@id": "edc:timeInterval"
+              },
+              "odrl:operator": {
+                "@id": "odrl:lteq"
+              },
+              "odrl:rightOperand": "2026-10-16T16:19:22.000Z"
+            }
+          ]
+        },
+        "odrl:prohibition": {
+          "odrl:action": {
+            "@id": "odrl:use"
+          }
+        },
+        "odrl:obligation": []
+      },
+      "dcat:distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PULL"
+          },
+          "dcat:accessService": {
+            "@id": "8d81de8b-b7c4-4df4-80d8-2174abb79498",
+            "@type": "dcat:DataService"
+          }
+        },
+        {
+          "@type": "dcat:Distribution",
+          "dct:format": {
+            "@id": "HttpData-PUSH"
+          },
+          "dcat:accessService": {
+            "@id": "65e0b2f7-1db1-46a1-b6bd-64a7ec1c03bd",
+            "@type": "dcat:DataService"
+          }
+        }
+      ],
+      "edc:proxyPath": "true",
+      "edc:version": "1.0",
+      "edc:name": "Colour data",
+      "edc:metadata": {},
+      "edc:proxyQueryParams": "true",
+      "edc:id": "Test",
+      "edc:contenttype": "application/json",
+      "edc:baseUrl": "https://jsonlint.com/datasets/colors.json",
+      "edc:baseUrlDownloadable": "true"
+    }
+  ]
+}

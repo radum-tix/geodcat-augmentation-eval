@@ -1,0 +1,44 @@
+# Validators for the metadata files, in their own environment.
+#
+# These check CITATION.cff against the CFF 1.2.0 schema and the JSON
+# Schemas under eval/results/schemas/ against their own meta-schema.
+# They are not needed to run a single experiment, and they must NOT be
+# installed alongside requirements-dev.txt.
+#
+# Why separate, concretely: cffconvert 2.0.0 pins `jsonschema<4`, which
+# resolves to 3.2.0 — a release with no `Draft202012Validator`, which is
+# exactly what the schemas in this repository declare. Installing both
+# into one environment means whichever was installed second wins, and
+# the loser fails in a way that looks like a bad schema rather than a
+# bad environment. They are also pulled into the experiment virtualenv
+# by nothing, so putting them there would widen the environment the
+# results were produced in for no reason.
+#
+# Use two throwaway virtualenvs, not this file as a whole. cffconvert
+# must be alone; jsonschema and rocrate coexist (verified: rocrate
+# needs only arcp, click, jinja2, python-dateutil and requests):
+#
+#     python -m venv /tmp/cffvenv && /tmp/cffvenv/bin/python -m pip install cffconvert==2.0.0
+#     /tmp/cffvenv/bin/cffconvert --validate -i CITATION.cff
+#
+#     python -m venv /tmp/mdvenv && /tmp/mdvenv/bin/python -m pip install jsonschema==4.26.0 rocrate==0.14.0
+#     /tmp/mdvenv/bin/python -c 'from jsonschema import Draft202012Validator; ...'
+#     /tmp/mdvenv/bin/python -W error::UserWarning -c 'from rocrate.rocrate import ROCrate; ROCrate(".")'
+#
+# The rocrate check is run with warnings as errors on purpose. The
+# reference implementation will happily load a crate whose data entities
+# are unreachable from the root dataset, warning about each one; a crate
+# that merely parses is not a crate that resolves, and the difference is
+# invisible without -W error.
+#
+# `python -m eval.make_dictionaries --check` needs none of these: it
+# validates every CSV against its declared schema with no third-party
+# dependency, which is why that gate is in `make verify` and these are not.
+#
+# Versions below are the ones the v2.0.0 metadata was validated with.
+# They are recorded for provenance, not for a `pip install -r` of this
+# file — see the conflict above.
+
+cffconvert==2.0.0   # needs jsonschema<4; install alone
+jsonschema==4.26.0  # Draft 2020-12; coexists with rocrate
+rocrate==0.14.0     # validates ro-crate-metadata.json; coexists with jsonschema

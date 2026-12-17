@@ -1,0 +1,50 @@
+{
+  "@id": "wine-quickstart-asset",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "d2luZS1xdWlja3N0YXJ0LWFzc2V0LW9mZmVy:d2luZS1xdWlja3N0YXJ0LWFzc2V0:NjZlNjBlODMtMDEzOS00NDA1LTg1N2YtZTZhZTBlNjRhNzZm",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": []
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "706e75b7-78af-4280-9ea8-435f270967a8",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "c6753167-d551-4a9a-b854-356e082efb5e",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "false",
+  "edc:version": "1.0",
+  "edc:name": "UCI Wine recognition dataset",
+  "dct:title": "UCI Wine recognition dataset",
+  "edc:description": "178 wines from three cultivars in the same region of Italy, with 13 chemical measurements each.",
+  "edc:proxyQueryParams": "false",
+  "edc:id": "wine-quickstart-asset",
+  "edc:contenttype": "text/csv",
+  "edc:baseUrlDownloadable": "true"
+}

@@ -1,0 +1,59 @@
+{
+  "@id": "edwin-test-meteo",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "ZWR3aW4tdGVzdC1tZXRlby1jb25yYWN0:ZWR3aW4tdGVzdC1tZXRlbw==:OGI1YTg1ZWQtN2ZiOS00ZWMxLWE1NzMtYzQ1NDZhZDlkOWFl",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      },
+      "odrl:constraint": {
+        "odrl:leftOperand": {
+          "@id": "edc:purpose"
+        },
+        "odrl:operator": {
+          "@id": "odrl:eq"
+        },
+        "odrl:rightOperand": "for individual use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": [],
+    "odrl:assignee": "eDWIN consortium"
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "6455fd3a-60d5-49f4-acbf-7d6e77c14f73",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "487da76f-4ee4-4f33-a35e-e3cd7603a56e",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "1.0",
+  "edc:name": "Edwin test meteo",
+  "dct:title": "Edwin test meteo",
+  "edc:proxyQueryParams": "true",
+  "edc:id": "edwin-test-meteo",
+  "edc:contenttype": "application/json",
+  "edc:baseUrlDownloadable": "true"
+}

@@ -1,4 +1,8 @@
-output_type,origin,n_records,n_conforming,conformance_rate,n_records_with_warnings,total_violations,total_warnings,n_distinct_warning_shapes
-ai_ready,real,50,50,1.000,0,0,0,0
-ai_ready,synthetic,7,6,0.857,0,4,0,0
-legacy,synthetic,3,3,1.000,0,0,0,0
+output_type,source,origin,n_records,n_excluded_unmeasurable,n_conforming,conformance_rate,n_records_with_warnings,total_violations,total_warnings,n_distinct_warning_shapes
+ai_ready,catalogue.grumets.cat,real,40,0,0,0.000,0,662,0,0
+ai_ready,ceads-data-space.apps.bst2.paas.psnc.pl,real,11,1,6,0.545,0,98,0,0
+ai_ready,data.europa.eu,real,50,0,50,1.000,0,0,0,0
+ai_ready,dcat.agrospai.udl.cat,real,9,0,9,1.000,0,0,0,0
+ai_ready,sage-data-space.apps.bst2.paas.psnc.pl,real,49,1,20,0.408,0,5142,0,0
+ai_ready,synthetic,synthetic,7,0,6,0.857,0,4,0,0
+legacy,synthetic,synthetic,3,0,3,1.000,0,0,0,0

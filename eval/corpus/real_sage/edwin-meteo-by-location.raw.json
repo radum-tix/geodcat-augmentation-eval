@@ -1,0 +1,86 @@
+{
+  "@id": "edwin-meteo-by-location",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "ZWR3aW4tbWV0ZW8tYnktbG9jYXRpb24=:ZWR3aW4tbWV0ZW8tYnktbG9jYXRpb24=:NThlMGM0MDctMzgxYy00NWJlLTk2NTYtYzFiN2JkMGZhMWNl",
+    "@type": "odrl:Offer",
+    "odrl:permission": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:prohibition": {
+      "odrl:action": {
+        "@id": "odrl:use"
+      }
+    },
+    "odrl:obligation": [],
+    "odrl:assigner": "did:web:edwin-identity-hub-sage-data-space.apps.bst2.paas.psnc.pl:edwin"
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "9467d8b9-79a4-41c8-954c-f6840c6ea571",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "706294c4-8277-47e6-b204-1e3f6081666f",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "",
+  "edc:exampleCall": "/51.111/18.1111?stationsCount=1&page=0&size=100",
+  "edc:queryParameters": {
+    "edc:stationsCount": {
+      "edc:type": "integer",
+      "edc:example": 1,
+      "edc:description": "Number of nearest meteorological stations to fetch measurements from"
+    },
+    "edc:page": {
+      "edc:type": "integer",
+      "edc:example": 0,
+      "edc:description": "Result page index (0-based)"
+    },
+    "edc:size": {
+      "edc:type": "integer",
+      "edc:example": 100,
+      "edc:description": "Number of measurement records returned per page"
+    }
+  },
+  "edc:pathParameters": {
+    "edc:latitude": {
+      "edc:type": "number",
+      "edc:example": 51.111,
+      "edc:description": "Geographic latitude in decimal degrees (WGS84)"
+    },
+    "edc:longitude": {
+      "edc:type": "number",
+      "edc:example": 18.1111,
+      "edc:description": "Geographic longitude in decimal degrees (WGS84)"
+    }
+  },
+  "edc:name": " eDWIN weather station data by location",
+  "dct:publisher": "PCSS",
+  "dct:spatial": "WGS84",
+  "edc:baseUrlDownloadable": "true",
+  "dct:format": "application/json",
+  "dcat:endpointURL": "https://ingest.edwin.pcss.pl/dataspace1/meteo/location/",
+  "edc:endpointTemplate": "/meteo/location/{latitude}/{longitude}?stationsCount={stationsCount}&page={page}&size={size}",
+  "dct:title": " eDWIN weather station data by location",
+  "dcat:theme": "http://publications.europa.eu/resource/authority/data-theme/ENVI",
+  "edc:proxyQueryParams": "true",
+  "edc:id": "edwin-meteo-by-location",
+  "edc:contenttype": "application/json"
+}

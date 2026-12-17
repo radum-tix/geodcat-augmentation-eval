@@ -1,0 +1,44 @@
+{
+  "@id": "UC8_ADV",
+  "@type": "dcat:Dataset",
+  "odrl:hasPolicy": {
+    "@id": "VUM4X0FEVl9jb250cmFjdA==:VUM4X0FEVg==:NDUyZTQzYTktYWYyOC00MzgzLWJkMDEtYTU0ZTk3ZmE4ZTYy",
+    "@type": "odrl:Offer",
+    "odrl:permission": [],
+    "odrl:prohibition": [],
+    "odrl:obligation": [],
+    "odrl:assignee": "*",
+    "odrl:assigner": "*"
+  },
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PULL"
+      },
+      "dcat:accessService": {
+        "@id": "26caf2bf-1e05-45b7-b6f2-7001e946c20c",
+        "@type": "dcat:DataService"
+      }
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dct:format": {
+        "@id": "HttpData-PUSH"
+      },
+      "dcat:accessService": {
+        "@id": "609a8ed9-1a93-4d07-8f51-817debb4a518",
+        "@type": "dcat:DataService"
+      }
+    }
+  ],
+  "edc:proxyPath": "true",
+  "edc:version": "1.0",
+  "edc:name": "UC8_ADV",
+  "edc:metadata": {},
+  "edc:proxyQueryParams": "true",
+  "edc:id": "UC8_ADV",
+  "edc:contenttype": "application/json",
+  "edc:baseUrl": "https://agridata-value-storage.apps.bst2.paas.psnc.pl/test/CEADS_UC8_test_dataset.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=REDACTED-BY-HARVESTER&X-Amz-Date=20260922T054518Z&X-Amz-Expires=604800&X-Amz-Security-Token=REDACTED-BY-HARVESTER&X-Amz-Signature=REDACTED-BY-HARVESTER&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+  "edc:baseUrlDownloadable": "true"
+}
